@@ -1,0 +1,60 @@
+{
+  "api_url": "http://127.0.0.1:8000",
+  "web_url": "http://127.0.0.1:4173",
+  "viewports": {
+    "desktop_1440_home_overflow": false,
+    "1920x1080": {
+      "home_overflow": false,
+      "lab_overflow": false
+    },
+    "1280x800": {
+      "home_overflow": false,
+      "lab_overflow": false
+    },
+    "768x1024": {
+      "home_overflow": false,
+      "lab_overflow": false
+    },
+    "390x844": {
+      "home_overflow": false,
+      "lab_overflow": false
+    },
+    "360x800": {
+      "home_overflow": false,
+      "lab_overflow": false
+    }
+  },
+  "interactions": {
+    "home_1440_fps": 26,
+    "hero_spatial_matrix_ok": true,
+    "act04_decision_step_changed": true,
+    "algo_controls_toggle_ok": true,
+    "editor_generated_custom": true,
+    "live_api_connected_in_lab": true,
+    "live_solve_completed_in_browser": true,
+    "cancel_live_run_ok": true,
+    "compare_tab_rendered": true,
+    "research_loaded": true,
+    "presenter_ch4_help_ok": true,
+    "presenter_18_chapters_ok": true,
+    "docs_loaded": true,
+    "reduced_motion_loaded": true
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "screenshots": [
+    "artifacts/verification/screenshots/home_top_1440.png",
+    "artifacts/verification/screenshots/home_matrix_1440.png",
+    "artifacts/verification/screenshots/home_mid_act04_1440.png",
+    "artifacts/verification/screenshots/home_end_1440.png",
+    "artifacts/verification/screenshots/lab_1440.png",
+    "artifacts/verification/screenshots/lab_2d_accessible_1440.png",
+    "artifacts/verification/screenshots/research_top_1440.png",
+    "artifacts/verification/screenshots/research_1440.png",
+    "artifacts/verification/screenshots/present_ch4_1440.png",
+    "artifacts/verification/screenshots/docs_1440.png",
+    "artifacts/verification/screenshots/lab_mobile_390.png",
+    "artifacts/verification/screenshots/home_mobile_360.png"
+  ]
+}

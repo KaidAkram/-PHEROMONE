@@ -1,0 +1,98 @@
+[
+  {
+    "shot_id": "shot_01_city_wakes",
+    "path": "studio\\renders\\webgl\\posters\\shot_01_city_wakes.png",
+    "sha256": "40135ed89b2e252b610c05b1db750fefea9c87664c201d08cfa64b6bab9d9b71",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_02_problem_overhead",
+    "path": "studio\\renders\\webgl\\posters\\shot_02_problem_overhead.png",
+    "sha256": "947583a5b2f095ea9a0d8dca841dff419ec3f2777773f25d741ddb5b47ea4e99",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_03_macro_ant_fork",
+    "path": "studio\\renders\\webgl\\posters\\shot_03_macro_ant_fork.png",
+    "sha256": "daf2a05fb125c459786cdfcd500f91516a4d2c8fd8eb05b0ddfc628b9d06656a",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_04_capacity_decision",
+    "path": "studio\\renders\\webgl\\posters\\shot_04_capacity_decision.png",
+    "sha256": "2e919246e5add13b6c2576f5b27a5b2827b25433eb386dbfffe1143c85923af3",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_05_pheromone_evaporation",
+    "path": "studio\\renders\\webgl\\posters\\shot_05_pheromone_evaporation.png",
+    "sha256": "65fb97257aa003944fd60e2393883cb3583325316cf139cb58f36d50162d6718",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_06_fleet_convergence",
+    "path": "studio\\renders\\webgl\\posters\\shot_06_fleet_convergence.png",
+    "sha256": "5b0605ef8e92a1d04e4501c5372519644ed138417eec0379a5aa02c0a13efdea",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_07_evidence_comparison",
+    "path": "studio\\renders\\webgl\\posters\\shot_07_evidence_comparison.png",
+    "sha256": "1234dec6149bcc93f637f5785bec288ef289249bfdfc3a9bee23f910dfe4aca1",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "shot_08_your_turn",
+    "path": "studio\\renders\\webgl\\posters\\shot_08_your_turn.png",
+    "sha256": "63817a22768a983ce949e0a4195443a9e25152c882c30c7c3417a81e71c88981",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "route_home_desktop",
+    "path": "studio\\renders\\webgl\\posters\\route_home_desktop.png",
+    "sha256": "999bf15e4bce6dac3fb8baa7587e0379a089afe9ca402febb83d4513bf505799",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "route_lab_desktop",
+    "path": "studio\\renders\\webgl\\posters\\route_lab_desktop.png",
+    "sha256": "1871787bc7182da9f3e1ac56ed65701f1be14bbc253fc07533ece57af89d9d6f",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "route_research_desktop",
+    "path": "studio\\renders\\webgl\\posters\\route_research_desktop.png",
+    "sha256": "b269831989148e168936c0ad03f0a81fa054d7686c3b1ebd0f768341c8cac4e7",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  },
+  {
+    "shot_id": "route_home_mobile",
+    "path": "studio\\renders\\webgl\\posters\\route_home_mobile.png",
+    "sha256": "5e713a9ad6fa5e2143a398d12225da9b559a597a985838e61f0a11c3643fffbc",
+    "matches": true,
+    "provenance": "webgl_playwright_capture",
+    "blender_rendered": false
+  }
+]

@@ -1,0 +1,124 @@
+  return (
+    <div ref={containerRef} className="home-atlas">
+      <section id="act-01" className="home-hero">
+        <div className="hero-topline">
+          <span className="eyebrow">Emergent intelligence for vehicle routing</span>
+          <span className="hero-edition">A research project<br />An interactive atlas</span>
+        </div>
+        <div className="hero-composition">
+          <div className="hero-intro">
+            <span className="eyebrow">The city / the colony / the route</span>
+            <h1>Order emerges<br /><span>from chaos.</span></h1>
+            <p>One depot. Eighteen destinations. A colony of simple agents learns how to move through a city—together, within capacity, one decision at a time.</p>
+            <div className="hero-actions">
+              <Link className="btn btn-primary" to="/present?chapter=1">Explore the presentation</Link>
+              <Link className="btn" to="/lab">Open the laboratory</Link>
+            </div>
+          </div>
+          <div className="hero-model">
+            <div style={{ display: heroStageMode === 'city' ? 'block' : 'none' }}>
+              <LazyCityScene instance={stageProps.instance} routes={stageProps.routes} routeDetails={stageProps.routeDetails}
+                pheromoneEdges={stageProps.pheromoneEdges} candidates={stageProps.candidates} quality={quality}
+                cameraMode={cameraMode} sceneMode={actSpec.sceneMode}
+                narrativePose={{ position: actSpec.cameraPos, target: actSpec.cameraTarget }}
+                showVehicles={stageProps.showVehicles} showRoutes={stageProps.showRoutes} showPheromone={stageProps.showPheromone}
+                showDemandLabels={activeAct === 3} pheromoneScale={pheromoneScale} animateVehicles={heroStageMode === 'city'}
+                reducedMotion={reducedMotion} height={510} title="PHEROMONE Hero City Miniature" />
+            </div>
+            {heroStageMode !== 'city' && <SpatialMatrixNav mode={heroStageMode === 'matrix2d' ? '2d' : '3d'} />}
+            <div className="model-controls">
+              <div className="seg-capsule" role="group" aria-label="Hero Spatial Mode Switcher">
+                <button className={`seg-btn ${heroStageMode === 'city' ? 'active' : ''}`} aria-pressed={heroStageMode === 'city'} onClick={() => setHeroStageMode('city')}>City 3D</button>
+                <button className={`seg-btn ${heroStageMode === 'matrix3d' ? 'active' : ''}`} aria-pressed={heroStageMode === 'matrix3d'} onClick={() => setHeroStageMode('matrix3d')}>3D Matrix</button>
+                <button className={`seg-btn ${heroStageMode === 'matrix2d' ? 'active' : ''}`} aria-pressed={heroStageMode === 'matrix2d'} onClick={() => setHeroStageMode('matrix2d')}>2D Grid</button>
+              </div>
+              <div className="model-views" aria-label="Camera view">
+                {(['narrative', 'orbit', 'overhead'] as CameraMode[]).map((mode) => <button key={mode} aria-pressed={cameraMode === mode} onClick={() => setCameraMode(mode)}>{mode}</button>)}
+              </div>
+            </div>
+            <div className="model-caption"><span>MODEL — SYNTHETIC CITY / 18 CUSTOMERS</span><span>Q = 40 · GRAPH DISTANCES</span></div>
+          </div>
+        </div>
+        <div className="hero-proofline">
+          <span><strong>The website is not the algorithm.</strong> A real Python solver, recorded decisions, and independently checked routes.</span>
+          <a href="#act-02">Follow the eight-act study</a>
+        </div>
+      </section>
+
+      <nav className="act-index" aria-label="Narrative acts">
+        {ACTS.map((act, index) => <a key={act.id} href={`#${act.id}`} aria-current={activeAct === index ? 'step' : undefined}><span>{act.num}</span>{['The city', 'The constraint', 'The colony', 'The decision', 'The memory', 'The result', 'The evidence', 'Your experiment'][index]}</a>)}
+      </nav>
+
+      <div className="narrative-body">
+        <section id="act-02" className="narrative-section">
+          <div className="section-heading act-reveal"><span className="eyebrow">02 / The constraint</span><div><h2>The shortest road is not always the next move.</h2><p>Capacity turns a route into a packing problem. A nearby customer can fit now and leave the remaining fleet stranded later.</p></div></div>
+          <div className="proof-switcher act-reveal" role="group" aria-label="Capacity comparison">
+            <button aria-pressed={showTspVsCvrp === 'cvrp'} onClick={() => setShowTspVsCvrp('cvrp')}>Feasible CVRP</button>
+            <button aria-pressed={showTspVsCvrp === 'tsp'} onClick={() => setShowTspVsCvrp('tsp')}>Ignore capacity</button>
+            <button aria-pressed={showTspVsCvrp === 'overload_demo'} onClick={() => setShowTspVsCvrp('overload_demo')}>Inspect an invalid route</button>
+          </div>
+          <div className="narrative-split act-reveal">
+            <div><RouteMap2D instance={tinyInst} routes={showTspVsCvrp === 'cvrp' ? [[1,2,4],[6,5],[3]] : showTspVsCvrp === 'tsp' ? [[1,2,3,4,5,6]] : [[1,2,3,4]]} showPheromone={false} height={350} title="TSP vs CVRP vs Teaching Overload Example" /><p className="figure-note">tiny-6 · six customers · capacity 15 · integer TSPLIB distances</p></div>
+            <div className="proof-copy">
+              <span className="eyebrow">{showTspVsCvrp === 'cvrp' ? 'A valid baseline' : 'A labeled counterexample'}</span>
+              <h3>{showTspVsCvrp === 'cvrp' ? 'Three routes. Cost 77.' : showTspVsCvrp === 'tsp' ? 'One route. Too much demand.' : 'Load 21 exceeds capacity 15.'}</h3>
+              <p>{showTspVsCvrp === 'cvrp' ? 'Nearest Feasible Neighbor selects 1, 2, then 4. That first route carries 13 units. The remaining customers need 16, forcing two more vehicles. The independently proven optimum uses two routes at cost 59.' : showTspVsCvrp === 'tsp' ? 'This illustrative visit order carries all 29 demand units in one vehicle. It ignores the capacity constraint and is not a feasible CVRP solution or a claimed TSP optimum.' : 'The displayed route also omits customers 5 and 6. Both capacity and complete coverage fail. This is a teaching counterexample, never a solver result.'}</p>
+              <div className="math-proof"><MathFormula display tex={String.raw`\sum_{i\in S_r} q_i \le Q,\qquad \bigsqcup_r S_r=\{1,\ldots,n\}`} /></div>
+              <p className="figure-note">The volume lower bound is necessary. It does not prove a fixed fleet can pack every demand.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="act-03" className="narrative-section">
+          <div className="section-heading act-reveal"><span className="eyebrow">03 / The colony</span><div><h2>Simple agents.<br />A shared memory.</h2><p>Stigmergy is coordination through the environment. In software, that environment is a matrix of pheromone weights.</p></div></div>
+          <div className="narrative-split act-reveal">
+            <div><LazyCityScene instance={tinyInst} routes={[]} quality={quality} cameraMode="narrative" sceneMode="macro_ants" narrativePose={{position:[0,10.5,13],target:[0,0,0]}} reducedMotion={reducedMotion} height={340} title="Biological Macro Ant Bifurcation Metaphor" /><p className="figure-note">ILLUSTRATIVE BIOLOGICAL METAPHOR · Not solver telemetry</p></div>
+            <div className="proof-copy"><h3>The trail is the conversation.</h3><p>Each artificial ant constructs an entire fleet solution. It reads the same edge memory as the colony, and successful feasible solutions influence the next construction.</p><h3>Memory needs forgetting.</h3><p>Reinforcement favors edges used in shorter solutions. Evaporation limits stale influence. Neither mechanism guarantees an optimum; the balance is tested through repeated runs.</p><Link className="btn" to="/present?chapter=7">Study AS and ACS</Link></div>
+          </div>
+        </section>
+
+        <section id="act-04" className="narrative-section">
+          <div className="section-heading act-reveal"><span className="eyebrow">04 / The decision</span><div><h2>A probability.<br />A constraint.<br />A recorded choice.</h2><p>Inspect an actual teaching event from tiny-6. The values below come from the trace, including zero probability for every masked candidate.</p></div></div>
+          <div className="decision-controls"><button className="btn" disabled={act04Idx <= 0} onClick={() => setAct04Idx((i) => Math.max(0,i-1))}>Prev decision</button><span>Step {act04Idx+1} / {tinyDecisions.length}</span><button className="btn" disabled={act04Idx >= tinyDecisions.length-1} onClick={() => setAct04Idx((i) => Math.min(tinyDecisions.length-1,i+1))}>Next decision</button></div>
+          <div className="narrative-split act-reveal">
+            <div><RouteMap2D instance={tinyInst} routes={tinyStateAtStep.activeRoutes} candidates={tinyStateAtStep.candidatesSnapshot} showPheromone={false} height={380} title="Frozen tiny-6 Decision Step" /><p className="figure-note">RECORDED AS · seed {tinyAsTrace.config.seed} · event {currentDecisionMeta?.ev.seq}</p></div>
+            <div>
+              <div className="math-proof"><MathFormula display tex={String.raw`p_{ij}=\frac{\tau_{ij}^{\alpha}\eta_{ij}^{\beta}}{\sum_{k\in F_i}\tau_{ik}^{\alpha}\eta_{ik}^{\beta}}`} /></div>
+              {tinyStateAtStep.candidatesSnapshot && <>
+                <div className="decision-status"><span>Node {tinyStateAtStep.candidatesSnapshot.current_node}</span><span>Remaining {tinyStateAtStep.candidatesSnapshot.remaining_capacity} / {tinyStateAtStep.candidatesSnapshot.capacity}</span><span>Draw {tinyStateAtStep.candidatesSnapshot.rng_draw.toFixed(6)} · selected #{tinyStateAtStep.candidatesSnapshot.chosen_node}</span></div>
+                <div className="data-table-wrap"><table className="data-table"><thead><tr><th>Candidate</th><th>Demand</th><th>Trail τ</th><th>Visibility η</th><th>Probability</th></tr></thead><tbody>{tinyStateAtStep.candidatesSnapshot.candidates.map((c)=><tr key={c.node} className={c.node === tinyStateAtStep.candidatesSnapshot?.chosen_node ? 'is-chosen' : ''}><td>#{c.node}</td><td>{c.demand}</td><td>{c.tau.toFixed(6)}</td><td>{c.eta.toFixed(4)}</td><td className={c.feasible ? '' : 'is-masked'}>{c.feasible ? `${(c.prob*100).toFixed(2)}%` : `0% · ${c.mask_reason?.replaceAll('_',' ')}`}</td></tr>)}</tbody></table></div>
+              </>}
+            </div>
+          </div>
+        </section>
+
+        <section id="act-05" className="narrative-section">
+          <div className="section-heading act-reveal"><span className="eyebrow">05 / The memory</span><div><h2>Reinforce what worked.<br />Let the rest fade.</h2><p>The route and the pheromone field are different objects. One is a feasible fleet solution; the other is the colony's changing search memory.</p></div></div>
+          <div className="narrative-split act-reveal">
+            <div><div className="proof-switcher"><button aria-pressed={pheromoneScale==='linear'} onClick={()=>setPheromoneScale('linear')}>Linear Scale</button><button aria-pressed={pheromoneScale==='log'} onClick={()=>setPheromoneScale('log')}>Log Scale</button></div><RouteMap2D instance={cityInst} routes={[]} pheromoneEdges={cityHybridTrace.result.final_pheromone_top_edges} showRoutes={false} showDemandLabels={false} pheromoneScale={pheromoneScale} height={340} title="Pheromone Matrix Layer Without Route Overlay" /><p className="figure-note">City-18 · recorded final Hybrid trail field · strongest exported edges</p></div>
+            <div><span className="eyebrow">A separate, exact tiny-6 AS update</span><div className="math-proof"><MathFormula display tex={String.raw`\tau_{ij}\leftarrow(1-\rho)\tau_{ij}+\sum_a\Delta\tau^a_{ij}`} /></div><div className="data-table-wrap"><table className="data-table"><thead><tr><th>Edge</th><th>Before</th><th>After</th><th>Change</th></tr></thead><tbody>{(firstPheromoneDelta?.edges??[]).slice(0,7).map((edge)=><tr key={`${edge.u}-${edge.v}`}><td>{edge.u}—{edge.v}</td><td>{edge.tau_before.toFixed(6)}</td><td>{edge.tau_after.toFixed(6)}</td><td>{edge.delta>=0?'+':''}{edge.delta.toFixed(6)}</td></tr>)}</tbody></table></div><p className="figure-note">Iteration 1 · ρ={firstPheromoneDelta?.rho} · distinct undirected edges. ACS uses a different local and best-tour global rule.</p></div>
+          </div>
+        </section>
+
+        <section id="act-06" className="narrative-section">
+          <div className="section-heading act-reveal"><span className="eyebrow">06 / The result</span><div><h2>The same city.<br />A different solution.</h2><p>Identical customers, capacity and integer distance rules. These are two recorded, validated runs—not a claim of universal superiority.</p></div></div>
+          <div className="comparison-pair act-reveal">
+            <div><div className="comparison-title"><h3>Nearest Feasible Neighbor</h3><span>{nnCost} / {cityNnTrace.result.best_solution?.vehicle_count} routes</span></div><RouteMap2D instance={cityInst} routes={cityNnTrace.result.best_solution?.routes.map(r=>r.stops)??[]} showPheromone={false} showDemandLabels={false} height={330} title="City-18 Baseline Solution" /><p className="figure-note">Deterministic baseline · independent validation passed</p></div>
+            <div><div className="comparison-title"><h3>Hybrid ACO + local search</h3><span>{hybridCost} / {cityHybridTrace.result.best_solution?.vehicle_count} routes</span></div><RouteMap2D instance={cityInst} routes={cityHybridTrace.result.best_solution?.routes.map(r=>r.stops)??[]} showPheromone={false} showDemandLabels={false} height={330} title="City-18 Hybrid ACO Solution" /><p className="figure-note">Recorded seed 42 · independent validation passed</p></div>
+          </div>
+          <div className="comparison-result act-reveal"><strong>{computedDiffPct.toFixed(2)}%</strong><p>less route distance than this NFN baseline. No fuel, emissions, real-road or optimality claim follows from this synthetic example.</p></div>
+        </section>
+
+        <section id="act-07" className="narrative-section">
+          <div className="section-heading act-reveal"><span className="eyebrow">07 / The evidence</span><div><h2>One good route<br />is not the whole study.</h2><p>Repeated seeds, baselines, mechanism ablations and explicit budget limits make the result inspectable.</p></div></div>
+          <div className="narrative-split act-reveal"><ConvergenceChart series={[{label:'Recorded Hybrid / City-18',color:'#8CD4BB',history:cityHybridTrace.result.history}]} title="Recorded best-so-far objective and pheromone entropy" height={300} /><div className="evidence-statement"><span className="eyebrow">The saved experimental corpus</span><h3>{Object.values(BUNDLED_BENCHMARK_SUMMARY.counts??{}).reduce((sum: number,value)=>sum+Number(value),0).toLocaleString()} runs.</h3><p>Fixed-iteration Hybrid beats ACS significantly on seven non-saturated instances. Under time limits, distinguish a valid incumbent from a run's termination status.</p><Link className="btn" to="/research">Inspect the evidence</Link></div></div>
+        </section>
+
+        <section id="act-08" className="home-finale">
+          <span className="eyebrow">08 / Your experiment</span><h2>Understand it.<br />Then challenge it.</h2><p>Change the city, inspect a decision, compare algorithms, or use the eighteen-chapter deck to defend the work from first principles.</p><div className="hero-actions"><Link className="btn btn-primary" to="/lab">Enter the laboratory</Link><Link className="btn" to="/present?chapter=1">Start the presentation</Link><Link className="btn" to="/research">Read the research</Link></div>
+        </section>
+        <footer className="home-footer"><span>PHEROMONE — Emergent Intelligence for Vehicle Routing</span><span>Original geometry and code · synthetic city · reproducible computation</span></footer>
+      </div>
+    </div>
+  );
+}

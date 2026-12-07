@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "stress-packing-trap",
+  "name": "Stress: Fixed-K=2 Capacity Lower-Bound Counterexample",
+  "source": "synthetic",
+  "provenance": {
+    "url": null,
+    "sha256": null,
+    "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Proves ceil(sum q_i / Q) <= K is necessary only, NOT sufficient for feasibility.",
+    "snapshot_date": "2026-12-02",
+    "fleet_policy_source": "synthetic"
+  },
+  "edge_weight_type": "EUC_2D",
+  "objective_unit": "integer_tsplib",
+  "depot_id": 0,
+  "nodes": [
+    {
+      "index": 0,
+      "original_id": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "demand": 0,
+      "is_depot": true
+    },
+    {
+      "index": 1,
+      "original_id": 1,
+      "x": 5.0,
+      "y": 0.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 2,
+      "original_id": 2,
+      "x": 0.0,
+      "y": 5.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 3,
+      "original_id": 3,
+      "x": -5.0,
+      "y": 0.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 4,
+      "original_id": 4,
+      "x": 0.0,
+      "y": -5.0,
+      "demand": 2,
+      "is_depot": false
+    }
+  ],
+  "capacity": 10,
+  "fleet_policy": {
+    "mode": "fixed_max",
+    "max_vehicles": 2
+  },
+  "explicit_matrix": null,
+  "bks": {
+    "cost": null,
+    "min_vehicles": null,
+    "proven_optimal": true,
+    "comparable": false,
+    "source": "Proven infeasible for K=2: sum(q_i)=20 <= 2*10 so ceil(sum q/Q)=2, yet 3 customers have q=6 > Q/2."
+  }
+}

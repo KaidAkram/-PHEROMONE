@@ -1,0 +1,405 @@
+{
+  "schema_version": "1.0",
+  "run_id": "969cf1fe-2671-43c0-95bc-bfae8259cf7a",
+  "status": "feasible",
+  "instance_id": "tiny-6",
+  "config": {
+    "schema_version": "1.0",
+    "instance_id": "tiny-6",
+    "algorithm": "hybrid_aco",
+    "seed": 42,
+    "ants": 12,
+    "iterations": 12,
+    "time_budget_sec": null,
+    "alpha": 1,
+    "beta": 3.5,
+    "rho": 0.15,
+    "q0": 0.9,
+    "xi": 0.1,
+    "local_search": "2opt_relocate_swap_star",
+    "candidate_list_size": null,
+    "telemetry_mode": "teaching",
+    "tau0": null,
+    "allow_generalized_alpha": false,
+    "aco_variant": "mmas",
+    "acs_global_best_mode": "best_so_far",
+    "deposit_constant": null,
+    "epsilon": 0.000001,
+    "tau_min": null,
+    "tau_max": null,
+    "mmas_p_best": 0.05,
+    "ls_top_k": 4,
+    "stagnation_restart_limit": null
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "recomputed_cost": 59,
+    "customer_coverage_ok": true,
+    "capacity_ok": true,
+    "fleet_ok": true
+  },
+  "best_solution": {
+    "cost": 59,
+    "vehicle_count": 2,
+    "routes": [
+      {
+        "vehicle_index": 0,
+        "stops": [
+          5,
+          4,
+          3
+        ],
+        "original_stops": [
+          5,
+          4,
+          3
+        ],
+        "load": 15,
+        "capacity": 15,
+        "utilization": 1,
+        "distance": 31,
+        "segment_distances": [
+          12,
+          4,
+          4,
+          11
+        ]
+      },
+      {
+        "vehicle_index": 1,
+        "stops": [
+          1,
+          2,
+          6
+        ],
+        "original_stops": [
+          1,
+          2,
+          6
+        ],
+        "load": 14,
+        "capacity": 15,
+        "utilization": 0.9333333333333333,
+        "distance": 28,
+        "segment_distances": [
+          5,
+          5,
+          10,
+          8
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "tau0": 0.08658008658008659,
+    "deposit_constant": null,
+    "effective_alpha": 1,
+    "evaluations": 255,
+    "feasible_constructions": 144,
+    "failed_constructions": 0,
+    "elapsed_ms": 1795.7815000554547,
+    "time_to_first_feasible_ms": 11.00270007736981,
+    "time_to_best_ms": 11.00270007736981,
+    "improvement_over_baseline_pct": 23.376623376623378,
+    "baseline_name": "nearest_neighbor",
+    "baseline_cost": 77,
+    "gap_to_bks_pct": 0,
+    "reproducibility_level": "exact_deterministic_seeded"
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 71.58333333333333,
+      "failed_ants": 0,
+      "unique_edges": 18,
+      "normalized_entropy": 0.9982892868026909,
+      "elapsed_ms": 104.88170001190156
+    },
+    {
+      "iteration": 2,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 71.58333333333333,
+      "failed_ants": 0,
+      "unique_edges": 19,
+      "normalized_entropy": 0.9933142249122321,
+      "elapsed_ms": 301.8402000889182
+    },
+    {
+      "iteration": 3,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 70.91666666666667,
+      "failed_ants": 0,
+      "unique_edges": 19,
+      "normalized_entropy": 0.9853751365529678,
+      "elapsed_ms": 480.58680002577603
+    },
+    {
+      "iteration": 4,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 71.08333333333333,
+      "failed_ants": 0,
+      "unique_edges": 20,
+      "normalized_entropy": 0.9748464283688699,
+      "elapsed_ms": 643.6552000232041
+    },
+    {
+      "iteration": 5,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 71.16666666666667,
+      "failed_ants": 0,
+      "unique_edges": 19,
+      "normalized_entropy": 0.9621558309609363,
+      "elapsed_ms": 774.6434999862686
+    },
+    {
+      "iteration": 6,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 71.08333333333333,
+      "failed_ants": 0,
+      "unique_edges": 19,
+      "normalized_entropy": 0.9570671772621757,
+      "elapsed_ms": 923.2589000603184
+    },
+    {
+      "iteration": 7,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 70.66666666666667,
+      "failed_ants": 0,
+      "unique_edges": 19,
+      "normalized_entropy": 0.9559253267093453,
+      "elapsed_ms": 1035.39550001733
+    },
+    {
+      "iteration": 8,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 71.5,
+      "failed_ants": 0,
+      "unique_edges": 19,
+      "normalized_entropy": 0.9549588717124539,
+      "elapsed_ms": 1216.280800057575
+    },
+    {
+      "iteration": 9,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 69.08333333333333,
+      "failed_ants": 0,
+      "unique_edges": 18,
+      "normalized_entropy": 0.9541404636778118,
+      "elapsed_ms": 1349.8686000239104
+    },
+    {
+      "iteration": 10,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 69.83333333333333,
+      "failed_ants": 0,
+      "unique_edges": 16,
+      "normalized_entropy": 0.9534471000308764,
+      "elapsed_ms": 1452.3000000044703
+    },
+    {
+      "iteration": 11,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 70.91666666666667,
+      "failed_ants": 0,
+      "unique_edges": 17,
+      "normalized_entropy": 0.9528594243111789,
+      "elapsed_ms": 1584.023299976252
+    },
+    {
+      "iteration": 12,
+      "best_cost": 59,
+      "iter_best_cost": 59,
+      "iter_mean_cost": 70.5,
+      "failed_ants": 0,
+      "unique_edges": 16,
+      "normalized_entropy": 0.9523611357736328,
+      "elapsed_ms": 1794.4340000394732
+    }
+  ],
+  "final_pheromone_top_edges": [
+    {
+      "u": 0,
+      "v": 1,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 0,
+      "v": 3,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 0,
+      "v": 5,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 0,
+      "v": 6,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 1,
+      "v": 2,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 2,
+      "v": 6,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 3,
+      "v": 4,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 4,
+      "v": 5,
+      "tau": 0.10923713899999835
+    },
+    {
+      "u": 0,
+      "v": 2,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 0,
+      "v": 4,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 1,
+      "v": 3,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 1,
+      "v": 4,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 1,
+      "v": 5,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 1,
+      "v": 6,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 2,
+      "v": 3,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 2,
+      "v": 4,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 2,
+      "v": 5,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 3,
+      "v": 5,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 3,
+      "v": 6,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 4,
+      "v": 6,
+      "tau": 0.03658468770859128
+    },
+    {
+      "u": 5,
+      "v": 6,
+      "tau": 0.03658468770859128
+    }
+  ],
+  "final_pheromone_matrix": [
+    [
+      0,
+      0.10923713899999835,
+      0.03658468770859128,
+      0.10923713899999835,
+      0.03658468770859128,
+      0.10923713899999835,
+      0.10923713899999835
+    ],
+    [
+      0.10923713899999835,
+      0,
+      0.10923713899999835,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.03658468770859128
+    ],
+    [
+      0.03658468770859128,
+      0.10923713899999835,
+      0,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.10923713899999835
+    ],
+    [
+      0.10923713899999835,
+      0.03658468770859128,
+      0.03658468770859128,
+      0,
+      0.10923713899999835,
+      0.03658468770859128,
+      0.03658468770859128
+    ],
+    [
+      0.03658468770859128,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.10923713899999835,
+      0,
+      0.10923713899999835,
+      0.03658468770859128
+    ],
+    [
+      0.10923713899999835,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.10923713899999835,
+      0,
+      0.03658468770859128
+    ],
+    [
+      0.10923713899999835,
+      0.03658468770859128,
+      0.10923713899999835,
+      0.03658468770859128,
+      0.03658468770859128,
+      0.03658468770859128,
+      0
+    ]
+  ],
+  "error_message": null
+}

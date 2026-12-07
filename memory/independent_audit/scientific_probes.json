@@ -1,0 +1,182 @@
+{
+  "source_sha256": {
+    "solver\\__init__.py": "9b7c3165e523188b8e320b0cb3ccf1483f1c656b361b7a01bf84930d04b36650",
+    "solver\\aco.py": "16f46f72e506cc8907181df094532cabfee0d204d2c3f208af7b332148fb083a",
+    "solver\\baselines.py": "240e656812176527bcfe85f7bd74208d2e48455645bb3ac68eac352967a8d559",
+    "solver\\cli.py": "013be2279de06d41a7f0125a1cff534ddd5ab733bd4adf9fff231fbc8d0c378f",
+    "solver\\distances.py": "bc42dec9e4548e3f36236f4ee77d5a2d695d9a7fac68cf8b6c510d6e8139a595",
+    "solver\\exact.py": "2081b68f5717890e2c0ea00edc46236108d12be51bd9b768e62b2ad743701634",
+    "solver\\fixtures.py": "740586e7427a0f3ac45a2fbb162f44a84f4b60ce5571ace5c15e282367e33c18",
+    "solver\\local_search.py": "4aa8dbfe37ddbd4a85e7eecb93905b2028e835940b11284a981a2f3975ecae5c",
+    "solver\\runner.py": "57b8f412bd35e03ae7613c34b0e27317f00221fad3cb18cc6a846620f8ca8d9a",
+    "solver\\schemas.py": "230ec1ac67b70e9f5dc56c41c4c6a5714067688648f6849b8d7dc56705bf734e",
+    "solver\\validator.py": "a0b8cc4002428a7baf2b883dad76d272de9157fe75cb23128e523ed5133a7902"
+  },
+  "trace": {
+    "sha256": "d3c2826b0e041bc193069bb691afab47252411ef15c944cf20d3415cac13b26e",
+    "events": 1042,
+    "decisions": 360,
+    "masked_records": 756,
+    "max_probability_abs_error": 3.3306690738754696e-16,
+    "max_pheromone_abs_error": 1.1102230246251565e-16,
+    "errors": [],
+    "fresh_events": 1042,
+    "fresh_semantic_mismatch_seqs": [],
+    "fresh_cost": 61.0,
+    "seq7": {
+      "vehicle_index": 0,
+      "current_node": 2,
+      "current_load": 8.0,
+      "capacity": 15.0,
+      "remaining_capacity": 7.0,
+      "candidate_list_used": false,
+      "candidates": [
+        {
+          "node": 1,
+          "demand": 5.0,
+          "feasible": true,
+          "mask_reason": null,
+          "tau": 0.0021645021645021645,
+          "eta": 0.2,
+          "score": 8.658008658008658e-05,
+          "prob": 0.514285714285714
+        },
+        {
+          "node": 3,
+          "demand": 8.0,
+          "feasible": false,
+          "mask_reason": "exceeds_capacity",
+          "tau": 0.0021645021645021645,
+          "eta": 0.5,
+          "score": 0.0,
+          "prob": 0.0
+        },
+        {
+          "node": 4,
+          "demand": 4.0,
+          "feasible": false,
+          "mask_reason": "already_visited",
+          "tau": 0.0021645021645021645,
+          "eta": 0.25,
+          "score": 0.0,
+          "prob": 0.0
+        },
+        {
+          "node": 5,
+          "demand": 3.0,
+          "feasible": true,
+          "mask_reason": null,
+          "tau": 0.0021645021645021645,
+          "eta": 0.16666666666666666,
+          "score": 6.0125060125060195e-05,
+          "prob": 0.35714285714285743
+        },
+        {
+          "node": 6,
+          "demand": 5.0,
+          "feasible": true,
+          "mask_reason": null,
+          "tau": 0.0021645021645021645,
+          "eta": 0.1,
+          "score": 2.164502164502168e-05,
+          "prob": 0.12857142857142873
+        }
+      ],
+      "q0_used": false,
+      "q_draw": null,
+      "rng_draw": 0.43345346966435216,
+      "chosen_node": 1,
+      "used_uniform_fallback": false
+    }
+  },
+  "exact_checks": [
+    {
+      "id": "tiny-6",
+      "dp_status": "feasible",
+      "dp_cost": 59.0,
+      "milp_status": "feasible",
+      "milp_cost": 59.0
+    },
+    {
+      "id": "stress-packing-trap",
+      "dp_status": "proven_infeasible",
+      "dp_cost": null,
+      "milp_status": "proven_infeasible",
+      "milp_cost": null
+    }
+  ],
+  "zero_demand_formulation": {
+    "dp_status": "feasible",
+    "dp_cost": 201.0,
+    "implemented_milp_status": "feasible",
+    "implemented_milp_cost": 201.0,
+    "documented_constraint_checks": {
+      "each_customer_once": true,
+      "flow_conservation": true,
+      "at_most_one_depot_departure": true,
+      "load_mtz": true,
+      "load_bounds": true,
+      "binary_x": true
+    },
+    "documented_arc_feasible_disconnected_assignment": {
+      "x_1_2_1": 1,
+      "x_2_1_1": 1,
+      "all_other_x": 0,
+      "u_1_1": 0,
+      "u_2_1": 0,
+      "objective": 2
+    }
+  },
+  "nonfinite_config": [
+    {
+      "field": "tau0",
+      "accepted": true,
+      "status": "feasible",
+      "validation_valid": true,
+      "result_json_has_nonfinite": true,
+      "warnings": []
+    },
+    {
+      "field": "deposit_constant",
+      "accepted": true,
+      "status": "feasible",
+      "validation_valid": true,
+      "result_json_has_nonfinite": true,
+      "warnings": []
+    },
+    {
+      "field": "tau_min",
+      "accepted": true,
+      "status": "feasible",
+      "validation_valid": true,
+      "result_json_has_nonfinite": true,
+      "warnings": []
+    },
+    {
+      "field": "tau_max",
+      "accepted": true,
+      "status": "feasible",
+      "validation_valid": true,
+      "result_json_has_nonfinite": false,
+      "warnings": []
+    }
+  ],
+  "mutable_frozen_instance": {
+    "original_customers": 6,
+    "mutated_customers": 5,
+    "mutated_id_map_value": 999,
+    "in_place_mutation_rejected": false
+  },
+  "mutable_explicit_matrix": {
+    "asymmetric_after_mutation": true,
+    "validation_valid": true,
+    "returned_cost": 1199.0
+  },
+  "unsupported_side_constraints": {
+    "parser_accepted": true,
+    "distance_limit_header": 1,
+    "service_time_header": 50,
+    "status": "feasible",
+    "returned_route_distance": 10.0
+  }
+}

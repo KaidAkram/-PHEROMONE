@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "initial_real_decision": "THEORY / INSPECT\nHard Feasibility Manifold & Depot Fallback\nEquations\nInteractive\nCode\nRecorded decision\nInitial step \u00b7 seq 7\nLater nonuniform trail\n\ntiny-6 \u00b7 seq 7 \u00b7 current #2 \u00b7 remaining capacity 7\n\nalpha (pheromone) = 1.0\nbeta (visibility) = 2.0\n\nEqual trails: alpha cancels in normalization. Select a later decision to inspect learned memory.\n\nCustomer\tRecorded p\tWhat-if p\n#1 \u00b7 q=5\t51.43%\t51.43%\n#3 \u00b7 q=8\t0.00%\tMASKED \u00b7 exceeds_capacity\n#4 \u00b7 q=4\t0.00%\tMASKED \u00b7 already_visited\n#5 \u00b7 q=3\t35.71%\t35.71%\n#6 \u00b7 q=5\t12.86%\t12.86%\n\nRecorded PCG64 draw 0.43345347 \u2192 customer #1.\n\nWhat-if values recompute the same recorded mask, tau and eta with the controls above. They do not rerun the solver or change the recorded choice.",
+    "nonuniform_decision": "THEORY / INSPECT\nHard Feasibility Manifold & Depot Fallback\nEquations\nInteractive\nCode\nRecorded decision\nInitial step \u00b7 seq 7\nLater nonuniform trail\n\ntiny-6 \u00b7 seq 58 \u00b7 current #0 \u00b7 remaining capacity 15\n\nalpha (pheromone) = 1.0\nbeta (visibility) = 2.0\n\nNonuniform recorded trails: alpha now changes their relative influence.\n\nCustomer\tRecorded p\tWhat-if p\n#1 \u00b7 q=5\t55.61%\t55.61%\n#2 \u00b7 q=4\t0.61%\t0.61%\n#3 \u00b7 q=8\t11.49%\t11.49%\n#4 \u00b7 q=4\t8.23%\t8.23%\n#5 \u00b7 q=3\t9.66%\t9.66%\n#6 \u00b7 q=5\t14.40%\t14.40%\n\nRecorded PCG64 draw 0.63891068 \u2192 customer #3.\n\nWhat-if values recompute the same recorded mask, tau and eta with the controls above. They do not rerun the solver or change the recorded choice.",
+    "matrix18": true,
+    "audited_budget": true,
+    "capture_preserved": true,
+    "invalid_chapter_normalized": true,
+    "research_audit_notice": true
+  },
+  "viewports": {
+    "1920x1080 /present?chapter=4": {
+      "width": 1920,
+      "scrollWidth": 1920
+    },
+    "1920x1080 /present?chapter=18": {
+      "width": 1920,
+      "scrollWidth": 1920
+    },
+    "1920x1080 /research": {
+      "width": 1920,
+      "scrollWidth": 1920
+    },
+    "1440x900 /present?chapter=4": {
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    "1440x900 /present?chapter=18": {
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    "1440x900 /research": {
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    "1280x800 /present?chapter=4": {
+      "width": 1280,
+      "scrollWidth": 1280
+    },
+    "1280x800 /present?chapter=18": {
+      "width": 1280,
+      "scrollWidth": 1280
+    },
+    "1280x800 /research": {
+      "width": 1280,
+      "scrollWidth": 1280
+    },
+    "768x1024 /present?chapter=4": {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    "768x1024 /present?chapter=18": {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    "768x1024 /research": {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    "390x844 /present?chapter=4": {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    "390x844 /present?chapter=18": {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    "390x844 /research": {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    "360x800 /present?chapter=4": {
+      "width": 360,
+      "scrollWidth": 360
+    },
+    "360x800 /present?chapter=18": {
+      "width": 360,
+      "scrollWidth": 360
+    },
+    "360x800 /research": {
+      "width": 360,
+      "scrollWidth": 360
+    }
+  },
+  "page_errors": [],
+  "console_errors": [],
+  "failed_requests": []
+}

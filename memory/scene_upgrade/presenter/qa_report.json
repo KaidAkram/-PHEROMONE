@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "customer_and_camera": true,
+    "route_inspection": true,
+    "layers_and_exact_event_steps": true,
+    "teaching_snapshot_preserved": true,
+    "paused_teaching_camera": true,
+    "accessible_2d_selection": true,
+    "no_overflow_390": true,
+    "no_overflow_768": true
+  },
+  "console_errors": [],
+  "page_errors": []
+}

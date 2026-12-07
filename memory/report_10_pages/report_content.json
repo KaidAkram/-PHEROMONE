@@ -1,0 +1,776 @@
+[
+  {
+    "title": "PHEROMONE Project Report",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "Ant colony optimization for capacitated vehicle routing",
+        "style": "subtitle"
+      },
+      {
+        "kind": "text",
+        "text": "Research methods, implementation, experimental evidence and website guide<br/>7 December 2026 | Local project edition | Ten pages",
+        "style": "meta"
+      },
+      {
+        "kind": "text",
+        "text": "PHEROMONE combines an original Python optimization kernel with an interactive research website. It investigates how a population of simple artificial ants can build capacity-feasible delivery routes, share information through pheromone trails, and improve those routes through local search. The project makes the search process inspectable through recorded decisions, independent validation, comparative experiments and a navigable 3D city.",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "home_city.png",
+        "max_height": 231,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 1.</b> The routing observatory on the overview page. This saved City-18 example is an <b>ACS-backed Hybrid</b> run, seed 42: cost 364 versus greedy NFN cost 458, a 20.52% reduction. Decorative streets and moving vehicles illustrate a graph; the numbers come from solver output.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "Purpose and contribution",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "The contribution is an executable, explainable research system rather than a new claim of industrial routing superiority. The solver implements established ant colony methods, the study records both successes and failures, and the interface connects equations to actual events and solutions. A reader can move from a visual overview to a live experiment, examine the evidence, and reproduce the work from documented commands.",
+        "style": "body"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Recorded executions",
+            "Website areas",
+            "Verified Python checks"
+          ],
+          [
+            "2,759 outcomes",
+            "5 connected routes",
+            "49 solver API and contract tests"
+          ]
+        ],
+        "widths": [
+          172,
+          172,
+          172
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "<b>Reading guide.</b> Pages 2-4 explain the problem, algorithms and software. Pages 5-9 explain the website and its evidence. Page 10 discusses limitations, future work and references. The preserved experiment corpus is separate from the supplemental live solve captured for this report.",
+        "style": "small"
+      }
+    ]
+  },
+  {
+    "title": "The capacitated vehicle routing problem",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "The scientific task is the static, deterministic, symmetric, single-depot, homogeneous-fleet Capacitated Vehicle Routing Problem (CVRP). Customers V = {1, ..., n} have demands q<sub>i</sub>; depot 0 dispatches identical vehicles with capacity Q. One solution contains several depot-to-depot routes. An artificial ant constructs an entire fleet solution, not one physical truck. [P1]",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "eq_objective.png",
+        "max_height": 34,
+        "width": 516,
+        "equation": true
+      },
+      {
+        "kind": "text",
+        "text": "Here v<sub>r,t</sub> is stop t on route r and c<sub>ij</sub> is its authoritative edge cost. Each customer must appear exactly once across the fleet; every route begins and ends at the depot; route demand must fit capacity. A fleet limit K is enforced only when the instance policy defines it. Minimizing distance and minimizing vehicle count are different objectives.",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "eq_capacity.png",
+        "max_height": 27,
+        "width": 516,
+        "equation": true
+      },
+      {
+        "kind": "text",
+        "text": "A real decision with an infeasible nearest customer",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "In the recorded tiny-6 AS example, the ant has visited 0 → 4 → 2. Its load is 8 of Q = 15, leaving 7 units. Customer 3 is nearby but demands 8, so its probability is zero. Customer 4 is already visited and is also masked. The remaining probabilities sum to one: customer 1 has 51.43%, customer 5 has 35.71%, and customer 6 has 12.86%. The recorded random draw selects customer 1.",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "decision_probabilities.png",
+        "max_height": 152,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 2.</b> Actual Presenter chapter 4 probability table, seed 4, iteration 1, ant 0, event sequence 7. “Recorded p” is solver evidence; “What-if p” is a separately labeled counterfactual calculator. At its default parameters they agree.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "Cost units and feasibility",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "EUC_2D uses TSPLIB rounding, floor(Euclidean distance + 0.5); EXPLICIT instances use their supplied symmetric matrix. These are cost units, not automatically kilometres. The volume lower bound ceil(total demand / Q) is necessary but insufficient: demands 6, 6, 6 and 2 cannot fit two vehicles of capacity 10 because each demand-6 customer needs a separate vehicle. Local masking therefore cannot guarantee completion under a fixed fleet cap. A heuristic failure to find a solution is not a proof of infeasibility.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "Ant colony algorithms and local search",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "ACO is a stochastic population metaheuristic. Within a run, pheromone memory τ and a distance heuristic η influence feasible choices. It is not a neural network or language model requiring retraining. The project uses reproducible seeded random streams for fixed-iteration runs; time-limited trajectories can also depend on the execution environment. [R1-R3, P1]",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "eq_transition.png",
+        "max_height": 42,
+        "width": 516,
+        "equation": true
+      },
+      {
+        "kind": "text",
+        "text": "F<sub>i</sub> contains unvisited customers whose demand fits the remaining capacity. The exponent α weights trail memory and β weights distance preference. The heuristic is η = 1 / max(c, ε), with solver default ε = 10<super>-6</super>; this stabilizes selection without changing the true objective, including zero-distance edges. Log-space normalization reduces numerical overflow.",
+        "style": "body"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Method",
+            "Construction and memory policy"
+          ],
+          [
+            "Ant System",
+            "Roulette selection over feasible customers; all valid ants reinforce their distinct undirected solution edges after global evaporation."
+          ],
+          [
+            "Ant Colony System",
+            "Canonical α = 1; q0 chooses exploitation or roulette; online local decay ξ diversifies construction; reference-best edges receive the global update."
+          ],
+          [
+            "MMAS adaptation",
+            "Roulette construction, all-edge evaporation, one reference-best deposit, explicit trail bounds and configurable stagnation resets."
+          ],
+          [
+            "Hybrid ACO",
+            "A selected ACO backbone plus exact-delta local search; an elite top-K policy limits the more expensive cross-route search."
+          ]
+        ],
+        "widths": [
+          105,
+          411
+        ]
+      },
+      {
+        "kind": "image",
+        "file": "eq_as_update.png",
+        "max_height": 38,
+        "width": 516,
+        "equation": true
+      },
+      {
+        "kind": "text",
+        "text": "The displayed update is AS: C is the deposit constant, L<sub>a</sub> is ant a’s valid solution cost, and E<sub>a</sub> is its distinct undirected edge set. ACS has its own local and best-edge updates rather than silently sharing this AS equation.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Why the Hybrid searches across routes",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Intra-route 2-opt reverses a segment to remove inefficient ordering. Relocate moves a customer between routes; swap exchanges customers; 2-opt* exchanges route tails. Cross-route moves address allocation and packing, which 2-opt alone cannot fix. Improving moves use exact symmetric cost deltas and capacity checks; accepted solutions are independently validated. [R6]",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "The calibrated profile uses an MMAS backbone, α = 1, β = 3.5, ρ = 0.15, all four neighborhoods and elite K = 4. Its disclosed MMAS conventions include an effective evaporation floor of 0.02 for dynamic bounds, iteration-best reinforcement with best-so-far every third iteration, and a default restart limit of 18 stagnant iterations. It is a CVRP adaptation, not an unmodified canonical TSP implementation.",
+        "style": "small"
+      }
+    ]
+  },
+  {
+    "title": "Software architecture and data provenance",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "A Python kernel computes routes independently of their animation. React 18, TypeScript and Vite provide presentation and control; Three.js/React Three Fiber renders the city, GSAP organizes the overview narrative, and KaTeX renders equations. [P1]",
+        "style": "body"
+      },
+      {
+        "kind": "diagram"
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 3.</b> REST and Server-Sent Events (SSE) connect live runs. Recorded bundles support playback without the API; batch experiments produce research summaries and figures.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "A traceable contract between computation and display",
+        "style": "h2"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Object",
+            "Information that keeps the workflow auditable"
+          ],
+          [
+            "Instance",
+            "Depot, normalized node IDs, demands, capacity, fleet policy, cost matrix and provenance."
+          ],
+          [
+            "RunConfig",
+            "Algorithm and backbone, seed, ant count, iteration/time budget, trail settings and local-search options."
+          ],
+          [
+            "TraceEvent",
+            "Run ID, monotonic sequence, iteration, ant ID, event type and a structured payload."
+          ],
+          [
+            "RunResult",
+            "Termination status, best solution, route loads and segment costs, metrics and independent validation."
+          ]
+        ],
+        "widths": [
+          103,
+          413
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "Live run lifecycle",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "FastAPI validates configurations and dispatches CPU-heavy solves to a bounded process pool. Queue state, cancellation and SSE expose progress. Events include candidates_scored, edge_selected, best_updated and run_finished. The browser rebuilds the selected replay state; SQLite and JSON/CSV exports preserve results.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Validation and honest recovery",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "The validator independently recomputes cost and checks coverage, depot closure, capacity and fleet policy. Exact subset dynamic programming and HiGHS MILP cross-check tiny fixtures. MMAS telemetry records effective bounds and resets; unavailable historical states remain unavailable. Feasible incumbents, completion, cancellation and errors stay distinct. Large heuristic results carry no global optimality certificate.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "The overview and interactive 3D observatory",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "<b>Website route:</b> /",
+        "style": "meta"
+      },
+      {
+        "kind": "text",
+        "text": "Eight overview acts connect the city, capacity constraints, the colony metaphor, a recorded decision, shared memory, a baseline comparison, experimental evidence and an invitation to experiment.",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "home_city.png",
+        "max_height": 180,
+        "width": 516
+      },
+      {
+        "kind": "image",
+        "file": "home_camera_controls.png",
+        "max_height": 39,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 4.</b> The synthetic city and camera instruments. Buildings, parks and the depot provide spatial context; route colors and line patterns preserve route identity.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "How to inspect the saved solution",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Drag to orbit, zoom with the wheel or buttons, and reset to fit the miniature. Select a customer to read demand and route assignment; select a route chip or vehicle to isolate its route. The inspector shows ordered stops, exact cost and capacity usage. Focus frames the selection; Follow vehicle tracks illustrative fleet motion. Stop buttons also open customer inspection.",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "home_route_inspector.png",
+        "max_height": 60,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 5.</b> Archived route 1 carries 40/40 units and costs 99. Stop buttons inspect customer records; the bar represents vehicle load.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "Layers and spatial navigation",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Toggle architecture, labels and pheromone overlays; lift visual layers without changing solver coordinates or costs. Fleet pace controls playback, and fullscreen expands the scene. The 3D Matrix and 2D Grid link to nine project topics. Reduced motion, keyboard selectors and SVG fallback support access without continuous animation or WebGL.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "The optimization laboratory",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "<b>Website route:</b> /lab",
+        "style": "meta"
+      },
+      {
+        "kind": "text",
+        "text": "The laboratory turns the research kernel into a controllable experiment. The configuration rail selects the instance, capacity, fleet policy, algorithm, seed and budget; the central stage shows routes and replay; the inspector explains nodes, trails and route audits. It supports both live Python runs and clearly identified recorded playback.",
+        "style": "body"
+      },
+      {
+        "kind": "pair",
+        "files": [
+          "lab_scene.png",
+          "lab_inspector.png"
+        ],
+        "widths": [
+          326,
+          178
+        ],
+        "max_height": 170
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 6.</b> Fresh supplemental live example captured for this report: tiny-6, Hybrid MMAS, seed 42, 12 ants and 12 iterations. The independently validated cost is <b>59</b>. The map and route inspector show this same result; this run was not added to the preserved benchmark corpus.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "A complete experiment workflow",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "<b>1 Configure.</b> Choose a benchmark or synthetic scenario and select AS, ACS, MMAS, Hybrid or a baseline. Controls expose the parameters that actually apply: canonical ACS locks α, while q0 and ξ are inactive for AS and MMAS. Apply Tuned selects the documented Hybrid profile; manually changing a budget still creates a distinct run.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "<b>2 Solve and inspect.</b> Start a live solve and watch streamed events or cancel it. A valid incumbent is useful even when a run is interrupted, but it is not an optimality certificate. The route inspector reports exact costs, load, utilization and validator outcomes; the node/probability and pheromone views explain the current selection or matrix state.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "<b>3 Replay and compare.</b> Play, pause, step, move between iterations or scrub the actual event sequence. “Best at this event” must remain separate from the final validated result. Convergence comparison is meaningful only for compatible instance definitions and objectives, not merely matching names.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Editing and exporting",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "The Editor creates or imports a scenario and changes customer positions and demands under explicit editing controls. Clustered and other generators produce labeled synthetic instances. Active runs retain their immutable input rather than silently absorbing edits. JSON exports preserve instance, configuration, result and replay events; result-only JSON supports validation, and CSV exposes iteration metrics. An exported run can therefore be inspected outside the 3D interface.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "Experimental design and measured results",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "<b>Website route:</b> /research",
+        "style": "meta"
+      },
+      {
+        "kind": "text",
+        "text": "Research connects formulations, six figures, benchmarks, sensitivity/ablation studies, stress outcomes and paired statistics. The corpus contains 887 standard, 1,510 sensitivity/ablation, 295 stress and 67 smoke executions: 2,759 outcomes, including failures. [P2]",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "research_summary.png",
+        "max_height": 40,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 7.</b> Research counters. “13/33 significant” is the Hybrid subset of the full 51-comparison Holm family.",
+        "style": "caption"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Instance",
+            "Seeds",
+            "BKS",
+            "AS",
+            "ACS",
+            "MMAS",
+            "Hybrid",
+            "Gap %"
+          ],
+          [
+            "tiny-6",
+            "20",
+            "59",
+            "59",
+            "59",
+            "59",
+            "59",
+            "0.00"
+          ],
+          [
+            "E-n13-k4",
+            "20",
+            "247",
+            "275",
+            "279.5",
+            "258",
+            "247",
+            "0.00"
+          ],
+          [
+            "P-n16-k8",
+            "20",
+            "450",
+            "450",
+            "450",
+            "450",
+            "450",
+            "0.00"
+          ],
+          [
+            "B-n31-k5",
+            "20",
+            "672",
+            "719.5",
+            "732.5",
+            "724",
+            "672",
+            "0.00"
+          ],
+          [
+            "A-n32-k5",
+            "20",
+            "784",
+            "887",
+            "962.5",
+            "849.5",
+            "784",
+            "0.00"
+          ],
+          [
+            "F-n72-k4",
+            "10",
+            "237",
+            "344",
+            "326.5",
+            "359.5",
+            "244.5",
+            "3.16"
+          ],
+          [
+            "M-n101-k10",
+            "10",
+            "820",
+            "1027.5",
+            "1057.5",
+            "1073.5",
+            "822",
+            "0.24"
+          ],
+          [
+            "X-n101-k25",
+            "10",
+            "27591",
+            "35689.5",
+            "35506",
+            "36419.5",
+            "28602",
+            "3.66"
+          ]
+        ],
+        "widths": [
+          94,
+          45,
+          51,
+          58,
+          58,
+          62,
+          66,
+          82
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "<b>Table 1.</b> Fixed-iteration medians in cost units; Gap is Hybrid gap to the stored best-known solution (BKS). Seeds are paired. P-n16-k8 belongs to tuning; equal-time results are separate.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "Calibration and fair budget comparisons",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Five seeds on P-n16-k8, synthetic-clustered-24 and synthetic-radial-20 selected the profile. Eight named evaluation instances are disjoint from tuning; other descriptive rows, including tiny-6 and City-18, are not automatically held out. The split is recorded internally, not externally preregistered. [R5]",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Fixed iterations do not equalize compute when Hybrid adds local search, so equal-time comparisons are separate. A-n32-k5 Hybrid reaches median 784 across 20 fixed-iteration seeds, versus 785 across 15 seeds with a 0.8-second budget. These estimates belong to different regimes.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "What the statistics support",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "The 51 paired Wilcoxon/Holm comparisons comprise 36 fixed-iteration and 15 equal-time tests. A-n32-k5 ACS versus Hybrid has adjusted p = 0.000097 and 0.003052 respectively. Four of nine fixed-iteration Hybrid-versus-ACS comparisons pass the adjusted threshold. Ties and nonsignificant cases remain visible. Rank-biserial effects describe nonzero paired differences; significance does not establish industrial superiority or generalization.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "The interactive research presentation",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "<b>Website route:</b> /present?chapter=1",
+        "style": "meta"
+      },
+      {
+        "kind": "text",
+        "text": "The eighteen-chapter presenter supports a guided technical defense. Its scene stays connected to the selected instance and configuration; the theory panel offers Equations, Interactive and Code views. The chapter index provides direct navigation.",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "presenter_model.png",
+        "max_height": 170,
+        "width": 516
+      },
+      {
+        "kind": "image",
+        "file": "presenter_toolbar.png",
+        "max_height": 34,
+        "width": 516
+      },
+      {
+        "kind": "image",
+        "file": "presenter_replay.png",
+        "max_height": 58,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 8.</b> Presenter chapter 1, camera toolbar and replay. The saved City-18 NFN example costs 458. Final solutions and event positions are distinct views; manual cameras work while paused.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "From the problem to an evidence-based defense",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Opening chapters establish the depot, customers, capacity and greedy construction. Theory explains masking, probabilities, memory and algorithm variants. Later chapters cover exact checking, local search, results, paired comparisons and limitations, ending with validation and live experimentation.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Explore, Plan and Story change the camera; selectors, zoom, reset, layers, focus and follow enable inspection. Replay selects actual events, including single-event steps. Chapters four/five pin their teaching decision to its probability snapshot, keeping mathematics attached to the recorded data.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Using the presentation during a pitch",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Start with a saved result, open Interactive to explain a decision, and move to the lab for a new solve. Recorded and what-if probabilities are labeled separately. The archived A-n32 ACS-backed Hybrid costs 785; the current calibrated MMAS study median is 784. Keyboard navigation, help, theory visibility, fullscreen and 2D/3D controls support audience questions.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "Documentation, reproduction and verification",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "<b>Website route:</b> /docs",
+        "style": "meta"
+      },
+      {
+        "kind": "text",
+        "text": "The documentation page makes the system reproducible. Its modules cover local launch and CLI commands, solver/validator architecture, scope boundaries, and primary citations and datasets. Copy actions expose executable commands with success or failure feedback. A screenshot is useful context; the code and preserved records remain the evidence. [P1-P4]",
+        "style": "body"
+      },
+      {
+        "kind": "image",
+        "file": "docs_launch.png",
+        "max_height": 99,
+        "width": 516
+      },
+      {
+        "kind": "text",
+        "text": "<b>Figure 9.</b> The website’s local launch instructions. The project also includes a single-command launcher, shown below, that checks API and website readiness and stops its owned processes on Ctrl+C.",
+        "style": "caption"
+      },
+      {
+        "kind": "text",
+        "text": "python scripts/dev.py<br/>python -m pytest tests/solver/ tests/api/ tests/contracts/<br/>npm.cmd --prefix web run build",
+        "style": "code"
+      },
+      {
+        "kind": "text",
+        "text": "The website serves at http://127.0.0.1:5173; the API uses port 8000. Install Python 3.11+, Node.js 20+, project dependencies and the Playwright browser for browser checks. Windows npm.cmd avoids the npm.ps1 execution-policy issue.",
+        "style": "body"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Verification checkpoint",
+            "Recorded evidence"
+          ],
+          [
+            "Scientific and API tests",
+            "49 passing solver, API and contract cases at the preserved checkpoint."
+          ],
+          [
+            "Independent study checks",
+            "87 standard aggregate medians/counts recomputed; 12 fixed-seed solves reproduced saved costs."
+          ],
+          [
+            "MMAS replay",
+            "Eight authoritative matrix checkpoints and seven forced resets; maximum matrix error 0."
+          ],
+          [
+            "Website regression",
+            "14 full-stack interaction checks; five routes across six sizes; no recorded console, page or request errors."
+          ],
+          [
+            "Scene interaction",
+            "Ten focused checks, including rendered camera differences and responsive layouts."
+          ]
+        ],
+        "widths": [
+          155,
+          361
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "What to preserve when reproducing a result",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "Keep the exact instance and its cost/fleet conventions, algorithm and backbone, seed, budgets, local-search settings and runtime metadata. Separate complete experiments from supplemental demonstrations. Preserve failed outcomes and source hashes. The recent scene work checked 34 solver/API/experiment and bundled-data files against their earlier hashes; the visualization changes did not rewrite that scientific evidence. This report’s extra tiny-6 live solve is documented separately in its capture manifest.",
+        "style": "body"
+      }
+    ]
+  },
+  {
+    "title": "Conclusions, limitations and references",
+    "blocks": [
+      {
+        "kind": "text",
+        "text": "PHEROMONE is a coherent research and explanation platform: its kernel produces solutions, its validator checks them, its experiments characterize behavior, and its website exposes the process. Its strongest pitch is inspectability: a viewer can follow a route, interrogate a decision, compare a benchmark regime and reproduce a command. The study shows useful behavior on its recorded instances while retaining the qualifications needed for a credible technical discussion.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Limitations and next research steps",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "The implemented scope excludes time windows, heterogeneous fleets, asymmetric road speeds and dynamic requests. The city’s streets and fleet motion are illustrative, and cost units are not automatically physical distance. Larger ACO runs provide feasible upper bounds rather than global optimality certificates. The calibration split is internal; no industrial HGS/PyVRP comparison was executed.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "A next study should add strong contemporary baselines under a common objective and controlled time budget, expand held-out instance coverage, report more seed distributions and uncertainty, and profile compute costs separately from rendering. Road-network costs or richer routing variants would require new data and constraints. These are proposed extensions, not capabilities claimed by the current project.",
+        "style": "body"
+      },
+      {
+        "kind": "text",
+        "text": "Primary literature",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "[R1] Dorigo M, Maniezzo V and Colorni A. 1996. Ant system: optimization by a colony of cooperating agents. <i>IEEE Transactions on Systems Man and Cybernetics B</i> 26(1), 29-41. <link href=\"https://doi.org/10.1109/3477.484436\" color=\"#294F6B\">doi:10.1109/3477.484436</link>",
+        "style": "ref"
+      },
+      {
+        "kind": "text",
+        "text": "[R2] Dorigo M and Gambardella LM. 1997. Ant colony system: a cooperative learning approach to the traveling salesman problem. <i>IEEE Transactions on Evolutionary Computation</i> 1(1), 53-66. <link href=\"https://doi.org/10.1109/4235.585892\" color=\"#294F6B\">doi:10.1109/4235.585892</link>",
+        "style": "ref"
+      },
+      {
+        "kind": "text",
+        "text": "[R3] Stützle T and Hoos HH. 2000. MAX-MIN Ant System. <i>Future Generation Computer Systems</i> 16(8), 889-914. <link href=\"https://doi.org/10.1016/S0167-739X(00)00043-1\" color=\"#294F6B\">doi:10.1016/S0167-739X(00)00043-1</link>",
+        "style": "ref"
+      },
+      {
+        "kind": "text",
+        "text": "[R4] Clarke G and Wright JW. 1964. Scheduling of vehicles from a central depot to a number of delivery points. <i>Operations Research</i> 12(4), 568-581. <link href=\"https://doi.org/10.1287/opre.12.4.568\" color=\"#294F6B\">doi:10.1287/opre.12.4.568</link>",
+        "style": "ref"
+      },
+      {
+        "kind": "text",
+        "text": "[R5] Uchoa E et al. 2017. New benchmark instances for the Capacitated Vehicle Routing Problem. <i>European Journal of Operational Research</i> 257(3), 845-858. <link href=\"https://doi.org/10.1016/j.ejor.2016.08.012\" color=\"#294F6B\">doi:10.1016/j.ejor.2016.08.012</link>",
+        "style": "ref"
+      },
+      {
+        "kind": "text",
+        "text": "[R6] Potvin JY and Rousseau JM. 1995. An exchange heuristic for routeing problems with time windows. <i>Journal of the Operational Research Society</i> 46(12), 1433-1446. <link href=\"https://www.jstor.org/stable/2584063\" color=\"#294F6B\">JSTOR 2584063</link>",
+        "style": "ref"
+      },
+      {
+        "kind": "text",
+        "text": "Project evidence",
+        "style": "h2"
+      },
+      {
+        "kind": "text",
+        "text": "[P1] solver/, api/, web/src/ and docs/theory.md. [P2] artifacts/benchmarks/summary.json and calibration_manifest.json. [P3] memory/report_10_pages/assets/capture_manifest.json and live_tiny6_result.json. [P4] docs/STATUS.md, memory/continuation/science/ and memory/scene_upgrade/verification.json. Screenshots were captured from the running local website on 7 December 2026.",
+        "style": "ref"
+      }
+    ]
+  }
+]

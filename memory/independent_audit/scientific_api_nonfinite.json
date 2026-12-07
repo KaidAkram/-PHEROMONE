@@ -1,0 +1,18 @@
+{
+  "create_status": 202,
+  "create_body": {
+    "schema_version": "1.0",
+    "run_id": "e1bb0876-c25b-4d2c-999f-01b46041955c",
+    "status": "running",
+    "instance_id": "tiny-6",
+    "stream_url": "/runs/e1bb0876-c25b-4d2c-999f-01b46041955c/events",
+    "result_url": "/runs/e1bb0876-c25b-4d2c-999f-01b46041955c/result",
+    "export_url": "/runs/e1bb0876-c25b-4d2c-999f-01b46041955c/export"
+  },
+  "result_status": 200,
+  "result_body": "{\"schema_version\":\"1.0\",\"run_id\":\"e1bb0876-c25b-4d2c-999f-01b46041955c\",\"status\":\"feasible\",\"instance_id\":\"tiny-6\",\"config\":{\"schema_version\":\"1.0\",\"instance_id\":\"tiny-6\",\"algorithm\":\"as\",\"seed\":42,\"ants\":2,\"iterations\":1,\"time_budget_sec\":null,\"alpha\":1.0,\"beta\":2.5,\"rho\":0.1,\"q0\":0.9,\"xi\":0.1,\"local_search\":\"none\",\"candidate_list_size\":null,\"telemetry_mode\":\"benchmark\",\"tau0\":null,\"allow_generalized_alpha\":false,\"aco_variant\":\"acs\",\"acs_global_best_mode\":\"best_so_far\",\"deposit_constant\":null,\"epsilon\":1e-6,\"tau_min\":null,\"tau_max\":null,\"stagnation_restart_limit\":null},\"validation\":{\"valid\":true,\"errors\":[],\"recomputed_cost\":74.0,\"customer_coverage_ok\":true,\"capacity_ok\":true,\"fleet_ok\":true},\"best_solution\":{\"cost\":74.0,\"vehicle_count\":3,\"routes\":[{\"vehicle_index\":0,\"stops\":[5,2,4],\"original_stops\":[5,2,4],\"load\":11.0,\"capacity\":15.0,\"utilization\":0.7333333333333333,\"distance\":35.0,\"segment_distances\":[12.0,6.0,4.0,13.0]},{\"vehicle_index\":1,\"stops\":[1,3],\"original_stops\":[1,3],\"load\":13.0,\"capacity\":15.0,\"utilization\":0.8666666666666667,\"distance\":23.0,\"segment_distances\":[5.0,7.0,11.0]},{\"vehicle_index\":2,\"stops\":[6],\"original_stops\":[6],\"load\":5.0,\"capacity\":15.0,\"utilization\":0.3333333333333333,\"distance\":16.0,\"segment_distances\":[8.0,8.0]}]},\"metrics\":{\"tau0\":null,\"deposit_constant\":1.0,\"effective_alpha\":1.0,\"evaluations\":2,\"feasible_constructions\":2,\"failed_constructions\":0,\"elapsed_ms\":6.662899977527559,\"time_to_first_feasible_ms\":4.4077999773435295,\"time_to_best_ms\":5.18999999621883,\"improvement_over_baseline_pct\":3.896103896103896,\"baseline_name\":\"nearest_neighbor\",\"baseline_cost\":77.0,\"gap_to_bks_pct\":25.423728813559322,\"reproducibility_level\":\"exact_deterministic_seeded\"},\"history\":[{\"iteration\":1,\"best_cost\":74.0,\"iter_best_cost\":74.0,\"iter_mean_cost\":83.0,\"failed_ants\":0,\"unique_edges\":12,\"normalized_entropy\":0.0,\"elapsed_ms\":5.996000021696091}],\"final_pheromone_top_edges\":[{\"u\":0,\"v\":1,\"tau\":null},{\"u\":0,\"v\":2,\"tau\":null},{\"u\":0,\"v\":3,\"tau\":null},{\"u\":0,\"v\":4,\"tau\":null},{\"u\":0,\"v\":5,\"tau\":null},{\"u\":0,\"v\":6,\"tau\":null},{\"u\":1,\"v\":2,\"tau\":null},{\"u\":1,\"v\":3,\"tau\":null},{\"u\":1,\"v\":4,\"tau\":null},{\"u\":1,\"v\":5,\"tau\":null},{\"u\":1,\"v\":6,\"tau\":null},{\"u\":2,\"v\":3,\"tau\":null},{\"u\":2,\"v\":4,\"tau\":null},{\"u\":2,\"v\":5,\"tau\":null},{\"u\":2,\"v\":6,\"tau\":null},{\"u\":3,\"v\":4,\"tau\":null},{\"u\":3,\"v\":5,\"tau\":null},{\"u\":3,\"v\":6,\"tau\":null},{\"u\":4,\"v\":5,\"tau\":null},{\"u\":4,\"v\":6,\"tau\":null},{\"u\":5,\"v\":6,\"tau\":null}],\"final_pheromone_matrix\":[[0.0,null,null,null,null,null,null],[null,0.0,null,null,null,null,null],[null,null,0.0,null,null,null,null],[null,null,null,0.0,null,null,null],[null,null,null,null,0.0,null,null],[null,null,null,null,null,0.0,null],[null,null,null,null,null,null,0.0]],\"error_message\":null}",
+  "export_status": 200,
+  "export_contains_infinity": true,
+  "export_standard_json": false,
+  "export_parse_error": "Nonstandard JSON constant: Infinity"
+}

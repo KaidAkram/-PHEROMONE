@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "id": "synthetic-city-18",
+  "name": "Synthetic Miniature City (18 Districts)",
+  "source": "synthetic",
+  "provenance": {
+    "url": null,
+    "sha256": null,
+    "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Synthetic 18-district miniature city for interactive 3D hero & lab storytelling.",
+    "snapshot_date": "2026-12-02",
+    "fleet_policy_source": "synthetic"
+  },
+  "edge_weight_type": "EUC_2D",
+  "objective_unit": "integer_tsplib",
+  "depot_id": 0,
+  "nodes": [
+    {
+      "index": 0,
+      "original_id": 0,
+      "x": 50.0,
+      "y": 50.0,
+      "demand": 0,
+      "is_depot": true
+    },
+    {
+      "index": 1,
+      "original_id": 1,
+      "x": 54.0,
+      "y": 62.0,
+      "demand": 7,
+      "is_depot": false
+    },
+    {
+      "index": 2,
+      "original_id": 2,
+      "x": 61.0,
+      "y": 68.0,
+      "demand": 9,
+      "is_depot": false
+    },
+    {
+      "index": 3,
+      "original_id": 3,
+      "x": 70.0,
+      "y": 74.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 4,
+      "original_id": 4,
+      "x": 76.0,
+      "y": 58.0,
+      "demand": 10,
+      "is_depot": false
+    },
+    {
+      "index": 5,
+      "original_id": 5,
+      "x": 82.0,
+      "y": 49.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 6,
+      "original_id": 6,
+      "x": 74.0,
+      "y": 37.0,
+      "demand": 11,
+      "is_depot": false
+    },
+    {
+      "index": 7,
+      "original_id": 7,
+      "x": 65.0,
+      "y": 29.0,
+      "demand": 9,
+      "is_depot": false
+    },
+    {
+      "index": 8,
+      "original_id": 8,
+      "x": 55.0,
+      "y": 22.0,
+      "demand": 12,
+      "is_depot": false
+    },
+    {
+      "index": 9,
+      "original_id": 9,
+      "x": 44.0,
+      "y": 24.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 10,
+      "original_id": 10,
+      "x": 34.0,
+      "y": 31.0,
+      "demand": 7,
+      "is_depot": false
+    },
+    {
+      "index": 11,
+      "original_id": 11,
+      "x": 24.0,
+      "y": 39.0,
+      "demand": 10,
+      "is_depot": false
+    },
+    {
+      "index": 12,
+      "original_id": 12,
+      "x": 20.0,
+      "y": 51.0,
+      "demand": 9,
+      "is_depot": false
+    },
+    {
+      "index": 13,
+      "original_id": 13,
+      "x": 26.0,
+      "y": 63.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 14,
+      "original_id": 14,
+      "x": 35.0,
+      "y": 72.0,
+      "demand": 11,
+      "is_depot": false
+    },
+    {
+      "index": 15,
+      "original_id": 15,
+      "x": 44.0,
+      "y": 78.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 16,
+      "original_id": 16,
+      "x": 43.0,
+      "y": 57.0,
+      "demand": 7,
+      "is_depot": false
+    },
+    {
+      "index": 17,
+      "original_id": 17,
+      "x": 60.0,
+      "y": 46.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 18,
+      "original_id": 18,
+      "x": 38.0,
+      "y": 44.0,
+      "demand": 9,
+      "is_depot": false
+    }
+  ],
+  "capacity": 40,
+  "fleet_policy": {
+    "mode": "unrestricted",
+    "max_vehicles": null
+  },
+  "explicit_matrix": null,
+  "bks": {
+    "cost": null,
+    "min_vehicles": null,
+    "proven_optimal": false,
+    "comparable": true,
+    "source": null
+  }
+}

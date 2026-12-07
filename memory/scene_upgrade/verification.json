@@ -1,0 +1,52 @@
+{
+  "verified_at_utc": "2026-12-07T11:38:31.428195+00:00",
+  "status": "passed",
+  "scope": [
+    "Home routing observatory",
+    "Presenter city scene"
+  ],
+  "build": "TypeScript and production Vite build passed",
+  "scene_checks": 10,
+  "browser_interaction_checks": 14,
+  "routes": 5,
+  "viewport_sizes": 6,
+  "console_errors": 0,
+  "page_errors": 0,
+  "failed_http_requests": 0,
+  "unchanged_scientific_source_and_data_files": 34,
+  "rendering_observation": {
+    "draw_calls_400ms_running": 2176,
+    "draw_calls_400ms_paused": 0,
+    "draw_calls_400ms_auto_orbit": 1920
+  },
+  "camera_pixel_comparisons": {
+    "zoom_changed_fraction": 0.14395,
+    "reset_difference": 9e-05,
+    "focus_changed_fraction": 0.40629,
+    "drag_changed_fraction": 0.13381,
+    "follow_changed_fraction": 0.49339
+  },
+  "features": [
+    "Architectural solid massing, facade windows, miniature roads, park clusters and depot apron",
+    "Direct orbit, wheel zoom, framing fit, reset, focus, auto orbit and vehicle-follow cameras",
+    "Keyboard customer/route selection, direct pick targets, capacity readout and route stop navigation",
+    "Presenter scene layers, saved result/event views, exact event seek and teaching decision protection",
+    "On-demand paused rendering with camera transitions and accessible SVG fallback"
+  ],
+  "limits": [
+    "Decorative streets and vehicle motion are illustrative; graph costs remain authoritative",
+    "GPU draw sample is a local observation, not a device-wide frame-rate guarantee",
+    "Large lazy Three.js/offline-trace chunks still produce build size advisories"
+  ],
+  "source_sha256": {
+    "web/src/three/CityScene3D.tsx": "5389210a2d6b3b7e7a20711619559c74cd263c1fa2b942ccb76ab8336016670f",
+    "web/src/three/CityEnvironment.tsx": "4f3104a008d9daf377605f9eab1624916e3731cc99adf5e42591b9fb9f5e930d",
+    "web/src/components/LazyCityScene.tsx": "50ffc87646ca71b649cab465b43088e5d49579bcdf473cdbe3e036e2852e6aba",
+    "web/src/pages/HomePage.tsx": "1891ea2c53981ae1d4a597f38cbb3859bc416ad21c43bcaa1e407b475b77e592",
+    "web/src/pages/PresentPage.tsx": "6fa836e19d8c5c408cae6052ea1e447eb0254e5be9d499cf12e9dbda6d3aafab",
+    "web/src/styles/presenter.css": "eb39a0fbcc1daad35cc42e5966319cdec96c3ff0805474ae381957b1e120d2b8",
+    "web/src/styles/sceneExplorer.css": "c937ef6e37cd3be70303612ab96a5ad6e7f8fcbed5c579504f98fee339d4b526",
+    "web/src/main.tsx": "6774a1755fe476e38f952f1c4aa40c87a36fd009c18e6e8391e0126f0860227a",
+    "tests/web/scene_interaction_qa.py": "f50177288bf020e59aaa3186ed7bbf913b7fa58dc0edcf944db05bca9cb98dcc"
+  }
+}

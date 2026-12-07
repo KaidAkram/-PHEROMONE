@@ -1,0 +1,401 @@
+{
+  "server_provenance": "pre-existing Vite source dev server, not isolated production preview",
+  "checks": {
+    "home": {
+      "completed": true,
+      "result": {
+        "matrix": false,
+        "grid": false,
+        "step_changed": true
+      }
+    },
+    "lab_readonly": {
+      "completed": true,
+      "result": {
+        "acs_alpha_locked": true,
+        "as_inactive_note": true,
+        "generated": true,
+        "compare": true,
+        "routes_click": true,
+        "live_solve": "isolated harness completed earlier; not repeated on user API"
+      }
+    },
+    "research": {
+      "completed": true,
+      "result": {
+        "figure_tabs": [
+          "Fig 1 \u00b7 Convergence",
+          "Fig 2 \u00b7 BKS Gaps",
+          "Fig 3 \u00b7 Pareto",
+          "Fig 4 \u00b7 Ablations",
+          "Fig 5 \u00b7 Sensitivity",
+          "Fig 6 \u00b7 Scaling"
+        ]
+      }
+    },
+    "presenter": {
+      "completed": true,
+      "result": {
+        "masked": true,
+        "chapter4_sandbox_text": "Skip to content\nPHEROMONE\nNarrative\nLab\nResearch\nPresenter\nDocs\nTSPLIB EUC_2D integer metric verified\nLIVE SOLVER API\n2D\n3D\nRender quality preset\n3D High\n3D Balanced\n3D Low\n2D Accessible\nCtrl+K\n18-Ch Deck\nDEPOT (0)\n1\nq=5\n2\nq=4\n3\nq=8\n4\nq=4\n5\nq=3\n6\nq=5\nR1 (SOLID) \u00b7 1 STOPS\nACT II \u00b7 THEORY\nCHAPTER 4 / 18\nev 5/267 \u00b7 cost \u2014\nFrozen tiny-6 step: Customer 3 masked (q=8 > rem=7), p(2\u21924)=62.33%.\n\nZero probability strictly outside capacity-feasible unvisited neighborhood F_i\n\nHard Feasibility Manifold & Depot Fallback\nEquations\nInteractive\nCode\nalpha (pheromone) = 1.0\nbeta (visibility) = 2.5\nLive tiny-6 decision response (Q_rem = 7):\n#1 (q=5)\n30.4%\n#3 (q=8)\nMASKED\n#4 (q=4)\n53.1%\n#5 (q=3)\n13.1%\n#6 (q=5)\n3.4%\n\u25a0 SPEAKER CUE \u00b7 CAPACITY MASKING & SET F_I (4/18)\n[00:01 / 85s]\n\nWalk step-by-step through seq=7 on tiny-6: ant rests at Customer #2 with residual Q_rem = 7. Heavy neighbor #3 (q=8) is masked with exceeds_capacity so its selection probability is strictly 0.\n\n04 / 18\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n00:01\n2D\n3D\n22m\nTheory\nNotes\nLab",
+        "matrix": true,
+        "help": true,
+        "chapter18": true
+      }
+    },
+    "docs": {
+      "completed": true,
+      "result": {
+        "palette": true
+      }
+    },
+    "viewport_1920x1080": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_1440x900": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_1280x800": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_768x1024": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/research": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_390x844": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/research": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_360x800": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/research": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        }
+      }
+    }
+  },
+  "viewports": {
+    "1920x1080": {
+      "/": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      }
+    },
+    "1440x900": {
+      "/": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      }
+    },
+    "1280x800": {
+      "/": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      }
+    },
+    "768x1024": {
+      "/": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/research": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      }
+    },
+    "390x844": {
+      "/": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/research": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      }
+    },
+    "360x800": {
+      "/": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/research": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      }
+    }
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "failed_requests": []
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "id": "synthetic-clustered-24",
+  "name": "Synthetic Clustered-24 (4 Quadrants)",
+  "source": "synthetic",
+  "provenance": {
+    "url": null,
+    "sha256": null,
+    "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Synthetic 24-customer clustered stress instance (seed=202601, 4 clusters x 6 nodes).",
+    "snapshot_date": "2026-12-02",
+    "fleet_policy_source": "synthetic"
+  },
+  "edge_weight_type": "EUC_2D",
+  "objective_unit": "integer_tsplib",
+  "depot_id": 0,
+  "nodes": [
+    {
+      "index": 0,
+      "original_id": 0,
+      "x": 50.0,
+      "y": 50.0,
+      "demand": 0,
+      "is_depot": true
+    },
+    {
+      "index": 1,
+      "original_id": 1,
+      "x": 13.0,
+      "y": 71.0,
+      "demand": 10,
+      "is_depot": false
+    },
+    {
+      "index": 2,
+      "original_id": 2,
+      "x": 27.0,
+      "y": 83.0,
+      "demand": 9,
+      "is_depot": false
+    },
+    {
+      "index": 3,
+      "original_id": 3,
+      "x": 13.0,
+      "y": 83.0,
+      "demand": 13,
+      "is_depot": false
+    },
+    {
+      "index": 4,
+      "original_id": 4,
+      "x": 31.0,
+      "y": 79.0,
+      "demand": 10,
+      "is_depot": false
+    },
+    {
+      "index": 5,
+      "original_id": 5,
+      "x": 14.0,
+      "y": 75.0,
+      "demand": 10,
+      "is_depot": false
+    },
+    {
+      "index": 6,
+      "original_id": 6,
+      "x": 24.0,
+      "y": 69.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 7,
+      "original_id": 7,
+      "x": 76.0,
+      "y": 81.0,
+      "demand": 12,
+      "is_depot": false
+    },
+    {
+      "index": 8,
+      "original_id": 8,
+      "x": 78.0,
+      "y": 87.0,
+      "demand": 13,
+      "is_depot": false
+    },
+    {
+      "index": 9,
+      "original_id": 9,
+      "x": 78.0,
+      "y": 85.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 10,
+      "original_id": 10,
+      "x": 84.0,
+      "y": 83.0,
+      "demand": 13,
+      "is_depot": false
+    },
+    {
+      "index": 11,
+      "original_id": 11,
+      "x": 77.0,
+      "y": 81.0,
+      "demand": 13,
+      "is_depot": false
+    },
+    {
+      "index": 12,
+      "original_id": 12,
+      "x": 76.0,
+      "y": 84.0,
+      "demand": 11,
+      "is_depot": false
+    },
+    {
+      "index": 13,
+      "original_id": 13,
+      "x": 83.0,
+      "y": 27.0,
+      "demand": 9,
+      "is_depot": false
+    },
+    {
+      "index": 14,
+      "original_id": 14,
+      "x": 83.0,
+      "y": 15.0,
+      "demand": 7,
+      "is_depot": false
+    },
+    {
+      "index": 15,
+      "original_id": 15,
+      "x": 84.0,
+      "y": 30.0,
+      "demand": 13,
+      "is_depot": false
+    },
+    {
+      "index": 16,
+      "original_id": 16,
+      "x": 70.0,
+      "y": 19.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 17,
+      "original_id": 17,
+      "x": 77.0,
+      "y": 26.0,
+      "demand": 7,
+      "is_depot": false
+    },
+    {
+      "index": 18,
+      "original_id": 18,
+      "x": 80.0,
+      "y": 27.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 19,
+      "original_id": 19,
+      "x": 15.0,
+      "y": 26.0,
+      "demand": 8,
+      "is_depot": false
+    },
+    {
+      "index": 20,
+      "original_id": 20,
+      "x": 15.0,
+      "y": 30.0,
+      "demand": 10,
+      "is_depot": false
+    },
+    {
+      "index": 21,
+      "original_id": 21,
+      "x": 17.0,
+      "y": 23.0,
+      "demand": 12,
+      "is_depot": false
+    },
+    {
+      "index": 22,
+      "original_id": 22,
+      "x": 24.0,
+      "y": 20.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 23,
+      "original_id": 23,
+      "x": 27.0,
+      "y": 13.0,
+      "demand": 13,
+      "is_depot": false
+    },
+    {
+      "index": 24,
+      "original_id": 24,
+      "x": 13.0,
+      "y": 24.0,
+      "demand": 9,
+      "is_depot": false
+    }
+  ],
+  "capacity": 45,
+  "fleet_policy": {
+    "mode": "unrestricted",
+    "max_vehicles": null
+  },
+  "explicit_matrix": null,
+  "bks": {
+    "cost": null,
+    "min_vehicles": null,
+    "proven_optimal": false,
+    "comparable": true,
+    "source": null
+  }
+}

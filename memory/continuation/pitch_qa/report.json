@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "chapter15_actual_instance": "ARCHIVED SOLUTION EXAMPLE\nA-n32-k5 \u00b7 ACS Hybrid \u00b7 seed 7",
+    "chapter15_interactive_replay": true,
+    "chapter16_actual_instance": "ARCHIVED SOLUTION EXAMPLE\nA-n32-k5 \u00b7 ACS Hybrid \u00b7 seed 7",
+    "chapter16_interactive_replay": true,
+    "chapter17_actual_instance": "ARCHIVED SOLUTION EXAMPLE\nA-n32-k5 \u00b7 ACS \u00b7 seed 7",
+    "chapter17_interactive_replay": true,
+    "mobile_navigation_and_scroll_reset": true,
+    "command_palette_escape": true
+  },
+  "page_errors": []
+}

@@ -1,0 +1,67 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "title": "PHEROMONE Project Report",
+      "bottom_content_y": 73.5,
+      "used_points": 672.5
+    },
+    {
+      "page": 2,
+      "title": "The capacitated vehicle routing problem",
+      "bottom_content_y": 59.4,
+      "used_points": 686.6
+    },
+    {
+      "page": 3,
+      "title": "Ant colony algorithms and local search",
+      "bottom_content_y": 99.2,
+      "used_points": 646.8
+    },
+    {
+      "page": 4,
+      "title": "Software architecture and data provenance",
+      "bottom_content_y": 58.8,
+      "used_points": 687.2
+    },
+    {
+      "page": 5,
+      "title": "The overview and interactive 3D observatory",
+      "bottom_content_y": 47.5,
+      "used_points": 698.5
+    },
+    {
+      "page": 6,
+      "title": "The optimization laboratory",
+      "bottom_content_y": 48.9,
+      "used_points": 697.1
+    },
+    {
+      "page": 7,
+      "title": "Experimental design and measured results",
+      "bottom_content_y": 61.3,
+      "used_points": 684.7
+    },
+    {
+      "page": 8,
+      "title": "The interactive research presentation",
+      "bottom_content_y": 62.4,
+      "used_points": 683.6
+    },
+    {
+      "page": 9,
+      "title": "Documentation, reproduction and verification",
+      "bottom_content_y": 47.6,
+      "used_points": 698.4
+    },
+    {
+      "page": 10,
+      "title": "Conclusions, limitations and references",
+      "bottom_content_y": 135.6,
+      "used_points": 610.4
+    }
+  ],
+  "prose_word_count": 2483,
+  "pdf": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\output\\pdf\\PHEROMONE_Project_Report.pdf",
+  "html": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\output\\pdf\\PHEROMONE_Project_Report.html"
+}

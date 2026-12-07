@@ -1,0 +1,740 @@
+{
+  "schema_version": "1.0",
+  "project": "PHEROMONE",
+  "subtitle": "Emergent Intelligence for Vehicle Routing",
+  "tagline": "Order emerges from chaos.",
+  "fps": 24,
+  "master_resolution": [
+    1920,
+    1080
+  ],
+  "vertical_resolution": [
+    1080,
+    1920
+  ],
+  "safe_areas": {
+    "master_16_9": {
+      "title_safe_margin_pct": 5.0,
+      "action_safe_margin_pct": 3.5,
+      "hud_bottom_reserve_px": 140
+    },
+    "vertical_9_16": {
+      "crop_aspect": "9:16",
+      "horizontal_center_band_px": 608,
+      "top_safe_px": 220,
+      "bottom_safe_px": 280
+    }
+  },
+  "palette": {
+    "obsidian": "#080C12",
+    "graphite": "#152330",
+    "pheromone_mint": "#38E8B0",
+    "electric_blue": "#5CB8FF",
+    "amber": "#FFAD5C",
+    "ivory": "#EDEFE9",
+    "muted_slate": "#4A5A6B"
+  },
+  "route_styles": [
+    {
+      "vehicle_index": 0,
+      "hex": "#38E8B0",
+      "line_style": "solid",
+      "label": "Route V1"
+    },
+    {
+      "vehicle_index": 1,
+      "hex": "#5CB8FF",
+      "line_style": "dashed",
+      "label": "Route V2"
+    },
+    {
+      "vehicle_index": 2,
+      "hex": "#FFAD5C",
+      "line_style": "dotted",
+      "label": "Route V3"
+    },
+    {
+      "vehicle_index": 3,
+      "hex": "#EDEFE9",
+      "line_style": "dash_dot",
+      "label": "Route V4"
+    },
+    {
+      "vehicle_index": 4,
+      "hex": "#A78BFA",
+      "line_style": "long_dash",
+      "label": "Route V5"
+    }
+  ],
+  "execution_state": {
+    "blender_status": "UNEXECUTED_BLENDER_MISSING",
+    "blender_note": "Host inspection verified blender binary is absent (ADR-003). Scene builders remain runnable when Blender 4.x/5.x is provided.",
+    "webgl_fallback_pipeline": "studio/capture_webgl_media.py",
+    "inspiration_credit": "CertifiedCodeBoy/Robotics-project@dc8062817fd6ebf587fd0ab2c3a766510c0228da (ADR-002, philosophy only)"
+  },
+  "total_duration_sec": 66,
+  "total_frames": 1584,
+  "shots": [
+    {
+      "shot_id": "shot_01_city_wakes",
+      "index": 1,
+      "chapter": 1,
+      "title": "The City Wakes",
+      "duration_sec": 8,
+      "fps": 24,
+      "frame_range": [
+        1,
+        192
+      ],
+      "hold_frames": [
+        [
+          168,
+          192
+        ]
+      ],
+      "camera": {
+        "rig_type": "crane_arc",
+        "start_pos": [
+          18.5,
+          -22.0,
+          14.0
+        ],
+        "end_pos": [
+          11.0,
+          -16.5,
+          9.5
+        ],
+        "target_pos": [
+          0.0,
+          0.0,
+          1.2
+        ],
+        "lens_mm": 38.0,
+        "easing": "cubic_ease_out"
+      },
+      "trace_source": {
+        "trace_id": "trace_teaching_city_01",
+        "artifact_path": "artifacts/traces/teaching_demo.json",
+        "fallback_offline_path": "web/src/data/offline_traces.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "COMPUTED_INSTANCE_LAYOUT"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.5,
+          "t_end_sec": 4.2,
+          "kicker": "ACT 01 / THE CITY WAKES",
+          "headline": "Order emerges from chaos.",
+          "subline": "A single-depot fleet faces constrained customer demands across a combinatorial graph.",
+          "metric_binding": "instance.summary",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 4.4,
+          "t_end_sec": 7.6,
+          "kicker": "PROBLEM BOUNDARY",
+          "headline": "Serve every demand once. Never exceed Q.",
+          "subline": "Vehicles parked at depot 0 while customer demand beacons initialize.",
+          "metric_binding": "instance.capacity_and_customers",
+          "placement": "bottom_left"
+        }
+      ],
+      "narration_transcript_cue": "A stylized logistics grid wakes in obsidian dusk: a central depot pulses in electric blue while customer demand pins illuminate across the city.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_01_city_wakes.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_01_city_wakes",
+        "blender_mp4": "studio/renders/blender/mp4/shot_01_city_wakes.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_01_city_wakes.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_01_city_wakes.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_01_city_wakes.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_01_city_wakes.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_01_city_wakes.webm"
+      }
+    },
+    {
+      "shot_id": "shot_02_problem_overhead",
+      "index": 2,
+      "chapter": 2,
+      "title": "Inefficient Routing Overhead",
+      "duration_sec": 8,
+      "fps": 24,
+      "frame_range": [
+        1,
+        192
+      ],
+      "hold_frames": [
+        [
+          156,
+          192
+        ]
+      ],
+      "camera": {
+        "rig_type": "elevated_overhead_tilt",
+        "start_pos": [
+          0.0,
+          -14.0,
+          18.0
+        ],
+        "end_pos": [
+          0.0,
+          -4.5,
+          23.0
+        ],
+        "target_pos": [
+          0.0,
+          0.0,
+          0.4
+        ],
+        "lens_mm": 35.0,
+        "easing": "sine_in_out"
+      },
+      "trace_source": {
+        "trace_id": "trace_baseline_nn_01",
+        "artifact_path": "artifacts/traces/baseline_nn.json",
+        "fallback_offline_path": "web/src/data/offline_traces.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "VALIDATED_BASELINE_SOLUTION"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.4,
+          "t_end_sec": 4.0,
+          "kicker": "ACT 02 / THE PROBLEM",
+          "headline": "Greedy choices lock in crossing arcs.",
+          "subline": "Nearest Feasible Neighbor produces a valid baseline yet wastes depot-return distance.",
+          "metric_binding": "baseline.nn.cost_and_vehicles",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 4.2,
+          "t_end_sec": 7.6,
+          "kicker": "TSP VS CVRP",
+          "headline": "Capacity Q couples every partition.",
+          "subline": "Unlike TSP, closing a loop early or late reshapes every remaining vehicle route.",
+          "metric_binding": "baseline.nn.route_utilization",
+          "placement": "bottom_left"
+        }
+      ],
+      "narration_transcript_cue": "Camera climbs overhead to reveal crossing amber baseline routes from Nearest Feasible Neighbor and residual capacity limits.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_02_problem_overhead.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_02_problem_overhead",
+        "blender_mp4": "studio/renders/blender/mp4/shot_02_problem_overhead.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_02_problem_overhead.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_02_problem_overhead.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_02_problem_overhead.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_02_problem_overhead.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_02_problem_overhead.webm"
+      }
+    },
+    {
+      "shot_id": "shot_03_macro_ant_fork",
+      "index": 3,
+      "chapter": 3,
+      "title": "Nature's Algorithm \u2014 Macro Ant Fork",
+      "duration_sec": 8,
+      "fps": 24,
+      "frame_range": [
+        1,
+        192
+      ],
+      "hold_frames": [],
+      "camera": {
+        "rig_type": "macro_dolly",
+        "start_pos": [
+          -4.5,
+          -7.2,
+          2.2
+        ],
+        "end_pos": [
+          1.8,
+          -5.0,
+          4.0
+        ],
+        "target_pos": [
+          0.0,
+          0.5,
+          0.4
+        ],
+        "lens_mm": 65.0,
+        "easing": "cubic_in_out"
+      },
+      "trace_source": {
+        "trace_id": "illustration_stigmergy_fork",
+        "artifact_path": null,
+        "fallback_offline_path": null,
+        "is_illustrative_metaphor": true,
+        "data_provenance_label": "ILLUSTRATIVE_BIOLOGICAL_METAPHOR"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.4,
+          "t_end_sec": 4.0,
+          "kicker": "ACT 03 / ILLUSTRATIVE METAPHOR",
+          "headline": "Stigmergy: indirect coordination via environment.",
+          "subline": "Stylized explorers branch across short and long paths; faster loops accumulate stronger trails.",
+          "metric_binding": "static.illustration_disclaimer",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 4.2,
+          "t_end_sec": 7.6,
+          "kicker": "METAPHOR -> ALGORITHM",
+          "headline": "Artificial ants construct fleet solutions on a graph.",
+          "subline": "In software, evaporation rho prevents permanent lock-in while trail deposit reinforces shorter fleets.",
+          "metric_binding": "theory.evaporation_equation",
+          "placement": "bottom_left"
+        }
+      ],
+      "narration_transcript_cue": "Macro dolly tracks stylized ant explorers at a binary branch; illustrative metaphor transitions cleanly into graph nodes.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_03_macro_ant_fork.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_03_macro_ant_fork",
+        "blender_mp4": "studio/renders/blender/mp4/shot_03_macro_ant_fork.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_03_macro_ant_fork.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_03_macro_ant_fork.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_03_macro_ant_fork.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_03_macro_ant_fork.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_03_macro_ant_fork.webm"
+      }
+    },
+    {
+      "shot_id": "shot_04_capacity_decision",
+      "index": 4,
+      "chapter": 4,
+      "title": "Decisions at a Junction",
+      "duration_sec": 10,
+      "fps": 24,
+      "frame_range": [
+        1,
+        240
+      ],
+      "hold_frames": [
+        [
+          60,
+          144
+        ]
+      ],
+      "camera": {
+        "rig_type": "junction_focus_orbit",
+        "start_pos": [
+          -6.0,
+          -9.5,
+          6.2
+        ],
+        "end_pos": [
+          -2.2,
+          -8.0,
+          5.4
+        ],
+        "target_pos": [
+          -1.2,
+          0.8,
+          0.5
+        ],
+        "lens_mm": 50.0,
+        "easing": "sine_in_out"
+      },
+      "trace_source": {
+        "trace_id": "trace_teaching_city_01",
+        "event_filter": "candidates_scored",
+        "artifact_path": "artifacts/traces/teaching_demo.json",
+        "fallback_offline_path": "web/src/data/offline_traces.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "RECORDED_TRACE_STEP"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.4,
+          "t_end_sec": 5.0,
+          "kicker": "ACT 04 / FROZEN DECISION STEP",
+          "headline": "Feasibility masks closer customers.",
+          "subline": "Candidates exceeding residual capacity receive zero transition probability regardless of proximity.",
+          "metric_binding": "trace.candidates_scored.masked_reason",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 5.2,
+          "t_end_sec": 9.5,
+          "kicker": "ROULETTE & EXPLOITATION",
+          "headline": "p_ij balances memory tau^alpha and visibility eta^beta.",
+          "subline": "Recorded RNG draw selects the next stop strictly from normalized feasible probabilities.",
+          "metric_binding": "trace.candidates_scored.probabilities_and_rng",
+          "placement": "bottom_right"
+        }
+      ],
+      "narration_transcript_cue": "Action freezes at an actual recorded solver junction. Infeasible heavy nodes dim into muted slate while feasible candidates display exact tau, eta, and normalized probability weights.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_04_capacity_decision.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_04_capacity_decision",
+        "blender_mp4": "studio/renders/blender/mp4/shot_04_capacity_decision.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_04_capacity_decision.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_04_capacity_decision.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_04_capacity_decision.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_04_capacity_decision.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_04_capacity_decision.webm"
+      }
+    },
+    {
+      "shot_id": "shot_05_pheromone_evaporation",
+      "index": 5,
+      "chapter": 7,
+      "title": "Collective Memory",
+      "duration_sec": 8,
+      "fps": 24,
+      "frame_range": [
+        1,
+        192
+      ],
+      "hold_frames": [
+        [
+          160,
+          192
+        ]
+      ],
+      "camera": {
+        "rig_type": "sweeping_low_oblique",
+        "start_pos": [
+          12.0,
+          -14.0,
+          8.0
+        ],
+        "end_pos": [
+          -10.0,
+          -14.0,
+          9.5
+        ],
+        "target_pos": [
+          0.0,
+          0.0,
+          0.3
+        ],
+        "lens_mm": 40.0,
+        "easing": "cubic_in_out"
+      },
+      "trace_source": {
+        "trace_id": "trace_teaching_city_01",
+        "event_filter": "pheromone_snapshot",
+        "artifact_path": "artifacts/traces/teaching_demo.json",
+        "fallback_offline_path": "web/src/data/offline_traces.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "RECORDED_PHEROMONE_MATRIX"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.4,
+          "t_end_sec": 4.0,
+          "kicker": "ACT 05 / COLLECTIVE MEMORY",
+          "headline": "Evaporation clears stale trails; deposit reinforces structure.",
+          "subline": "Edge glow thickness encodes normalized pheromone tau_ij separately from the best-route layer.",
+          "metric_binding": "trace.pheromone_snapshot.before_after",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 4.2,
+          "t_end_sec": 7.6,
+          "kicker": "AS VS ACS UPDATE",
+          "headline": "Local decay diversifies; global deposit sharpens.",
+          "subline": "Only validated feasible solutions contribute pheromone reinforcement.",
+          "metric_binding": "trace.pheromone_delta.summary",
+          "placement": "bottom_left"
+        }
+      ],
+      "narration_transcript_cue": "Pheromone mint spline tubes pulse as evaporation attenuates noisy edges and iteration-best/best-so-far arcs brighten.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_05_pheromone_evaporation.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_05_pheromone_evaporation",
+        "blender_mp4": "studio/renders/blender/mp4/shot_05_pheromone_evaporation.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_05_pheromone_evaporation.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_05_pheromone_evaporation.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_05_pheromone_evaporation.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_05_pheromone_evaporation.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_05_pheromone_evaporation.webm"
+      }
+    },
+    {
+      "shot_id": "shot_06_fleet_convergence",
+      "index": 6,
+      "chapter": 13,
+      "title": "From Exploration to Optimization",
+      "duration_sec": 9,
+      "fps": 24,
+      "frame_range": [
+        1,
+        216
+      ],
+      "hold_frames": [
+        [
+          180,
+          216
+        ]
+      ],
+      "camera": {
+        "rig_type": "ascending_reveal",
+        "start_pos": [
+          -14.0,
+          -15.0,
+          7.5
+        ],
+        "end_pos": [
+          0.0,
+          -16.0,
+          17.5
+        ],
+        "target_pos": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "lens_mm": 35.0,
+        "easing": "cubic_ease_out"
+      },
+      "trace_source": {
+        "trace_id": "trace_hybrid_aco_01",
+        "artifact_path": "artifacts/traces/hybrid_aco_demo.json",
+        "fallback_offline_path": "web/src/data/offline_traces.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "VALIDATED_RUN_COMPARISON"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.5,
+          "t_end_sec": 4.4,
+          "kicker": "ACT 06 / FLEET CONVERGENCE",
+          "headline": "Decentralized loops untangle with 2-opt & relocate.",
+          "subline": "Side-by-side comparison on identical coordinates, rounding, and capacity constraints.",
+          "metric_binding": "comparison.baseline_vs_aco",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 4.6,
+          "t_end_sec": 8.5,
+          "kicker": "VALIDATED OBJECTIVE",
+          "headline": "Every displayed fleet passes independent verification.",
+          "subline": "Cost, vehicle count, and delta computed directly from solver artifacts.",
+          "metric_binding": "comparison.validated_delta",
+          "placement": "bottom_left"
+        }
+      ],
+      "narration_transcript_cue": "Camera ascends as stylized fleet vehicles glide along reordered piecewise routes alongside the frozen baseline comparison.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_06_fleet_convergence.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_06_fleet_convergence",
+        "blender_mp4": "studio/renders/blender/mp4/shot_06_fleet_convergence.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_06_fleet_convergence.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_06_fleet_convergence.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_06_fleet_convergence.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_06_fleet_convergence.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_06_fleet_convergence.webm"
+      }
+    },
+    {
+      "shot_id": "shot_07_evidence_comparison",
+      "index": 7,
+      "chapter": 14,
+      "title": "The Empirical Evidence",
+      "duration_sec": 9,
+      "fps": 24,
+      "frame_range": [
+        1,
+        216
+      ],
+      "hold_frames": [
+        [
+          168,
+          216
+        ]
+      ],
+      "camera": {
+        "rig_type": "static_architectural_frame",
+        "start_pos": [
+          0.0,
+          -18.0,
+          14.0
+        ],
+        "end_pos": [
+          3.5,
+          -17.5,
+          13.5
+        ],
+        "target_pos": [
+          0.0,
+          0.0,
+          0.8
+        ],
+        "lens_mm": 40.0,
+        "easing": "linear"
+      },
+      "trace_source": {
+        "trace_id": "benchmark_summary_v1",
+        "artifact_path": "artifacts/benchmarks/summary.json",
+        "fallback_offline_path": "web/src/data/benchmark_summary.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "REPRODUCIBLE_BENCHMARK_ARTIFACTS"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.4,
+          "t_end_sec": 4.4,
+          "kicker": "ACT 07 / EMPIRICAL EVIDENCE",
+          "headline": "Multi-seed distributions, never cherry-picked runs.",
+          "subline": "Convergence median/IQR bands, wall-clock Pareto curves, and local-search ablations.",
+          "metric_binding": "benchmarks.multi_seed_summary",
+          "placement": "top_left"
+        },
+        {
+          "t_start_sec": 4.6,
+          "t_end_sec": 8.5,
+          "kicker": "METHODOLOGICAL HONESTY",
+          "headline": "Recorded budgets, failure rates, and open limitations.",
+          "subline": "Heuristics show convergence bands, not mathematical optimality proofs.",
+          "metric_binding": "benchmarks.budget_and_limitations",
+          "placement": "bottom_left"
+        }
+      ],
+      "narration_transcript_cue": "Clean obsidian backdrop frames animated HTML/SVG benchmark telemetry from real multi-seed experiment CSVs over the dimmed architectural city.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_07_evidence_comparison.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_07_evidence_comparison",
+        "blender_mp4": "studio/renders/blender/mp4/shot_07_evidence_comparison.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_07_evidence_comparison.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_07_evidence_comparison.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_07_evidence_comparison.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_07_evidence_comparison.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_07_evidence_comparison.webm"
+      }
+    },
+    {
+      "shot_id": "shot_08_your_turn",
+      "index": 8,
+      "chapter": 18,
+      "title": "Your Turn \u2014 Interactive ACO Lab",
+      "duration_sec": 6,
+      "fps": 24,
+      "frame_range": [
+        1,
+        144
+      ],
+      "hold_frames": [
+        [
+          96,
+          144
+        ]
+      ],
+      "camera": {
+        "rig_type": "pull_back_finale",
+        "start_pos": [
+          6.0,
+          -14.0,
+          9.0
+        ],
+        "end_pos": [
+          14.0,
+          -21.0,
+          15.0
+        ],
+        "target_pos": [
+          0.0,
+          0.0,
+          0.8
+        ],
+        "lens_mm": 35.0,
+        "easing": "cubic_ease_out"
+      },
+      "trace_source": {
+        "trace_id": "trace_hybrid_aco_01",
+        "artifact_path": "artifacts/traces/hybrid_aco_demo.json",
+        "fallback_offline_path": "web/src/data/offline_traces.json",
+        "is_illustrative_metaphor": false,
+        "data_provenance_label": "VALIDATED_RUN_FINALE"
+      },
+      "html_cues": [
+        {
+          "t_start_sec": 0.4,
+          "t_end_sec": 5.6,
+          "kicker": "ACT 08 / INTERACTIVE LAB",
+          "headline": "Inspect every node, probability, and pheromone trail.",
+          "subline": "Launch the live CVRP solver or explore reproducible datasets and source artifacts.",
+          "metric_binding": "project.links_and_attribution",
+          "placement": "center_lower"
+        }
+      ],
+      "narration_transcript_cue": "Camera pulls back over the illuminated converged city grid as final interactive lab entry points appear.",
+      "expected_outputs": {
+        "blend_file": "studio/scenes/shot_08_your_turn.blend",
+        "blender_frames_dir": "studio/renders/blender/frames/shot_08_your_turn",
+        "blender_mp4": "studio/renders/blender/mp4/shot_08_your_turn.mp4",
+        "blender_webm": "studio/renders/blender/webm/shot_08_your_turn.webm",
+        "blender_poster": "studio/renders/blender/posters/shot_08_your_turn.png",
+        "webgl_poster": "studio/renders/webgl/posters/shot_08_your_turn.png",
+        "webgl_mp4": "studio/renders/webgl/clips/shot_08_your_turn.mp4",
+        "webgl_webm": "studio/renders/webgl/clips/shot_08_your_turn.webm"
+      }
+    }
+  ],
+  "teaser_cut": {
+    "title": "PHEROMONE \u2014 36s Portfolio Teaser",
+    "duration_sec": 36,
+    "fps": 24,
+    "aspect_variants": [
+      "16:9",
+      "9:16"
+    ],
+    "segments": [
+      {
+        "shot_id": "shot_01_city_wakes",
+        "trim_sec": [
+          0.0,
+          5.0
+        ]
+      },
+      {
+        "shot_id": "shot_02_problem_overhead",
+        "trim_sec": [
+          1.0,
+          6.0
+        ]
+      },
+      {
+        "shot_id": "shot_03_macro_ant_fork",
+        "trim_sec": [
+          0.5,
+          5.5
+        ]
+      },
+      {
+        "shot_id": "shot_04_capacity_decision",
+        "trim_sec": [
+          1.0,
+          7.0
+        ]
+      },
+      {
+        "shot_id": "shot_05_pheromone_evaporation",
+        "trim_sec": [
+          0.5,
+          5.5
+        ]
+      },
+      {
+        "shot_id": "shot_06_fleet_convergence",
+        "trim_sec": [
+          1.0,
+          6.5
+        ]
+      },
+      {
+        "shot_id": "shot_08_your_turn",
+        "trim_sec": [
+          0.0,
+          4.5
+        ]
+      }
+    ],
+    "expected_outputs": {
+      "webgl_teaser_16_9_mp4": "studio/renders/webgl/teaser/pheromone_teaser_16x9.mp4",
+      "webgl_teaser_16_9_webm": "studio/renders/webgl/teaser/pheromone_teaser_16x9.webm",
+      "webgl_teaser_9_16_mp4": "studio/renders/webgl/teaser/pheromone_teaser_9x16.mp4"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "instance": "E-n13-k4",
+    "algorithm": "as",
+    "n": 20,
+    "routes_counts": {
+      "4": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 275.0
+  },
+  {
+    "instance": "E-n13-k4",
+    "algorithm": "acs",
+    "n": 20,
+    "routes_counts": {
+      "4": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 279.5
+  },
+  {
+    "instance": "E-n13-k4",
+    "algorithm": "hybrid_aco",
+    "n": 20,
+    "routes_counts": {
+      "4": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 247.0
+  },
+  {
+    "instance": "P-n16-k8",
+    "algorithm": "as",
+    "n": 20,
+    "routes_counts": {
+      "8": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 450.0
+  },
+  {
+    "instance": "P-n16-k8",
+    "algorithm": "acs",
+    "n": 20,
+    "routes_counts": {
+      "8": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 450.0
+  },
+  {
+    "instance": "P-n16-k8",
+    "algorithm": "hybrid_aco",
+    "n": 20,
+    "routes_counts": {
+      "8": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 450.0
+  },
+  {
+    "instance": "B-n31-k5",
+    "algorithm": "as",
+    "n": 20,
+    "routes_counts": {
+      "5": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 719.5
+  },
+  {
+    "instance": "B-n31-k5",
+    "algorithm": "acs",
+    "n": 20,
+    "routes_counts": {
+      "5": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 732.5
+  },
+  {
+    "instance": "B-n31-k5",
+    "algorithm": "hybrid_aco",
+    "n": 20,
+    "routes_counts": {
+      "5": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 672.0
+  },
+  {
+    "instance": "A-n32-k5",
+    "algorithm": "as",
+    "n": 20,
+    "routes_counts": {
+      "5": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 887.0
+  },
+  {
+    "instance": "A-n32-k5",
+    "algorithm": "acs",
+    "n": 20,
+    "routes_counts": {
+      "5": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 962.5
+  },
+  {
+    "instance": "A-n32-k5",
+    "algorithm": "hybrid_aco",
+    "n": 20,
+    "routes_counts": {
+      "5": 20
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 785.0
+  },
+  {
+    "instance": "F-n72-k4",
+    "algorithm": "as",
+    "n": 10,
+    "routes_counts": {
+      "4": 10
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 351.0
+  },
+  {
+    "instance": "F-n72-k4",
+    "algorithm": "acs",
+    "n": 10,
+    "routes_counts": {
+      "4": 10
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 330.5
+  },
+  {
+    "instance": "F-n72-k4",
+    "algorithm": "hybrid_aco",
+    "n": 10,
+    "routes_counts": {
+      "4": 10
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 247.5
+  },
+  {
+    "instance": "M-n101-k10",
+    "algorithm": "as",
+    "n": 10,
+    "routes_counts": {
+      "10": 10
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 1043.5
+  },
+  {
+    "instance": "M-n101-k10",
+    "algorithm": "acs",
+    "n": 10,
+    "routes_counts": {
+      "10": 10
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 1082.5
+  },
+  {
+    "instance": "M-n101-k10",
+    "algorithm": "hybrid_aco",
+    "n": 10,
+    "routes_counts": {
+      "10": 10
+    },
+    "exceeds_historical_K": 0,
+    "median_cost": 848.5
+  }
+]

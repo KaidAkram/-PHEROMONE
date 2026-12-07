@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "stress-impossible-demand",
+  "name": "Stress: Impossible Demand (q_i > Q)",
+  "source": "synthetic",
+  "provenance": {
+    "url": null,
+    "sha256": null,
+    "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Synthetic infeasible fixture testing immediate q_i > Q infeasibility proof.",
+    "snapshot_date": "2026-12-02",
+    "fleet_policy_source": "synthetic"
+  },
+  "edge_weight_type": "EUC_2D",
+  "objective_unit": "integer_tsplib",
+  "depot_id": 0,
+  "nodes": [
+    {
+      "index": 0,
+      "original_id": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "demand": 0,
+      "is_depot": true
+    },
+    {
+      "index": 1,
+      "original_id": 1,
+      "x": 5.0,
+      "y": 0.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 2,
+      "original_id": 2,
+      "x": 0.0,
+      "y": 5.0,
+      "demand": 7,
+      "is_depot": false
+    },
+    {
+      "index": 3,
+      "original_id": 3,
+      "x": 8.0,
+      "y": 8.0,
+      "demand": 20,
+      "is_depot": false
+    },
+    {
+      "index": 4,
+      "original_id": 4,
+      "x": -5.0,
+      "y": 4.0,
+      "demand": 5,
+      "is_depot": false
+    }
+  ],
+  "capacity": 15,
+  "fleet_policy": {
+    "mode": "unrestricted",
+    "max_vehicles": null
+  },
+  "explicit_matrix": null,
+  "bks": {
+    "cost": null,
+    "min_vehicles": null,
+    "proven_optimal": true,
+    "comparable": false,
+    "source": "Proven infeasible: customer 3 demand (20) > capacity (15)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "verified_locally",
+  "python_tests": 49,
+  "python_warning": "Upstream Starlette/httpx deprecation",
+  "typescript_typecheck": "passed",
+  "replay": {
+    "fresh_mmas_checkpoints": 8,
+    "stagnation_resets": 7,
+    "maximum_matrix_error": 0,
+    "legacy_checks": 9
+  },
+  "study": {
+    "total_runs": 2759,
+    "standard_median_checks": 87,
+    "fixed_seed_reproductions": 12,
+    "all_costs_match": true
+  },
+  "changes": [
+    "MMAS actual initial trail and effective bound telemetry",
+    "Complete saved-best edge deposit telemetry and explicit stagnation reset events",
+    "Per-ant and elite local-search phase events",
+    "MMAS replay global evaporation/clamping/reset correctness and honest historical fallback",
+    "CLI MMAS/2-opt* availability and solve/replay option parity",
+    "Additional scalar experiment configuration metadata",
+    "Theory and architecture conventions aligned with implementation"
+  ],
+  "limits": [
+    "Preserved 2759-run corpus was not rerun in full",
+    "12 fixed-seed verification runs are supplementary, not added to study counts",
+    "No uncontended fresh wall-clock comparison during parallel development",
+    "No learned-model retraining: ACO is a stochastic optimization method"
+  ]
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "shot": "shot_01_city_wakes",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "web\\src\\data\\offline_traces.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_02_problem_overhead",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "web\\src\\data\\offline_traces.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_03_macro_ant_fork",
+    "provenance": "SYNTHETIC_STANDALONE_GEOMETRY_PREVIEW",
+    "source": null,
+    "instance_id": "standalone_geometry_preview",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_04_capacity_decision",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "web\\src\\data\\offline_traces.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_05_pheromone_evaporation",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "web\\src\\data\\offline_traces.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_06_fleet_convergence",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "web\\src\\data\\offline_traces.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_07_evidence_comparison",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "artifacts\\benchmarks\\summary.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "shot": "shot_08_your_turn",
+    "provenance": "ARTIFACT_TRACE",
+    "source": "web\\src\\data\\offline_traces.json",
+    "instance_id": "artifact_instance",
+    "nodes": 8,
+    "route_stops": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        7,
+        0
+      ]
+    ]
+  }
+]

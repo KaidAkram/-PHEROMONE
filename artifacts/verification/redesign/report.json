@@ -1,0 +1,675 @@
+{
+  "server_provenance": "pre-existing Vite source dev server, not isolated production preview",
+  "checks": {
+    "home": {
+      "completed": true,
+      "result": {
+        "matrix": true,
+        "grid": true,
+        "step_changed": true
+      }
+    },
+    "lab_readonly": {
+      "completed": true,
+      "result": {
+        "acs_alpha_locked": true,
+        "as_inactive_note": true,
+        "generated": true,
+        "compare": true,
+        "routes_click": true,
+        "live_solve": "isolated harness completed earlier; not repeated on user API"
+      }
+    },
+    "research": {
+      "completed": true,
+      "result": {
+        "figure_tabs": [
+          "Fig 1 \u00b7 Convergence",
+          "Fig 2 \u00b7 BKS Gaps",
+          "Fig 3 \u00b7 Pareto",
+          "Fig 4 \u00b7 Ablations",
+          "Fig 5 \u00b7 Sensitivity",
+          "Fig 6 \u00b7 Scaling"
+        ]
+      }
+    },
+    "presenter": {
+      "completed": true,
+      "result": {
+        "masked": true,
+        "chapter4_sandbox_text": "Skip to content\nPHEROMONE.\nOverview\nLaboratory\nResearch\nPresentation\nDocumentation\nSolver online\nRender quality preset\n3D High\n3D Balanced\n3D Low\n2D Accessible\nK\nPHEROMONE / RESEARCH DEFENSE\n04 / 18 \u00b7 Act II \u00b7 Theory\nCapacity Masking & Set F_i\nChapter index\n\nA real decision, precisely replayed: customer 3 is too heavy; customer 4 is already visited.\n\nRECORDED SOLVER TRACE\ntiny-6 \u00b7 seed 4\nDEPOT (0)\n1\nq=5\n2\nq=4\n3\nq=8\n4\nq=4\n5\nq=3\n6\nq=5\nR1 (SOLID) \u00b7 2 STOPS\nEvent 7 / iteration 1\nBest at event \u2014\n\nZero probability strictly outside capacity-feasible unvisited neighborhood F_i\n\nTHEORY / INSPECT\nHard Feasibility Manifold & Depot Fallback\nEquations\nInteractive\nCode\nRecorded decision\nInitial step \u00b7 seq 7\nLater nonuniform trail\n\ntiny-6 \u00b7 seq 7 \u00b7 current #2 \u00b7 remaining capacity 7\n\nRecorded choice #1 \u00b7 masked #3 (exceeds capacity), #4 (already visited)\n\nalpha (pheromone) = 1.0\nbeta (visibility) = 2.0\n\nEqual trails: alpha cancels in normalization. Select a later decision to inspect learned memory.\n\nCustomer\tRecorded p\tWhat-if p\n#1 \u00b7 q=5\t51.43%\t51.43%\n#3 \u00b7 q=8\t0.00%\tMASKED \u00b7 exceeds_capacity\n#4 \u00b7 q=4\t0.00%\tMASKED \u00b7 already_visited\n#5 \u00b7 q=3\t35.71%\t35.71%\n#6 \u00b7 q=5\t12.86%\t12.86%\n\nRecorded PCG64 draw 0.43345347 \u2192 customer #1.\n\nWhat-if values recompute the same recorded mask, tau and eta with the controls above. They do not rerun the solver or change the recorded choice.\n\n00:00\n01\n02\n03\n04\n05\n06\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n2D\n3D\n22m\nTheory\nNotes\nLab",
+        "matrix": true,
+        "help": true,
+        "chapter18": true
+      }
+    },
+    "docs": {
+      "completed": true,
+      "result": {
+        "palette": true
+      }
+    },
+    "viewport_1920x1080": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_1440x900": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_1280x800": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_768x1024": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/research": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_390x844": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/research": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_360x800": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/research": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        }
+      }
+    }
+  },
+  "viewports": {
+    "1920x1080": {
+      "/": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      }
+    },
+    "1440x900": {
+      "/": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      }
+    },
+    "1280x800": {
+      "/": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      }
+    },
+    "768x1024": {
+      "/": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/research": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      }
+    },
+    "390x844": {
+      "/": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/research": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      }
+    },
+    "360x800": {
+      "/": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/research": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      }
+    }
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "failed_requests": [],
+  "home_resources": [
+    {
+      "url": "http://127.0.0.1:5173/@vite/client",
+      "bytes": 182615
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/main.tsx?t=1796376192231",
+      "bytes": 3378
+    },
+    {
+      "url": "http://127.0.0.1:5173/@react-refresh",
+      "bytes": 113132
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=4c5bfd66",
+      "bytes": 1024
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=4c5bfd66",
+      "bytes": 37035
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=84ec2bff",
+      "bytes": 1646
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/space-grotesk/400.css",
+      "bytes": 2228
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/space-grotesk/500.css",
+      "bytes": 2228
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/space-grotesk/700.css",
+      "bytes": 2228
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/inter/400.css",
+      "bytes": 3682
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/inter/500.css",
+      "bytes": 3682
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/inter/600.css",
+      "bytes": 3682
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/jetbrains-mono/400.css",
+      "bytes": 3656
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/jetbrains-mono/700.css",
+      "bytes": 3656
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/jetbrains-mono/500.css",
+      "bytes": 3656
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/katex/dist/katex.min.css",
+      "bytes": 26004
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/styles/global.css?t=1796375071058",
+      "bytes": 10659
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/styles/editorial.css",
+      "bytes": 14922
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/App.tsx?t=1796376192231",
+      "bytes": 19650
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+      "bytes": 3861
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-DC5AMYBS.js?v=f9a77a17",
+      "bytes": 9510
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-RLJ2RCJQ.js?v=f9a77a17",
+      "bytes": 77818
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-MHB3ESSQ.js?v=f9a77a17",
+      "bytes": 1049
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-DYKRQPZ6.js?v=f9a77a17",
+      "bytes": 932032
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=5bc75351",
+      "bytes": 209236
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/services/apiClient.ts",
+      "bytes": 15657
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/Navbar.tsx?t=1796375069814",
+      "bytes": 24487
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/CommandPalette.tsx?t=1796375528519",
+      "bytes": 37257
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/pages/HomePage.tsx?t=1796376192231",
+      "bytes": 141239
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/lucide-react.js?v=d2fd8050",
+      "bytes": 869811
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/gsap.js?v=e27d279e",
+      "bytes": 170771
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/data/homeData.ts",
+      "bytes": 1766
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/gsap_ScrollTrigger.js?v=c343cdb8",
+      "bytes": 106591
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/engine/replayMachine.ts?t=1796374853570",
+      "bytes": 43569
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/LazyCityScene.tsx?t=1796376192231",
+      "bytes": 9349
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/SpatialMatrixNav.tsx?t=1796374949572",
+      "bytes": 24111
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/MathFormula.tsx",
+      "bytes": 4875
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/RouteMap2D.tsx?t=1796375453950",
+      "bytes": 56161
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/ConvergenceChart.tsx?t=1796375455196",
+      "bytes": 34774
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/data/instances.json?import",
+      "bytes": 58913
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/data/home_traces.json?import",
+      "bytes": 222107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/data/benchmark_summary.json?import",
+      "bytes": 200871
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/spatialMatrix.css",
+      "bytes": 3489
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/katex.js?v=f068fc5f",
+      "bytes": 484661
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/contracts/types.ts",
+      "bytes": 11149
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/three/CityScene3D.tsx?t=1796376192231",
+      "bytes": 154091
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2",
+      "bytes": 23664
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff2",
+      "bytes": 13388
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2",
+      "bytes": 24272
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2",
+      "bytes": 21168
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2",
+      "bytes": 21832
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2",
+      "bytes": 24452
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/katex/dist/fonts/KaTeX_Math-Italic.woff2",
+      "bytes": 16440
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/katex/dist/fonts/KaTeX_Main-Regular.woff2",
+      "bytes": 26272
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/katex/dist/fonts/KaTeX_Size2-Regular.woff2",
+      "bytes": 5208
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/katex/dist/fonts/KaTeX_Size1-Regular.woff2",
+      "bytes": 5468
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2",
+      "bytes": 13312
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-400-normal.woff2",
+      "bytes": 4228
+    },
+    {
+      "url": "http://127.0.0.1:8000/health",
+      "bytes": 0
+    },
+    {
+      "url": "http://127.0.0.1:8000/health",
+      "bytes": 0
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_fiber.js?v=a7960dd8",
+      "bytes": 5734
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three.js?v=fe2672f3",
+      "bytes": 62534
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/components/WebGLErrorBoundary.tsx?t=1796375534769",
+      "bytes": 4924
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_drei.js?v=d9b9fb72",
+      "bytes": 3914399
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-ZTLA6R3R.js?v=f9a77a17",
+      "bytes": 759633
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SJJUDFQD.js?v=f9a77a17",
+      "bytes": 1247330
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-S725DACQ.js?v=f9a77a17",
+      "bytes": 37368
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-XY7NUWS2.js?v=f9a77a17",
+      "bytes": 1292600
+    }
+  ]
+}

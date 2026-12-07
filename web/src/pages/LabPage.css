@@ -1,0 +1,271 @@
+/* PHEROMONE Lab — LoadSwift Dark Sidebar + Truck&Co Crisp Light Canvas + Violet/Lime Telemetry */
+.lab-workbench-outer {
+  background: #F2F4F3;
+  color: #000000;
+  min-height: calc(100svh - 74px);
+  width: 100%;
+}
+
+.lab-workbench {
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: 1.5rem clamp(1rem, 2.8vw, 2.75rem) 3.5rem;
+}
+
+.lab-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+.lab-eyebrow {
+  display: inline-block;
+  font: 700 0.72rem var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #496C87;
+}
+.lab-page-heading h1 {
+  font-size: clamp(1.9rem, 3.1vw, 2.8rem);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  color: #000000;
+  margin: 0.3rem 0 0.25rem;
+}
+.lab-page-heading p {
+  margin: 0;
+  color: #52576A;
+  font-size: 0.96rem;
+}
+
+.lab-header-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Truck&Co 4-Card KPI Strip */
+.lab-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+.lab-kpi-card {
+  background: #FFFFFF;
+  border: 1px solid #E4E6EF;
+  border-radius: 4px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  box-shadow: 0 6px 20px rgba(10, 12, 22, 0.03);
+}
+.lab-kpi-label {
+  font: 600 0.7rem var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #52576A;
+}
+.lab-kpi-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.lab-kpi-value {
+  font: 700 1.45rem/1.1 var(--font-display);
+  color: #000000;
+}
+.lab-kpi-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font: 700 0.68rem var(--font-mono);
+}
+.lab-kpi-pill--lime { background: #B6DFC3; color: #000000; }
+.lab-kpi-pill--violet { background: #496C87; color: #FFFFFF; }
+.lab-kpi-pill--dark { background: #000000; color: #B6DFC3; }
+
+/* Status Strip */
+.lab-status-bar {
+  background: #FFFFFF;
+  border: 1px solid #E4E6EF;
+  border-radius: 4px;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+/* Main 3-Column Grid */
+.lab-workbench .lab-grid {
+  grid-template-columns: 300px minmax(0, 1fr) 340px;
+  gap: 1.15rem;
+}
+
+/* LoadSwift Dark Rail Left Panel */
+.lab-workbench .lab-controls {
+  background: #132132;
+  color: #FFFFFF;
+  border: 1px solid #1E202B;
+  border-radius: 4px;
+  padding: 1.1rem !important;
+  gap: 0.75rem !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
+}
+.lab-controls h2 {
+  font-size: 0.76rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: #B6DFC3;
+  margin-bottom: 0.2rem;
+}
+.lab-workbench .lab-controls .field-label {
+  color: #C2C6D4;
+  font-size: 0.78rem;
+}
+.lab-workbench .lab-controls .field-input,
+.lab-workbench .lab-controls .field-select {
+  color-scheme: dark;
+  background: #1C3042;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  min-height: 38px;
+  border-radius: 10px;
+}
+.lab-workbench .lab-controls .field-select option {
+  background: #1C3042;
+  color: #FFFFFF;
+}
+.lab-workbench .lab-inspector .seg-capsule .seg-btn {
+  padding: 5px 10px;
+  font-size: 11.5px;
+}
+
+/* White Stage & Cards Center & Right */
+.lab-card-white {
+  background: #FFFFFF;
+  color: #000000;
+  border: 1px solid #E4E6EF;
+  border-radius: 4px;
+  box-shadow: 0 8px 28px rgba(10, 12, 22, 0.04);
+}
+
+.lab-workbench .lab-inspector {
+  background: #FFFFFF;
+  color: #000000;
+  border: 1px solid #E4E6EF;
+  border-radius: 4px;
+  padding: 1rem !important;
+  box-shadow: 0 8px 28px rgba(10, 12, 22, 0.04);
+}
+
+.lab-inspector .field-label { color: #52576A; font-weight: 600; }
+.lab-inspector .field-input,
+.lab-inspector .field-select {
+  background: #F2F4F3;
+  border: 1px solid #DCDFE9;
+  color: #000000;
+}
+
+.lab-inspector .panel-solid {
+  background: #F8F9FD;
+  color: #000000;
+  border: 1px solid #E4E6EF;
+  border-radius: 12px;
+}
+
+.lab-layer-pill {
+  border-radius: 999px;
+  padding: 4px 11px;
+  min-height: 28px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  border: 1px solid #DCDFE9;
+  background: #F2F4F3;
+  color: #52576A;
+  cursor: pointer;
+}
+.lab-layer-pill.is-on {
+  background: #000000;
+  color: #B6DFC3;
+  border-color: #000000;
+}
+
+/* Truck&Co Horizontal Fleet Strip */
+.lab-fleet-strip {
+  display: flex;
+  gap: 0.7rem;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+}
+.lab-fleet-card {
+  flex: 0 0 186px;
+  background: #FFFFFF;
+  border: 1px solid #E4E6EF;
+  border-radius: 4px;
+  padding: 0.72rem 0.85rem;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+.lab-fleet-card:hover {
+  border-color: #496C87;
+  transform: translateY(-2px);
+}
+.lab-fleet-card.is-selected {
+  border-color: #496C87;
+  background: #F7F4FF;
+  box-shadow: 0 8px 20px rgba(112, 150, 177, 0.12);
+}
+
+/* Route Timeline Bar */
+.lab-gantt-row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr) 52px;
+  gap: 0.65rem;
+  align-items: center;
+  font: 12px var(--font-mono);
+}
+.lab-gantt-track {
+  height: 16px;
+  border-radius: 999px;
+  background: #F0F1F7;
+  overflow: hidden;
+  padding: 2px;
+}
+.lab-gantt-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 260ms var(--ease-out-expo);
+}
+
+.lab-editor-fields { border: 0; margin: 0; padding: 0; min-width: 0; }
+.lab-editor-fields:disabled { opacity: 0.65; }
+.lab-editor-legend { font-size: 0.8rem; color: #52576A; font-weight: 600; padding: 0 0 0.5rem; }
+.lab-workbench input[type='range'] { min-height: 28px; accent-color: #496C87 !important; }
+
+@media (max-width: 1280px) {
+  .lab-workbench .lab-grid { grid-template-columns: 280px minmax(0, 1fr); }
+  .lab-workbench .lab-inspector { grid-column: 1 / -1; }
+}
+@media (max-width: 960px) {
+  .lab-kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .lab-workbench .lab-grid { grid-template-columns: minmax(0, 1fr); }
+  .lab-kpi-strip { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-workbench *, .lab-workbench *::before, .lab-workbench *::after { transition-duration: 0.01ms !important; }
+}

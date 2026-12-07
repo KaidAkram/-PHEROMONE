@@ -1,0 +1,89 @@
+{
+  "base": "http://127.0.0.1:5173",
+  "checks": {
+    "route_inspection_and_follow": {
+      "passed": true,
+      "result": "Route stops, distance99, capacity40, follow/release and close verified"
+    },
+    "spatial_layers_and_camera": {
+      "passed": true,
+      "result": "Layer lift, trail/architecture toggles, plan view and drag orbit verified"
+    },
+    "fullscreen": {
+      "passed": true,
+      "result": true
+    },
+    "artifact_bound_algorithm_comparison": {
+      "passed": true,
+      "result": "Saved costs380/458/364; independent comparison stays20.52%"
+    },
+    "spatial_navigation": {
+      "passed": true,
+      "result": "Nine real links; keyboard focus updates caption in both views"
+    },
+    "reduced_motion": {
+      "passed": true,
+      "result": "Reduced motion retains real3D stage"
+    },
+    "accessible_2d": {
+      "passed": true,
+      "result": "Accessible SVG with route inspection"
+    },
+    "responsive_1920": {
+      "passed": true,
+      "result": {
+        "width": 1920,
+        "overflow": false
+      }
+    },
+    "responsive_1440": {
+      "passed": true,
+      "result": {
+        "width": 1440,
+        "overflow": false
+      }
+    },
+    "responsive_1280": {
+      "passed": true,
+      "result": {
+        "width": 1280,
+        "overflow": false
+      }
+    },
+    "responsive_768": {
+      "passed": true,
+      "result": {
+        "width": 768,
+        "overflow": false
+      }
+    },
+    "responsive_390": {
+      "passed": true,
+      "result": {
+        "width": 390,
+        "overflow": false
+      }
+    },
+    "responsive_360": {
+      "passed": true,
+      "result": {
+        "width": 360,
+        "overflow": false
+      }
+    }
+  },
+  "page_errors": [],
+  "screenshots": [
+    "desktop_city.png",
+    "route_follow.png",
+    "separated_plan_layers.png",
+    "matrix_3D_Matrix.png",
+    "matrix_2D_Grid.png",
+    "home_768.png",
+    "observatory_768.png",
+    "home_390.png",
+    "observatory_390.png",
+    "home_360.png",
+    "observatory_360.png"
+  ]
+}

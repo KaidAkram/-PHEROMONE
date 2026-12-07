@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "provenance": "Independent aggregation of saved standard_runs.csv; includes validated incumbents regardless of termination status. Original historical records retained.",
+  "rows": [
+    {
+      "instance_id": "B-n31-k5",
+      "algorithm": "as",
+      "regime": "equal_wall_clock",
+      "runs": 15,
+      "valid_incumbents": 15,
+      "termination_counts": {
+        "feasible": 15
+      },
+      "budget_sec": 0.8,
+      "median_cost": 731.0,
+      "bks": 672.0,
+      "median_gap_pct": 8.779761904761905
+    },
+    {
+      "instance_id": "B-n31-k5",
+      "algorithm": "acs",
+      "regime": "equal_wall_clock",
+      "runs": 15,
+      "valid_incumbents": 15,
+      "termination_counts": {
+        "feasible": 15
+      },
+      "budget_sec": 0.8,
+      "median_cost": 772.0,
+      "bks": 672.0,
+      "median_gap_pct": 14.880952380952381
+    },
+    {
+      "instance_id": "B-n31-k5",
+      "algorithm": "hybrid_aco",
+      "regime": "equal_wall_clock",
+      "runs": 15,
+      "valid_incumbents": 15,
+      "termination_counts": {
+        "cancelled": 11,
+        "feasible": 4
+      },
+      "budget_sec": 0.8,
+      "median_cost": 672.0,
+      "bks": 672.0,
+      "median_gap_pct": 0.0
+    },
+    {
+      "instance_id": "A-n32-k5",
+      "algorithm": "as",
+      "regime": "equal_wall_clock",
+      "runs": 15,
+      "valid_incumbents": 15,
+      "termination_counts": {
+        "feasible": 15
+      },
+      "budget_sec": 0.8,
+      "median_cost": 976.0,
+      "bks": 784.0,
+      "median_gap_pct": 24.489795918367346
+    },
+    {
+      "instance_id": "A-n32-k5",
+      "algorithm": "acs",
+      "regime": "equal_wall_clock",
+      "runs": 15,
+      "valid_incumbents": 15,
+      "termination_counts": {
+        "feasible": 15
+      },
+      "budget_sec": 0.8,
+      "median_cost": 1041.0,
+      "bks": 784.0,
+      "median_gap_pct": 32.78061224489796
+    },
+    {
+      "instance_id": "A-n32-k5",
+      "algorithm": "hybrid_aco",
+      "regime": "equal_wall_clock",
+      "runs": 15,
+      "valid_incumbents": 15,
+      "termination_counts": {
+        "cancelled": 14,
+        "feasible": 1
+      },
+      "budget_sec": 0.8,
+      "median_cost": 796.0,
+      "bks": 784.0,
+      "median_gap_pct": 1.530612244897959
+    },
+    {
+      "instance_id": "F-n72-k4",
+      "algorithm": "as",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "feasible": 10
+      },
+      "budget_sec": 1.5,
+      "median_cost": 362.0,
+      "bks": 237.0,
+      "median_gap_pct": 52.74261603375527
+    },
+    {
+      "instance_id": "F-n72-k4",
+      "algorithm": "acs",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "feasible": 10
+      },
+      "budget_sec": 1.5,
+      "median_cost": 339.0,
+      "bks": 237.0,
+      "median_gap_pct": 43.037974683544306
+    },
+    {
+      "instance_id": "F-n72-k4",
+      "algorithm": "hybrid_aco",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "cancelled": 9,
+        "feasible": 1
+      },
+      "budget_sec": 1.5,
+      "median_cost": 263.5,
+      "bks": 237.0,
+      "median_gap_pct": 11.181434599156118
+    },
+    {
+      "instance_id": "M-n101-k10",
+      "algorithm": "as",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "feasible": 10
+      },
+      "budget_sec": 1.8,
+      "median_cost": 1106.5,
+      "bks": 820.0,
+      "median_gap_pct": 34.9390243902439
+    },
+    {
+      "instance_id": "M-n101-k10",
+      "algorithm": "acs",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "feasible": 10
+      },
+      "budget_sec": 1.8,
+      "median_cost": 1088.5,
+      "bks": 820.0,
+      "median_gap_pct": 32.743902439024396
+    },
+    {
+      "instance_id": "M-n101-k10",
+      "algorithm": "hybrid_aco",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "cancelled": 10
+      },
+      "budget_sec": 1.8,
+      "median_cost": 856.0,
+      "bks": 820.0,
+      "median_gap_pct": 4.390243902439025
+    },
+    {
+      "instance_id": "X-n101-k25",
+      "algorithm": "as",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "feasible": 10
+      },
+      "budget_sec": 1.8,
+      "median_cost": 37008.0,
+      "bks": 27591.0,
+      "median_gap_pct": 34.13069479177993
+    },
+    {
+      "instance_id": "X-n101-k25",
+      "algorithm": "acs",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "feasible": 10
+      },
+      "budget_sec": 1.8,
+      "median_cost": 36702.5,
+      "bks": 27591.0,
+      "median_gap_pct": 33.02344967561886
+    },
+    {
+      "instance_id": "X-n101-k25",
+      "algorithm": "hybrid_aco",
+      "regime": "equal_wall_clock",
+      "runs": 10,
+      "valid_incumbents": 10,
+      "termination_counts": {
+        "cancelled": 10
+      },
+      "budget_sec": 1.8,
+      "median_cost": 29908.5,
+      "bks": 27591.0,
+      "median_gap_pct": 8.399478090681743
+    },
+    {
+      "instance_id": "X-n200-k36",
+      "algorithm": "as",
+      "regime": "scaling_probe",
+      "runs": 3,
+      "valid_incumbents": 3,
+      "termination_counts": {
+        "feasible": 3
+      },
+      "budget_sec": 4.0,
+      "median_cost": 66272.0,
+      "bks": 58578.0,
+      "median_gap_pct": 13.134623920243095
+    },
+    {
+      "instance_id": "X-n200-k36",
+      "algorithm": "acs",
+      "regime": "scaling_probe",
+      "runs": 3,
+      "valid_incumbents": 3,
+      "termination_counts": {
+        "feasible": 3
+      },
+      "budget_sec": 4.0,
+      "median_cost": 66346.0,
+      "bks": 58578.0,
+      "median_gap_pct": 13.26095121035201
+    },
+    {
+      "instance_id": "X-n200-k36",
+      "algorithm": "hybrid_aco",
+      "regime": "scaling_probe",
+      "runs": 3,
+      "valid_incumbents": 3,
+      "termination_counts": {
+        "cancelled": 3
+      },
+      "budget_sec": 4.0,
+      "median_cost": 61657.0,
+      "bks": 58578.0,
+      "median_gap_pct": 5.256239543856055
+    },
+    {
+      "instance_id": "ORTEC-n242-k12",
+      "algorithm": "as",
+      "regime": "scaling_probe",
+      "runs": 3,
+      "valid_incumbents": 3,
+      "termination_counts": {
+        "feasible": 3
+      },
+      "budget_sec": 4.0,
+      "median_cost": 162629.0,
+      "bks": 123750.0,
+      "median_gap_pct": 31.417373737373737
+    },
+    {
+      "instance_id": "ORTEC-n242-k12",
+      "algorithm": "acs",
+      "regime": "scaling_probe",
+      "runs": 3,
+      "valid_incumbents": 3,
+      "termination_counts": {
+        "feasible": 3
+      },
+      "budget_sec": 4.0,
+      "median_cost": 146268.0,
+      "bks": 123750.0,
+      "median_gap_pct": 18.196363636363635
+    },
+    {
+      "instance_id": "ORTEC-n242-k12",
+      "algorithm": "hybrid_aco",
+      "regime": "scaling_probe",
+      "runs": 3,
+      "valid_incumbents": 3,
+      "termination_counts": {
+        "cancelled": 3
+      },
+      "budget_sec": 4.0,
+      "median_cost": 135754.0,
+      "bks": 123750.0,
+      "median_gap_pct": 9.70020202020202
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "configured_cap": 200,
+    "run_id": "32affdf0-dbe5-417e-b618-e2c84e61db4a",
+    "solver_status": "feasible",
+    "validation_valid": true,
+    "worker_sent_events": 201,
+    "worker_sent_terminal_types": [
+      "run_finished"
+    ],
+    "worker_sent_last_seq": 13980,
+    "buffered_events": 200,
+    "buffered_terminal_count": 0,
+    "buffered_last_type": "pheromone_snapshot",
+    "buffered_last_seq": 3497,
+    "persisted_events": 200,
+    "persisted_terminal_count": 0,
+    "reconnect": {
+      "events": 200,
+      "terminal_count": 0,
+      "done": true,
+      "subscription_queue_is_none": true
+    },
+    "http_export_status": 200,
+    "http_export_terminal_count": 0,
+    "http_sse_status": 200,
+    "http_sse_solver_terminal_present": false,
+    "http_sse_stream_end_present": true,
+    "detail_downsampled": true
+  },
+  {
+    "configured_cap": 20000,
+    "run_id": "648f55f1-200f-4132-acc6-597df3252db1",
+    "solver_status": "feasible",
+    "validation_valid": true,
+    "worker_sent_events": 13980,
+    "worker_sent_terminal_types": [
+      "run_finished"
+    ],
+    "worker_sent_last_seq": 13980,
+    "buffered_events": 13980,
+    "buffered_terminal_count": 1,
+    "buffered_last_type": "run_finished",
+    "buffered_last_seq": 13980,
+    "persisted_events": 13980,
+    "persisted_terminal_count": 1,
+    "reconnect": {
+      "events": 13980,
+      "terminal_count": 1,
+      "done": true,
+      "subscription_queue_is_none": true
+    },
+    "http_export_status": 200,
+    "http_export_terminal_count": 1,
+    "http_sse_status": 200,
+    "http_sse_solver_terminal_present": true,
+    "http_sse_stream_end_present": false,
+    "detail_downsampled": false
+  }
+]

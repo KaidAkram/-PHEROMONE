@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "table_rows_unchanged": 256,
+  "benchmark_files_unchanged": 29,
+  "summary_unchanged": true,
+  "generator": "experiments/generate_report.py",
+  "report": "docs/report.md"
+}

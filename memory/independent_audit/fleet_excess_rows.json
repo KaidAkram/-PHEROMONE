@@ -1,0 +1,22 @@
+[
+  {
+    "run_id": "aaefa841-e0bc-4012-a549-30907e117d9d",
+    "instance_id": "P-n16-k8",
+    "regime": "baseline",
+    "algorithm": "clarke_wright",
+    "seed": 0,
+    "vehicle_count": 9,
+    "status": "feasible",
+    "cost": 482.0
+  },
+  {
+    "run_id": "e73461cc-d8e1-493b-93ca-c36ae35353b4",
+    "instance_id": "F-n72-k4",
+    "regime": "baseline",
+    "algorithm": "clarke_wright",
+    "seed": 0,
+    "vehicle_count": 5,
+    "status": "feasible",
+    "cost": 254.0
+  }
+]

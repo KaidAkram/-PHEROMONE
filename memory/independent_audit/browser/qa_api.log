@@ -1,0 +1,20 @@
+INFO:     Started server process [45424]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8017 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63205 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63215 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64537 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "GET /instances HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "OPTIONS /runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "POST /runs HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64556 - "GET /runs/d3769afb-7247-4426-8ef9-e6193d582524/events?after_seq=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "GET /runs/d3769afb-7247-4426-8ef9-e6193d582524/result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "POST /runs HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64556 - "GET /runs/156c5cd0-a77e-4b3b-bde4-87309f15979e/events?after_seq=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64661 - "POST /runs/156c5cd0-a77e-4b3b-bde4-87309f15979e/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "GET /runs/156c5cd0-a77e-4b3b-bde4-87309f15979e/result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64556 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60857 - "GET /health HTTP/1.1" 200 OK

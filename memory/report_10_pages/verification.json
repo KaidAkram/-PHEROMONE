@@ -1,0 +1,169 @@
+{
+  "pdf_pages": 10,
+  "pages": [
+    {
+      "page": 1,
+      "characters": 1835,
+      "images": 1,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-01.png"
+    },
+    {
+      "page": 2,
+      "characters": 2025,
+      "images": 3,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-02.png"
+    },
+    {
+      "page": 3,
+      "characters": 2488,
+      "images": 2,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-03.png"
+    },
+    {
+      "page": 4,
+      "characters": 2281,
+      "images": 0,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-04.png"
+    },
+    {
+      "page": 5,
+      "characters": 1391,
+      "images": 3,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-05.png"
+    },
+    {
+      "page": 6,
+      "characters": 2234,
+      "images": 2,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-06.png"
+    },
+    {
+      "page": 7,
+      "characters": 2152,
+      "images": 1,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-07.png"
+    },
+    {
+      "page": 8,
+      "characters": 1610,
+      "images": 3,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-08.png"
+    },
+    {
+      "page": 9,
+      "characters": 2155,
+      "images": 1,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-09.png"
+    },
+    {
+      "page": 10,
+      "characters": 2903,
+      "images": 0,
+      "path": "C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\report_10_pages\\qa\\page-10.png"
+    }
+  ],
+  "html_pages": 10,
+  "html_page_errors": [],
+  "html_broken_images": 0,
+  "html_block_collisions": [],
+  "html_intrinsic_extent_diagnostics": [
+    {
+      "i": 4,
+      "overflow": 4
+    },
+    {
+      "i": 11,
+      "overflow": 6
+    },
+    {
+      "i": 12,
+      "overflow": 4
+    },
+    {
+      "i": 13,
+      "overflow": 6
+    },
+    {
+      "i": 14,
+      "overflow": 4
+    },
+    {
+      "i": 17,
+      "overflow": 4
+    },
+    {
+      "i": 23,
+      "overflow": 4
+    },
+    {
+      "i": 24,
+      "overflow": 10
+    },
+    {
+      "i": 25,
+      "overflow": 6
+    },
+    {
+      "i": 26,
+      "overflow": 4
+    },
+    {
+      "i": 27,
+      "overflow": 6
+    },
+    {
+      "i": 33,
+      "overflow": 4
+    },
+    {
+      "i": 36,
+      "overflow": 5
+    },
+    {
+      "i": 44,
+      "overflow": 4
+    },
+    {
+      "i": 45,
+      "overflow": 4
+    },
+    {
+      "i": 49,
+      "overflow": 4
+    },
+    {
+      "i": 56,
+      "overflow": 4
+    },
+    {
+      "i": 67,
+      "overflow": 4
+    },
+    {
+      "i": 69,
+      "overflow": 9
+    },
+    {
+      "i": 79,
+      "overflow": 4
+    },
+    {
+      "i": 80,
+      "overflow": 4
+    },
+    {
+      "i": 81,
+      "overflow": 4
+    },
+    {
+      "i": 91,
+      "overflow": 4
+    },
+    {
+      "i": 95,
+      "overflow": 7
+    }
+  ],
+  "pdf_visual_review_all_ten_pages": "passed",
+  "web_typecheck": "passed"
+}

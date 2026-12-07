@@ -1,0 +1,62 @@
+{
+  "base": "http://127.0.0.1:5173",
+  "checks": {
+    "home_camera_and_selection_rendering": {
+      "passed": true,
+      "result": {
+        "zoom_changed_fraction": 0.14395,
+        "reset_difference": 9e-05,
+        "focus_changed_fraction": 0.40629,
+        "drag_changed_fraction": 0.13381,
+        "follow_changed_fraction": 0.49339
+      }
+    },
+    "presenter_rendered_camera_and_exact_replay": {
+      "passed": true,
+      "result": {
+        "zoom_changed_fraction": 0.1365,
+        "focus_changed_fraction": 0.40814,
+        "exact_event_steps": true,
+        "teaching_decision_preserved": true
+      }
+    },
+    "accessible_fallback": {
+      "passed": true,
+      "result": true
+    },
+    "paused_scene_stops_continuous_rendering": {
+      "passed": true,
+      "result": {
+        "draw_calls_400ms_running": 2176,
+        "draw_calls_400ms_paused": 0,
+        "draw_calls_400ms_auto_orbit": 1920
+      }
+    },
+    "responsive_1920": {
+      "passed": true,
+      "result": true
+    },
+    "responsive_1440": {
+      "passed": true,
+      "result": true
+    },
+    "responsive_1280": {
+      "passed": true,
+      "result": true
+    },
+    "responsive_768": {
+      "passed": true,
+      "result": true
+    },
+    "responsive_390": {
+      "passed": true,
+      "result": true
+    },
+    "responsive_360": {
+      "passed": true,
+      "result": true
+    }
+  },
+  "page_errors": [],
+  "console_errors": []
+}

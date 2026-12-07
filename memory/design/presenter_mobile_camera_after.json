@@ -1,0 +1,18 @@
+{
+  "viewport": {
+    "width": 360,
+    "height": 800
+  },
+  "page_errors": [],
+  "console_errors": [],
+  "failed_requests": [],
+  "url": "http://127.0.0.1:5173/present?chapter=4",
+  "canvas": {
+    "x": 20,
+    "y": 378.40625,
+    "width": 320,
+    "height": 308
+  },
+  "overflow": false,
+  "labels": "#2 \u00b7 q 4\nGraph connections \u00b7 illustrative city"
+}

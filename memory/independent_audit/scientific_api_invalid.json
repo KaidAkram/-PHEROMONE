@@ -1,0 +1,27 @@
+[
+  {
+    "case": "custom_depot_mismatch",
+    "status_code": 500,
+    "response_body": "{\"error\":{\"code\":\"INTERNAL_SERVER_ERROR\",\"message\":\"Unexpected server error: TypeError\",\"details\":null}}"
+  },
+  {
+    "case": "hybrid_no_local_search",
+    "status_code": 500,
+    "response_body": "{\"error\":{\"code\":\"INTERNAL_SERVER_ERROR\",\"message\":\"Unexpected server error: TypeError\",\"details\":null}}"
+  },
+  {
+    "case": "beta_nan",
+    "status_code": 422,
+    "response_body": "{\"error\":{\"code\":\"INVALID_CONFIG\",\"message\":\"RunConfig failed schema validation.\",\"details\":[{\"type\":\"greater_than_equal\",\"loc\":[\"beta\"],\"msg\":\"Input should be greater than or equal to 0\",\"input\":\"NaN\",\"ctx\":{\"ge\":0.0},\"url\":\"https://errors.pydantic.dev/2.13/v/greater_than_equal\"}]}}"
+  },
+  {
+    "case": "beta_infinity",
+    "status_code": 500,
+    "response_body": "{\"error\":{\"code\":\"INTERNAL_SERVER_ERROR\",\"message\":\"Unexpected server error: TypeError\",\"details\":null}}"
+  },
+  {
+    "case": "missing_algorithm",
+    "status_code": 422,
+    "response_body": "{\"error\":{\"code\":\"INVALID_CONFIG\",\"message\":\"RunConfig failed schema validation.\",\"details\":[{\"type\":\"missing\",\"loc\":[\"algorithm\"],\"msg\":\"Field required\",\"input\":{\"instance_id\":\"tiny-6\"},\"url\":\"https://errors.pydantic.dev/2.13/v/missing\"}]}}"
+  }
+]

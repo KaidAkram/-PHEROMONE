@@ -1,0 +1,360 @@
+{
+  "tests": {
+    "home_flows": {
+      "executed": false,
+      "error": "Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 95, in home\n    shot(page,'home_act04')\n    ~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 38, in shot\n    page.screenshot(path=str(path))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 20272, in screenshot\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.screenshot(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<13 lines>...\n        )\n        ^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\page.py\", line 1056, in screenshot\n    result = await self._channel.screenshot(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<12 lines>...\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n\n"
+    },
+    "lab_live_controls_scrub_cancel_compare": {
+      "executed": false,
+      "error": "Locator.select_option: Timeout 8000ms exceeded.\nCall log:\n  - waiting for get_by_label(\"Algorithm\", exact=True)\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 103, in live_lab\n    algo.select_option('acs'); locked=page.get_by_label('alpha (locked)',exact=True).is_disabled()\n    ~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 13201, in select_option\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.select_option(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<7 lines>...\n        )\n        ^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\locator.py\", line 779, in select_option\n    return await self._frame.select_option(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<9 lines>...\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\frame.py\", line 1051, in select_option\n    await self._channel.selectOption(\n    ...<6 lines>...\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.select_option: Timeout 8000ms exceeded.\nCall log:\n  - waiting for get_by_label(\"Algorithm\", exact=True)\n\n"
+    },
+    "research_tabs": {
+      "executed": false,
+      "error": "Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 139, in research\n    shot(page,'research')\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 38, in shot\n    page.screenshot(path=str(path))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 20272, in screenshot\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.screenshot(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<13 lines>...\n        )\n        ^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\page.py\", line 1056, in screenshot\n    result = await self._channel.screenshot(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<12 lines>...\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n\n"
+    },
+    "presenter_ch4_ch18_sandbox_matrix": {
+      "executed": false,
+      "error": "Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 148, in presenter\n    shot(page,'present_ch4_sandbox')\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 38, in shot\n    page.screenshot(path=str(path))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 20272, in screenshot\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.screenshot(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<13 lines>...\n        )\n        ^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\page.py\", line 1056, in screenshot\n    result = await self._channel.screenshot(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<12 lines>...\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n\n"
+    },
+    "docs_navigation_palette": {
+      "executed": false,
+      "error": "Page.goto: Timeout 8000ms exceeded.\nCall log:\n  - navigating to \"http://127.0.0.1:3000/docs\", waiting until \"networkidle\"\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 161, in docs\n    load(page,'/docs')\n    ~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 51, in load\n    page.goto(BASE + route, wait_until='networkidle')\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 18561, in goto\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.goto(\n        ^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n        )\n        ^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\page.py\", line 600, in goto\n    return await self._main_frame.goto(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        url=url, timeout=timeout, wait_until=wait_until, referer=referer\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\frame.py\", line 217, in goto\n    await self._channel.goto(\n    ...<4 lines>...\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Page.goto: Timeout 8000ms exceeded.\nCall log:\n  - navigating to \"http://127.0.0.1:3000/docs\", waiting until \"networkidle\"\n\n"
+    },
+    "viewport_1920x1080": {
+      "executed": true,
+      "value": {
+        "/": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/lab": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/research": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/present?chapter=4": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/docs": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        }
+      }
+    },
+    "viewport_1440x900": {
+      "executed": true,
+      "value": {
+        "/": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/lab": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/research": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/present?chapter=4": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/docs": {
+          "scrollWidth": 1440,
+          "width": 1440,
+          "overflow": false,
+          "offscreen": []
+        }
+      }
+    },
+    "viewport_1280x800": {
+      "executed": true,
+      "value": {
+        "/": {
+          "scrollWidth": 1280,
+          "width": 1280,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/lab": {
+          "scrollWidth": 1280,
+          "width": 1280,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/research": {
+          "scrollWidth": 1280,
+          "width": 1280,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/present?chapter=4": {
+          "scrollWidth": 1280,
+          "width": 1280,
+          "overflow": false,
+          "offscreen": []
+        },
+        "/docs": {
+          "scrollWidth": 1280,
+          "width": 1280,
+          "overflow": false,
+          "offscreen": []
+        }
+      }
+    },
+    "viewport_768x1024": {
+      "executed": false,
+      "error": "Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n    15 \u00d7 locator resolved to hidden <h1>Solver Configuration</h1>\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 174, in viewport_probe\n    load(page,route)\n    ~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 52, in load\n    page.locator('h1').wait_for()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 13663, in wait_for\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.wait_for(state=state, timeout=to_milliseconds(timeout))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\locator.py\", line 943, in wait_for\n    await self._frame._channel.waitForSelector(\n    ...<5 lines>...\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n    15 \u00d7 locator resolved to hidden <h1>Solver Configuration</h1>\n\n"
+    },
+    "viewport_390x844": {
+      "executed": false,
+      "error": "Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n    19 \u00d7 locator resolved to hidden <h1>Solver Configuration</h1>\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 174, in viewport_probe\n    load(page,route)\n    ~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 52, in load\n    page.locator('h1').wait_for()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 13663, in wait_for\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.wait_for(state=state, timeout=to_milliseconds(timeout))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\locator.py\", line 943, in wait_for\n    await self._frame._channel.waitForSelector(\n    ...<5 lines>...\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n    19 \u00d7 locator resolved to hidden <h1>Solver Configuration</h1>\n\n"
+    },
+    "viewport_360x800": {
+      "executed": false,
+      "error": "Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n    19 \u00d7 locator resolved to hidden <h1>Solver Configuration</h1>\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 174, in viewport_probe\n    load(page,route)\n    ~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 52, in load\n    page.locator('h1').wait_for()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 13663, in wait_for\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.wait_for(state=state, timeout=to_milliseconds(timeout))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\locator.py\", line 943, in wait_for\n    await self._frame._channel.waitForSelector(\n    ...<5 lines>...\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"h1\") to be visible\n    19 \u00d7 locator resolved to hidden <h1>Solver Configuration</h1>\n\n"
+    },
+    "offline_reduced_motion": {
+      "executed": false,
+      "error": "Locator.is_disabled: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Run Live Solve\", exact=True)\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 190, in offline\n    disabled=op.get_by_role('button',name='Run Live Solve',exact=True).is_disabled()\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 12553, in is_disabled\n    self._sync(self._impl_obj.is_disabled(timeout=to_milliseconds(timeout)))\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\locator.py\", line 671, in is_disabled\n    return await self._frame.is_disabled(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        self._selector, strict=True, timeout=timeout\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\frame.py\", line 969, in is_disabled\n    await self._channel.isDisabled(\n        selector=selector, strict=strict, timeout=self._timeout(timeout)\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.is_disabled: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Run Live Solve\", exact=True)\n\n"
+    },
+    "defect_generated_scenario": {
+      "executed": false,
+      "error": "Page.expect_response: Timeout 8000ms exceeded while waiting for event \"response\"",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 205, in generated_invalid\n    dp.get_by_role('button',name='Gen Clustered (16)',exact=True).click()\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 89, in __exit__\n    self._event.value\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 54, in value\n    raise exception\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\page.py\", line 817, in result\n    result = await wait\n             ^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\waiter.py\", line 201, in wait_for_promise\n    raise rewrite_error_message(\n        e, str(e) + format_log_recording(self._logs)\n    ) from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\waiter.py\", line 184, in wait_for_promise\n    result = await race([promise, *self._failures])\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\tasks.py\", line 131, in race\n    return winner.result()\n           ~~~~~~~~~~~~~^^\nplaywright._impl._errors.TimeoutError: Page.expect_response: Timeout 8000ms exceeded while waiting for event \"response\"\n"
+    },
+    "defect_invalid_import": {
+      "executed": false,
+      "error": "Locator.set_input_files: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\")\n",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 28, in check\n    value = fn()\n  File \"C:\\Users\\Akram KAID\\Desktop\\Project vision \u2014 PHEROMONE\\memory\\independent_audit\\browser_extended.py\", line 215, in invalid_import\n    load(dp,'/lab')\n    ~~~~^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\sync_api\\_generated.py\", line 13376, in set_input_files\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.set_input_files(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n        )\n        ^\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\locator.py\", line 841, in set_input_files\n    return await self._frame.set_input_files(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n    )\n    ^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\frame.py\", line 1072, in set_input_files\n    await self._channel.setInputFiles(\n    ...<8 lines>...\n    )\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Akram KAID\\AppData\\Roaming\\Python\\Python313\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.set_input_files: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\")\n\n"
+    }
+  },
+  "baseline_errors": [],
+  "baseline_console_errors": [],
+  "baseline_http_errors": [],
+  "baseline_request_failures": [
+    {
+      "url": "http://127.0.0.1:3000/assets/three-vendor-Jnlw8Iyn.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/offline-traces-D42PfbR0.js",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "viewports": {
+    "1920x1080": {
+      "/": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/lab": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/research": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/present?chapter=4": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/docs": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      }
+    },
+    "1440x900": {
+      "/": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/lab": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/research": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/present?chapter=4": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/docs": {
+        "scrollWidth": 1440,
+        "width": 1440,
+        "overflow": false,
+        "offscreen": []
+      }
+    },
+    "1280x800": {
+      "/": {
+        "scrollWidth": 1280,
+        "width": 1280,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/lab": {
+        "scrollWidth": 1280,
+        "width": 1280,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/research": {
+        "scrollWidth": 1280,
+        "width": 1280,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/present?chapter=4": {
+        "scrollWidth": 1280,
+        "width": 1280,
+        "overflow": false,
+        "offscreen": []
+      },
+      "/docs": {
+        "scrollWidth": 1280,
+        "width": 1280,
+        "overflow": false,
+        "offscreen": []
+      }
+    }
+  },
+  "screenshots": [],
+  "expected_defects": {},
+  "chromium": "158.0.8127.18",
+  "home_initial_resources": [
+    {
+      "url": "http://127.0.0.1:3000/assets/index-DyHgeI_Q.js",
+      "bytes": 75440,
+      "decoded": 373451
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/gsap-vendor-DdEiTQuA.js",
+      "bytes": 27953,
+      "decoded": 70895
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/three-vendor-Jnlw8Iyn.js",
+      "bytes": 280581,
+      "decoded": 1011171
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/index-D5fzXSsQ.css",
+      "bytes": 31484,
+      "decoded": 81269
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/katex-vendor-uLN8M5ZI.js",
+      "bytes": 77494,
+      "decoded": 261058
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/offline-traces-D42PfbR0.js",
+      "bytes": 561125,
+      "decoded": 6419068
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/CityScene3D-lpy_woa1.js",
+      "bytes": 4751,
+      "decoded": 12526
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/inter-latin-400-normal-C38fXH4l.woff2",
+      "bytes": 23664,
+      "decoded": 23664
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/inter-latin-600-normal-LgqL8muc.woff2",
+      "bytes": 24452,
+      "decoded": 24452
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/jetbrains-mono-latin-700-normal-BYuf6tUa.woff2",
+      "bytes": 21908,
+      "decoded": 21908
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
+      "bytes": 21168,
+      "decoded": 21168
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/space-grotesk-latin-700-normal-RjhwGPKo.woff2",
+      "bytes": 12840,
+      "decoded": 12840
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+      "bytes": 16440,
+      "decoded": 16440
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+      "bytes": 26272,
+      "decoded": 26272
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+      "bytes": 5468,
+      "decoded": 5468
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/inter-latin-500-normal-Cerq10X2.woff2",
+      "bytes": 24272,
+      "decoded": 24272
+    }
+  ]
+}

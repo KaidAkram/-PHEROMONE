@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-06T15:39:39+00:00",
+  "python_version": "3.13.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpu_count": 20,
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.18.0",
+  "matplotlib_version": "3.11.0",
+  "git_revision": null,
+  "execution_mode": "sequential_single_core_per_run"
+}

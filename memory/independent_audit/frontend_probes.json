@@ -1,0 +1,299 @@
+{
+  "generated_at_utc": "2026-12-04T00:09:34.816Z",
+  "node_version": "v24.14.1",
+  "methodology": "No application changes. Production replay TS transpiled and executed. Generator is a source-mirrored payload checked by production Python schema; browser behavior is not asserted here.",
+  "source_sha256": {
+    "web/src/engine/replayMachine.ts": "51fd28e1094133dd5d410d8ab7843772bb1107f271fef2d3ce669ce166085691",
+    "web/src/pages/LabPage.tsx": "a8a4608bd7329e12bdb5c712d381aca9114294dfbd7ff3c6b9c4815015a6a1b3",
+    "web/src/pages/PresentPage.tsx": "c70dbbcb64bea82febf0aa3db264e2c65e90333a01ad0b6dc7d08e38f656f7d2",
+    "solver/schemas.py": "230ec1ac67b70e9f5dc56c41c4c6a5714067688648f6849b8d7dc56705bf734e",
+    "artifacts/traces/an32_acs.json": "7dfbf155eb429a243222804b64ad9b95e5290256a8fd691e0f3042b3a74914a8",
+    "artifacts/traces/tiny6_as_teaching.json": "d3c2826b0e041bc193069bb691afab47252411ef15c944cf20d3415cac13b26e",
+    "web/src/data/offline_traces.json": "c1dbdfd707d92068b1f2fe67eaca5be2fbd5a38660470d48501968da4a11d65d"
+  },
+  "benchmark_snapshot": {
+    "evidence_kind": "executed_production_replay",
+    "artifact": "artifacts/traces/an32_acs.json",
+    "event_index": 9,
+    "seq": 10,
+    "iteration": 5,
+    "payload_matrix": null,
+    "authoritative_top_edge": {
+      "u": 19,
+      "v": 29,
+      "tau": 0.0002185645822046703
+    },
+    "reconstructed_matrix_value_at_authoritative_edge": 0.00002817298211015636,
+    "authoritative_edge_present_in_reconstructed_top_45": false,
+    "reconstructed_first_edge": {
+      "u": 0,
+      "v": 1,
+      "tau": 0.00002817298211015636
+    },
+    "source_references": [
+      "web/src/engine/replayMachine.ts:263",
+      "web/src/engine/replayMachine.ts:313"
+    ]
+  },
+  "teaching_delta": {
+    "evidence_kind": "executed_production_replay",
+    "artifact": "artifacts/traces/tiny6_as_teaching.json",
+    "delta_seq": 71,
+    "subsequent_snapshot_seq": 73,
+    "intervening_event_types": [
+      "iteration_finished"
+    ],
+    "mismatch_count": 5,
+    "mismatches": [
+      {
+        "u": 1,
+        "v": 4,
+        "reconstructed": 0.0021645021645021645,
+        "authoritative": 0.001948051948051948
+      },
+      {
+        "u": 1,
+        "v": 5,
+        "reconstructed": 0.0021645021645021645,
+        "authoritative": 0.001948051948051948
+      },
+      {
+        "u": 2,
+        "v": 6,
+        "reconstructed": 0.0021645021645021645,
+        "authoritative": 0.001948051948051948
+      },
+      {
+        "u": 3,
+        "v": 6,
+        "reconstructed": 0.0021645021645021645,
+        "authoritative": 0.001948051948051948
+      },
+      {
+        "u": 5,
+        "v": 6,
+        "reconstructed": 0.0021645021645021645,
+        "authoritative": 0.001948051948051948
+      }
+    ],
+    "source_references": [
+      "web/src/engine/replayMachine.ts:244"
+    ]
+  },
+  "presenter_probability": {
+    "evidence_kind": "artifact_comparison_and_source_mirrored_calculation",
+    "source": "web/src/pages/PresentPage.tsx:588",
+    "actual_trace_sequence_7": {
+      "schema_version": "1.0",
+      "run_id": "44fb1c53-44df-4c57-82be-398ce35da3c9",
+      "seq": 7,
+      "seed": 4,
+      "iteration": 1,
+      "ant_id": 0,
+      "event_type": "candidates_scored",
+      "monotonic_ts_ms": 0.5251000402495265,
+      "payload": {
+        "vehicle_index": 0,
+        "current_node": 2,
+        "current_load": 8,
+        "capacity": 15,
+        "remaining_capacity": 7,
+        "candidate_list_used": false,
+        "candidates": [
+          {
+            "node": 1,
+            "demand": 5,
+            "feasible": true,
+            "mask_reason": null,
+            "tau": 0.0021645021645021645,
+            "eta": 0.2,
+            "score": 0.00008658008658008658,
+            "prob": 0.514285714285714
+          },
+          {
+            "node": 3,
+            "demand": 8,
+            "feasible": false,
+            "mask_reason": "exceeds_capacity",
+            "tau": 0.0021645021645021645,
+            "eta": 0.5,
+            "score": 0,
+            "prob": 0
+          },
+          {
+            "node": 4,
+            "demand": 4,
+            "feasible": false,
+            "mask_reason": "already_visited",
+            "tau": 0.0021645021645021645,
+            "eta": 0.25,
+            "score": 0,
+            "prob": 0
+          },
+          {
+            "node": 5,
+            "demand": 3,
+            "feasible": true,
+            "mask_reason": null,
+            "tau": 0.0021645021645021645,
+            "eta": 0.16666666666666666,
+            "score": 0.000060125060125060195,
+            "prob": 0.35714285714285743
+          },
+          {
+            "node": 6,
+            "demand": 5,
+            "feasible": true,
+            "mask_reason": null,
+            "tau": 0.0021645021645021645,
+            "eta": 0.1,
+            "score": 0.00002164502164502168,
+            "prob": 0.12857142857142873
+          }
+        ],
+        "q0_used": false,
+        "q_draw": null,
+        "rng_draw": 0.43345346966435216,
+        "chosen_node": 1,
+        "used_uniform_fallback": false
+      }
+    },
+    "source_demo_candidates": [
+      {
+        "node": 1,
+        "demand": 5,
+        "tau": 0.002165,
+        "eta": 0.2,
+        "feasible": true
+      },
+      {
+        "node": 3,
+        "demand": 8,
+        "tau": 0.002165,
+        "eta": 0.142857,
+        "feasible": false
+      },
+      {
+        "node": 4,
+        "demand": 4,
+        "tau": 0.002165,
+        "eta": 0.25,
+        "feasible": true
+      },
+      {
+        "node": 5,
+        "demand": 3,
+        "tau": 0.002165,
+        "eta": 0.142857,
+        "feasible": true
+      },
+      {
+        "node": 6,
+        "demand": 5,
+        "tau": 0.002165,
+        "eta": 0.083333,
+        "feasible": true
+      }
+    ],
+    "default_demo_probabilities": [
+      {
+        "node": 1,
+        "prob": 0.30393357986225045
+      },
+      {
+        "node": 3,
+        "prob": 0
+      },
+      {
+        "node": 4,
+        "prob": 0.5309501134506666
+      },
+      {
+        "node": 5,
+        "prob": 0.13105618163216154
+      },
+      {
+        "node": 6,
+        "prob": 0.03406012505492131
+      }
+    ],
+    "alpha_cancels_because_all_tau_equal": true
+  },
+  "generated_scenario": {
+    "evidence_kind": "source_mirrored_UI_payload_checked_with_production_Python_schema",
+    "source_references": [
+      "web/src/pages/LabPage.tsx:409",
+      "web/src/pages/LabPage.tsx:429"
+    ],
+    "prior_instance": "synthetic-city-18",
+    "retained_depot_id": 0,
+    "generated_depot_original_id": 1,
+    "python_exit_code": 0,
+    "generated_schema_valid": false,
+    "validation_error": "1 validation error for Instance\n  Value error, depot_id (0) must match node[0].original_id (1) [type=value_error, input_value={'schema_version': '1.0',... False, 'source': None}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "requested_hybrid_alpha": 3,
+    "effective_hybrid_alpha": 1
+  },
+  "eager_trace_import_graph": {
+    "evidence_kind": "source_static_import_graph_network_measurement_separate",
+    "entry": "web/src/main.tsx",
+    "edges": [
+      "main.tsx:14 -> App.tsx",
+      "App.tsx:7 -> pages/HomePage.tsx (static eager import)",
+      "HomePage.tsx:16 -> data/offlineData.ts (static import)",
+      "offlineData.ts:7 -> offline_traces.json (static import)",
+      "vite.config.ts:18 -> manual chunk offline-traces (chunk separation does not add dynamic loading)"
+    ],
+    "contradictory_claims": [
+      "docs/CASE_STUDY.md:106 on-demand lazy offline-traces",
+      "artifacts/verification/AUDIT.md:58 On-Demand Lazy Offline Traces"
+    ]
+  },
+  "source_only_findings": [
+    {
+      "issue": "Active SSE callbacks can update state after Editor/import/offline controls replace workingInstance; final-result fetch also finishes after isComputing becomes false.",
+      "evidence_kind": "source_only_not_browser_reproduced",
+      "references": [
+        "web/src/pages/LabPage.tsx:224",
+        "web/src/pages/LabPage.tsx:326",
+        "web/src/pages/LabPage.tsx:340",
+        "web/src/pages/LabPage.tsx:884",
+        "web/src/pages/LabPage.tsx:1372"
+      ]
+    },
+    {
+      "issue": "Completed-run stream terminal event without stream_end follows client onError path; error recovery does not save the result for Compare.",
+      "evidence_kind": "source_only_not_browser_reproduced",
+      "references": [
+        "api/main.py:stream_run_events",
+        "web/src/services/apiClient.ts:148",
+        "web/src/services/apiClient.ts:168",
+        "web/src/pages/LabPage.tsx:359"
+      ]
+    },
+    {
+      "issue": "Identical generated customer counts reuse instance IDs, so Compare ID-only warning misses changed demand or geometry.",
+      "evidence_kind": "source_only_not_browser_reproduced",
+      "references": [
+        "web/src/pages/LabPage.tsx:411",
+        "web/src/pages/LabPage.tsx:1354"
+      ]
+    },
+    {
+      "issue": "Malformed instance JSON receives only nodes/capacity checks before render assumes bks/fleet/IDs.",
+      "evidence_kind": "source_only_not_browser_reproduced",
+      "references": [
+        "web/src/pages/LabPage.tsx:499",
+        "web/src/pages/LabPage.tsx:1146"
+      ]
+    },
+    {
+      "issue": "Chapter navigation drops mode=capture; nonnumeric or fractional chapter values are not normalized to integers.",
+      "evidence_kind": "source_only_not_browser_reproduced",
+      "references": [
+        "web/src/pages/PresentPage.tsx:600",
+        "web/src/pages/PresentPage.tsx:651"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "captured_at_utc": "2026-12-07T11:55:23.817548+00:00",
+  "base": "http://127.0.0.1:5173",
+  "screenshots": {
+    "home_city": {
+      "url": "http://127.0.0.1:5173/",
+      "file": "home_city.png",
+      "note": "Archived City-18 ACS-backed Hybrid, seed42, cost364; illustrative city geometry"
+    },
+    "home_observatory": {
+      "url": "http://127.0.0.1:5173/",
+      "file": "home_observatory.png",
+      "note": "Full interactive observatory with real saved route metadata"
+    },
+    "home_camera_controls": {
+      "url": "http://127.0.0.1:5173/",
+      "file": "home_camera_controls.png",
+      "note": "Camera and layer controls outside the scene"
+    },
+    "home_route_inspector": {
+      "url": "http://127.0.0.1:5173/",
+      "file": "home_route_inspector.png",
+      "note": "Route1 saved distance99, load40/40; selectable stops"
+    },
+    "home_matrix": {
+      "url": "http://127.0.0.1:5173/",
+      "file": "home_matrix.png",
+      "note": "Spatial navigation index with nine real research links"
+    },
+    "decision_probabilities": {
+      "url": "http://127.0.0.1:5173/present?chapter=4",
+      "file": "decision_probabilities.png",
+      "note": "Actual tiny-6 AS seed4 decisionseq7; not the separate hypothetical theory example"
+    },
+    "decision_scene": {
+      "url": "http://127.0.0.1:5173/present?chapter=4",
+      "file": "decision_scene.png",
+      "note": "Pinned decision snapshot, capacity mask and actual replay metadata"
+    },
+    "lab_overview": {
+      "url": "http://127.0.0.1:5173/lab",
+      "file": "lab_overview.png",
+      "note": "Fresh validated tiny-6 live run; full workbench at its final received event"
+    },
+    "lab_controls": {
+      "url": "http://127.0.0.1:5173/lab",
+      "file": "lab_controls.png",
+      "note": "Configuration controls for the supplemental report run"
+    },
+    "lab_scene": {
+      "url": "http://127.0.0.1:5173/lab",
+      "file": "lab_scene.png",
+      "note": "Fresh live tiny6 result visualized with the upgraded miniature city renderer"
+    },
+    "lab_inspector": {
+      "url": "http://127.0.0.1:5173/lab",
+      "file": "lab_inspector.png",
+      "note": "Independent route audit and exact saved route details"
+    },
+    "lab_editor": {
+      "url": "http://127.0.0.1:5173/lab",
+      "file": "lab_editor.png",
+      "note": "Custom instance editing controls; no benchmark or user scenario is overwritten"
+    },
+    "research_summary": {
+      "url": "http://127.0.0.1:5173/research",
+      "file": "research_summary.png",
+      "note": "Artifact-derived counts and cautious paired significance summary"
+    },
+    "research_overview": {
+      "url": "http://127.0.0.1:5173/research",
+      "file": "research_overview.png",
+      "note": "Research question, recorded corpus and study design"
+    },
+    "research_figure": {
+      "url": "http://127.0.0.1:5173/research",
+      "file": "research_figure.png",
+      "note": "Mechanism ablation figure from preserved experimental artifacts"
+    },
+    "presenter_stage": {
+      "url": "http://127.0.0.1:5173/present?chapter=1",
+      "file": "presenter_stage.png",
+      "note": "Chapter1 saved NFN example: City18, seed0, cost458; orbit and replay controls"
+    },
+    "presenter_index": {
+      "url": "http://127.0.0.1:5173/present?chapter=1",
+      "file": "presenter_index.png",
+      "note": "All18 chapters form the guided research defense"
+    },
+    "docs_overview": {
+      "url": "http://127.0.0.1:5173/docs",
+      "file": "docs_overview.png",
+      "note": "Launch and CLI documentation; source commands remain separately selectable"
+    },
+    "docs_launch": {
+      "url": "http://127.0.0.1:5173/docs",
+      "file": "docs_launch.png",
+      "note": "Documented API and frontend launch commands"
+    },
+    "presenter_model": {
+      "url": "http://127.0.0.1:5173/present?chapter=1",
+      "file": "presenter_model.png",
+      "note": "City18 saved baseline solution, NFN seed0 cost458",
+      "captured_at_utc": "2026-12-07T11:57:51.567482+00:00"
+    },
+    "presenter_toolbar": {
+      "url": "http://127.0.0.1:5173/present?chapter=1",
+      "file": "presenter_toolbar.png",
+      "note": "Camera and layer instruments",
+      "captured_at_utc": "2026-12-07T11:57:51.732793+00:00"
+    },
+    "presenter_replay": {
+      "url": "http://127.0.0.1:5173/present?chapter=1",
+      "file": "presenter_replay.png",
+      "note": "Actual saved-result and event-replay controls",
+      "captured_at_utc": "2026-12-07T11:57:51.910910+00:00"
+    }
+  },
+  "page_errors": [],
+  "live_run": {
+    "run_id": "969cf1fe-2671-43c0-95bc-bfae8259cf7a",
+    "instance_id": "tiny-6",
+    "config": {
+      "schema_version": "1.0",
+      "instance_id": "tiny-6",
+      "algorithm": "hybrid_aco",
+      "seed": 42,
+      "ants": 12,
+      "iterations": 12,
+      "time_budget_sec": null,
+      "alpha": 1,
+      "beta": 3.5,
+      "rho": 0.15,
+      "q0": 0.9,
+      "xi": 0.1,
+      "local_search": "2opt_relocate_swap_star",
+      "candidate_list_size": null,
+      "telemetry_mode": "teaching",
+      "tau0": null,
+      "allow_generalized_alpha": false,
+      "aco_variant": "mmas",
+      "acs_global_best_mode": "best_so_far",
+      "deposit_constant": null,
+      "epsilon": 1e-06,
+      "tau_min": null,
+      "tau_max": null,
+      "mmas_p_best": 0.05,
+      "ls_top_k": 4,
+      "stagnation_restart_limit": null
+    },
+    "cost": 59,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "recomputed_cost": 59,
+      "customer_coverage_ok": true,
+      "capacity_ok": true,
+      "fleet_ok": true
+    }
+  }
+}

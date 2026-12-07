@@ -1,0 +1,26 @@
+NAME : tiny-6
+COMMENT : Synthetic PHEROMONE fixture (Tiny-6 Hand-Worked & Act 04 Reference); TSPLIB 1-indexed node IDs
+TYPE : CVRP
+DIMENSION : 7
+EDGE_WEIGHT_TYPE : EUC_2D
+CAPACITY : 15
+NODE_COORD_SECTION
+1 0 0
+2 3 4
+3 7 7
+4 9 7
+5 7 11
+6 3 12
+7 -3 7
+DEMAND_SECTION
+1 0
+2 5
+3 4
+4 8
+5 4
+6 3
+7 5
+DEPOT_SECTION
+1
+-1
+EOF

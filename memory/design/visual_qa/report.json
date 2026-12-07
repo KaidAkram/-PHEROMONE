@@ -1,0 +1,404 @@
+{
+  "server_provenance": "pre-existing Vite source dev server, not isolated production preview",
+  "checks": {
+    "home": {
+      "completed": true,
+      "result": {
+        "matrix": false,
+        "grid": false,
+        "step_changed": true
+      }
+    },
+    "lab_readonly": {
+      "completed": true,
+      "result": {
+        "acs_alpha_locked": true,
+        "as_inactive_note": true,
+        "generated": true,
+        "compare": true,
+        "routes_click": true,
+        "live_solve": "isolated harness completed earlier; not repeated on user API"
+      }
+    },
+    "research": {
+      "completed": true,
+      "result": {
+        "figure_tabs": [
+          "Fig 1 \u00b7 Convergence",
+          "Fig 2 \u00b7 BKS Gaps",
+          "Fig 3 \u00b7 Pareto",
+          "Fig 4 \u00b7 Ablations",
+          "Fig 5 \u00b7 Sensitivity",
+          "Fig 6 \u00b7 Scaling"
+        ]
+      }
+    },
+    "presenter": {
+      "completed": false,
+      "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Interactive\", exact=True)\n"
+    },
+    "docs": {
+      "completed": true,
+      "result": {
+        "palette": true
+      }
+    },
+    "viewport_1920x1080": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_1440x900": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_1280x800": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/research": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_768x1024": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/research": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_390x844": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/research": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflow": false
+        }
+      }
+    },
+    "viewport_360x800": {
+      "completed": true,
+      "result": {
+        "/": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/lab": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/research": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/present?chapter=4": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        },
+        "/docs": {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflow": false
+        }
+      }
+    }
+  },
+  "viewports": {
+    "1920x1080": {
+      "/": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      }
+    },
+    "1440x900": {
+      "/": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      }
+    },
+    "1280x800": {
+      "/": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/research": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "overflow": false
+      }
+    },
+    "768x1024": {
+      "/": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/research": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      }
+    },
+    "390x844": {
+      "/": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/research": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      }
+    },
+    "360x800": {
+      "/": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/lab": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/research": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/present?chapter=4": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      },
+      "/docs": {
+        "width": 360,
+        "scrollWidth": 360,
+        "overflow": false
+      }
+    }
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "failed_requests": [
+    {
+      "url": "http://127.0.0.1:5173/src/components/CommandPalette.tsx?t=1796375528519",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/three/CityScene3D.tsx?t=1796375534769",
+      "error": "net::ERR_ABORTED"
+    }
+  ]
+}

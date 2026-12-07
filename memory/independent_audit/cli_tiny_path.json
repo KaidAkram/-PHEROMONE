@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "run_id": "717613fb-3e89-47f2-a89f-c7520284955b",
+  "status": "feasible",
+  "instance_id": "tiny-6",
+  "config": {
+    "schema_version": "1.0",
+    "instance_id": "tiny-6",
+    "algorithm": "exact_dp",
+    "seed": 42,
+    "ants": 16,
+    "iterations": 60,
+    "time_budget_sec": null,
+    "alpha": 1.0,
+    "beta": 2.5,
+    "rho": 0.1,
+    "q0": 0.9,
+    "xi": 0.1,
+    "local_search": "none",
+    "candidate_list_size": null,
+    "telemetry_mode": "benchmark",
+    "tau0": null,
+    "allow_generalized_alpha": false,
+    "aco_variant": "acs",
+    "acs_global_best_mode": "best_so_far",
+    "deposit_constant": null,
+    "epsilon": 1e-06,
+    "tau_min": null,
+    "tau_max": null,
+    "stagnation_restart_limit": null
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "recomputed_cost": 59.0,
+    "customer_coverage_ok": true,
+    "capacity_ok": true,
+    "fleet_ok": true
+  },
+  "best_solution": {
+    "cost": 59.0,
+    "vehicle_count": 2,
+    "routes": [
+      {
+        "vehicle_index": 0,
+        "stops": [
+          5,
+          4,
+          3
+        ],
+        "original_stops": [
+          5,
+          4,
+          3
+        ],
+        "load": 15.0,
+        "capacity": 15.0,
+        "utilization": 1.0,
+        "distance": 31.0,
+        "segment_distances": [
+          12.0,
+          4.0,
+          4.0,
+          11.0
+        ]
+      },
+      {
+        "vehicle_index": 1,
+        "stops": [
+          6,
+          2,
+          1
+        ],
+        "original_stops": [
+          6,
+          2,
+          1
+        ],
+        "load": 14.0,
+        "capacity": 15.0,
+        "utilization": 0.9333333333333333,
+        "distance": 28.0,
+        "segment_distances": [
+          8.0,
+          10.0,
+          5.0,
+          5.0
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "tau0": null,
+    "deposit_constant": null,
+    "effective_alpha": null,
+    "evaluations": 1,
+    "feasible_constructions": 1,
+    "failed_constructions": 0,
+    "elapsed_ms": 0.6104999920353293,
+    "time_to_first_feasible_ms": 0.6104999920353293,
+    "time_to_best_ms": 0.6104999920353293,
+    "improvement_over_baseline_pct": 23.376623376623378,
+    "baseline_name": "nearest_neighbor",
+    "baseline_cost": 77.0,
+    "gap_to_bks_pct": 0.0,
+    "reproducibility_level": "deterministic_non_stochastic"
+  },
+  "history": [],
+  "final_pheromone_top_edges": [],
+  "final_pheromone_matrix": null,
+  "error_message": null
+}

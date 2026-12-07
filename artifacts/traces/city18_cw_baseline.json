@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.0",
+  "instance": {
+    "schema_version": "1.0",
+    "id": "synthetic-city-18",
+    "name": "Synthetic Miniature City (18 Districts)",
+    "source": "synthetic",
+    "provenance": {
+      "url": null,
+      "sha256": null,
+      "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Synthetic 18-district miniature city for interactive 3D hero & lab storytelling.",
+      "snapshot_date": "2026-12-02",
+      "fleet_policy_source": "synthetic"
+    },
+    "edge_weight_type": "EUC_2D",
+    "objective_unit": "integer_tsplib",
+    "depot_id": 0,
+    "nodes": [
+      {
+        "index": 0,
+        "original_id": 0,
+        "x": 50.0,
+        "y": 50.0,
+        "demand": 0.0,
+        "is_depot": true
+      },
+      {
+        "index": 1,
+        "original_id": 1,
+        "x": 54.0,
+        "y": 62.0,
+        "demand": 7.0,
+        "is_depot": false
+      },
+      {
+        "index": 2,
+        "original_id": 2,
+        "x": 61.0,
+        "y": 68.0,
+        "demand": 9.0,
+        "is_depot": false
+      },
+      {
+        "index": 3,
+        "original_id": 3,
+        "x": 70.0,
+        "y": 74.0,
+        "demand": 8.0,
+        "is_depot": false
+      },
+      {
+        "index": 4,
+        "original_id": 4,
+        "x": 76.0,
+        "y": 58.0,
+        "demand": 10.0,
+        "is_depot": false
+      },
+      {
+        "index": 5,
+        "original_id": 5,
+        "x": 82.0,
+        "y": 49.0,
+        "demand": 6.0,
+        "is_depot": false
+      },
+      {
+        "index": 6,
+        "original_id": 6,
+        "x": 74.0,
+        "y": 37.0,
+        "demand": 11.0,
+        "is_depot": false
+      },
+      {
+        "index": 7,
+        "original_id": 7,
+        "x": 65.0,
+        "y": 29.0,
+        "demand": 9.0,
+        "is_depot": false
+      },
+      {
+        "index": 8,
+        "original_id": 8,
+        "x": 55.0,
+        "y": 22.0,
+        "demand": 12.0,
+        "is_depot": false
+      },
+      {
+        "index": 9,
+        "original_id": 9,
+        "x": 44.0,
+        "y": 24.0,
+        "demand": 8.0,
+        "is_depot": false
+      },
+      {
+        "index": 10,
+        "original_id": 10,
+        "x": 34.0,
+        "y": 31.0,
+        "demand": 7.0,
+        "is_depot": false
+      },
+      {
+        "index": 11,
+        "original_id": 11,
+        "x": 24.0,
+        "y": 39.0,
+        "demand": 10.0,
+        "is_depot": false
+      },
+      {
+        "index": 12,
+        "original_id": 12,
+        "x": 20.0,
+        "y": 51.0,
+        "demand": 9.0,
+        "is_depot": false
+      },
+      {
+        "index": 13,
+        "original_id": 13,
+        "x": 26.0,
+        "y": 63.0,
+        "demand": 8.0,
+        "is_depot": false
+      },
+      {
+        "index": 14,
+        "original_id": 14,
+        "x": 35.0,
+        "y": 72.0,
+        "demand": 11.0,
+        "is_depot": false
+      },
+      {
+        "index": 15,
+        "original_id": 15,
+        "x": 44.0,
+        "y": 78.0,
+        "demand": 6.0,
+        "is_depot": false
+      },
+      {
+        "index": 16,
+        "original_id": 16,
+        "x": 43.0,
+        "y": 57.0,
+        "demand": 7.0,
+        "is_depot": false
+      },
+      {
+        "index": 17,
+        "original_id": 17,
+        "x": 60.0,
+        "y": 46.0,
+        "demand": 8.0,
+        "is_depot": false
+      },
+      {
+        "index": 18,
+        "original_id": 18,
+        "x": 38.0,
+        "y": 44.0,
+        "demand": 9.0,
+        "is_depot": false
+      }
+    ],
+    "id_map": {
+      "to_internal": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "17": 17,
+        "18": 18
+      },
+      "to_original": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "17": 17,
+        "18": 18
+      }
+    },
+    "capacity": 40.0,
+    "fleet_policy": {
+      "mode": "unrestricted",
+      "max_vehicles": null
+    },
+    "explicit_matrix": null,
+    "bks": {
+      "cost": null,
+      "min_vehicles": null,
+      "proven_optimal": false,
+      "comparable": true,
+      "source": null
+    }
+  },
+  "result": {
+    "schema_version": "1.0",
+    "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+    "status": "feasible",
+    "instance_id": "synthetic-city-18",
+    "config": {
+      "schema_version": "1.0",
+      "instance_id": "synthetic-city-18",
+      "algorithm": "clarke_wright",
+      "seed": 0,
+      "ants": 16,
+      "iterations": 60,
+      "time_budget_sec": null,
+      "alpha": 1.0,
+      "beta": 2.5,
+      "rho": 0.1,
+      "q0": 0.9,
+      "xi": 0.1,
+      "local_search": "none",
+      "candidate_list_size": null,
+      "telemetry_mode": "teaching",
+      "tau0": null,
+      "allow_generalized_alpha": false,
+      "aco_variant": "acs",
+      "acs_global_best_mode": "best_so_far",
+      "deposit_constant": null,
+      "epsilon": 1e-06,
+      "tau_min": null,
+      "tau_max": null,
+      "stagnation_restart_limit": null
+    },
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "recomputed_cost": 378.0,
+      "customer_coverage_ok": true,
+      "capacity_ok": true,
+      "fleet_ok": true
+    },
+    "best_solution": {
+      "cost": 378.0,
+      "vehicle_count": 5,
+      "routes": [
+        {
+          "vehicle_index": 0,
+          "stops": [
+            1,
+            16
+          ],
+          "original_stops": [
+            1,
+            16
+          ],
+          "load": 14.0,
+          "capacity": 40.0,
+          "utilization": 0.35,
+          "distance": 35.0,
+          "segment_distances": [
+            13.0,
+            12.0,
+            10.0
+          ]
+        },
+        {
+          "vehicle_index": 1,
+          "stops": [
+            2,
+            3,
+            15,
+            14
+          ],
+          "original_stops": [
+            2,
+            3,
+            15,
+            14
+          ],
+          "load": 34.0,
+          "capacity": 40.0,
+          "utilization": 0.85,
+          "distance": 96.0,
+          "segment_distances": [
+            21.0,
+            11.0,
+            26.0,
+            11.0,
+            27.0
+          ]
+        },
+        {
+          "vehicle_index": 2,
+          "stops": [
+            4,
+            5,
+            6,
+            17
+          ],
+          "original_stops": [
+            4,
+            5,
+            6,
+            17
+          ],
+          "load": 35.0,
+          "capacity": 40.0,
+          "utilization": 0.875,
+          "distance": 80.0,
+          "segment_distances": [
+            27.0,
+            11.0,
+            14.0,
+            17.0,
+            11.0
+          ]
+        },
+        {
+          "vehicle_index": 3,
+          "stops": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "original_stops": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "load": 36.0,
+          "capacity": 40.0,
+          "utilization": 0.9,
+          "distance": 86.0,
+          "segment_distances": [
+            26.0,
+            12.0,
+            11.0,
+            12.0,
+            25.0
+          ]
+        },
+        {
+          "vehicle_index": 4,
+          "stops": [
+            13,
+            12,
+            11,
+            18
+          ],
+          "original_stops": [
+            13,
+            12,
+            11,
+            18
+          ],
+          "load": 36.0,
+          "capacity": 40.0,
+          "utilization": 0.9,
+          "distance": 81.0,
+          "segment_distances": [
+            27.0,
+            13.0,
+            13.0,
+            15.0,
+            13.0
+          ]
+        }
+      ]
+    },
+    "metrics": {
+      "tau0": null,
+      "deposit_constant": null,
+      "effective_alpha": null,
+      "evaluations": 1,
+      "feasible_constructions": 1,
+      "failed_constructions": 0,
+      "elapsed_ms": 0.5154000245966017,
+      "time_to_first_feasible_ms": 0.5154000245966017,
+      "time_to_best_ms": 0.5154000245966017,
+      "improvement_over_baseline_pct": 17.467248908296945,
+      "baseline_name": "nearest_neighbor",
+      "baseline_cost": 458.0,
+      "gap_to_bks_pct": null,
+      "reproducibility_level": "deterministic_non_stochastic"
+    },
+    "history": [],
+    "final_pheromone_top_edges": [],
+    "final_pheromone_matrix": null,
+    "error_message": null
+  },
+  "events": [
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 1,
+      "seed": 0,
+      "iteration": 0,
+      "ant_id": null,
+      "event_type": "run_started",
+      "monotonic_ts_ms": 0.019300030544400215,
+      "payload": {
+        "algorithm": "clarke_wright",
+        "n_customers": 18,
+        "capacity": 40.0,
+        "fleet_policy": {
+          "mode": "unrestricted",
+          "max_vehicles": null
+        },
+        "local_search": "none",
+        "detail_downsampled": false
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 2,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "route_closed",
+      "monotonic_ts_ms": 0.5172000383026898,
+      "payload": {
+        "vehicle_index": 0,
+        "stops": [
+          1,
+          16
+        ],
+        "load": 14.0,
+        "distance": 35.0
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 3,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "route_closed",
+      "monotonic_ts_ms": 0.5237000295892358,
+      "payload": {
+        "vehicle_index": 1,
+        "stops": [
+          2,
+          3,
+          15,
+          14
+        ],
+        "load": 34.0,
+        "distance": 96.0
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 4,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "route_closed",
+      "monotonic_ts_ms": 0.5271999980323017,
+      "payload": {
+        "vehicle_index": 2,
+        "stops": [
+          4,
+          5,
+          6,
+          17
+        ],
+        "load": 35.0,
+        "distance": 80.0
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 5,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "route_closed",
+      "monotonic_ts_ms": 0.5305000231601298,
+      "payload": {
+        "vehicle_index": 3,
+        "stops": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "load": 36.0,
+        "distance": 86.0
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 6,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "route_closed",
+      "monotonic_ts_ms": 0.5341999931260943,
+      "payload": {
+        "vehicle_index": 4,
+        "stops": [
+          13,
+          12,
+          11,
+          18
+        ],
+        "load": 36.0,
+        "distance": 81.0
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 7,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "best_updated",
+      "monotonic_ts_ms": 0.5386000266298652,
+      "payload": {
+        "cost": 378.0,
+        "vehicle_count": 5,
+        "routes": [
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            3,
+            15,
+            14
+          ],
+          [
+            4,
+            5,
+            6,
+            17
+          ],
+          [
+            7,
+            8,
+            9,
+            10
+          ],
+          [
+            13,
+            12,
+            11,
+            18
+          ]
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "8c7ca28d-4b1c-42bf-ba04-3b72a72f9e1d",
+      "seq": 8,
+      "seed": 0,
+      "iteration": 1,
+      "ant_id": null,
+      "event_type": "run_finished",
+      "monotonic_ts_ms": 0.5421999958343804,
+      "payload": {
+        "status": "feasible",
+        "cost": 378.0,
+        "vehicle_count": 5
+      }
+    }
+  ]
+}

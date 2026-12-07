@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "empty scenario has no invented pheromone",
+    "first recorded event does not reveal final solution",
+    "benchmark sparse snapshot remains authoritative",
+    "AS evaporation is exact before every full snapshot",
+    "ACS depot returns and online decay match every next scored trail",
+    "replay does not mutate source event payloads",
+    "import accepts production instance and complete replay",
+    "import rejects depot mismatch, malformed matrix, BKS and score payload",
+    "comparison distinguishes edited same-ID problem"
+  ],
+  "maximum_matrix_error": 0,
+  "passed": 9
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "stress-empty",
+  "name": "Stress: Empty Customer Set (n=0)",
+  "source": "synthetic",
+  "provenance": {
+    "url": null,
+    "sha256": null,
+    "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Synthetic boundary fixture with 0 customers; tests documented empty-instance policy.",
+    "snapshot_date": "2026-12-02",
+    "fleet_policy_source": "synthetic"
+  },
+  "edge_weight_type": "EUC_2D",
+  "objective_unit": "integer_tsplib",
+  "depot_id": 0,
+  "nodes": [
+    {
+      "index": 0,
+      "original_id": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "demand": 0,
+      "is_depot": true
+    }
+  ],
+  "capacity": 15,
+  "fleet_policy": {
+    "mode": "unrestricted",
+    "max_vehicles": null
+  },
+  "explicit_matrix": null,
+  "bks": {
+    "cost": 0,
+    "min_vehicles": null,
+    "proven_optimal": true,
+    "comparable": true,
+    "source": "Trivial empty customer set (0 routes, cost 0)"
+  }
+}

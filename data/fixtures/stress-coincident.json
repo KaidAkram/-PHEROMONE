@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "stress-coincident",
+  "name": "Stress: Coincident Zero-Distance Customers",
+  "source": "synthetic",
+  "provenance": {
+    "url": null,
+    "sha256": null,
+    "license": "Original PHEROMONE synthetic fixture (MIT) \u2014 Synthetic adversarial fixture with c_12=0 and c_34=0 testing epsilon guard in eta_ij=1/max(c_ij,eps).",
+    "snapshot_date": "2026-12-02",
+    "fleet_policy_source": "synthetic"
+  },
+  "edge_weight_type": "EUC_2D",
+  "objective_unit": "integer_tsplib",
+  "depot_id": 0,
+  "nodes": [
+    {
+      "index": 0,
+      "original_id": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "demand": 0,
+      "is_depot": true
+    },
+    {
+      "index": 1,
+      "original_id": 1,
+      "x": 10.0,
+      "y": 10.0,
+      "demand": 5,
+      "is_depot": false
+    },
+    {
+      "index": 2,
+      "original_id": 2,
+      "x": 10.0,
+      "y": 10.0,
+      "demand": 4,
+      "is_depot": false
+    },
+    {
+      "index": 3,
+      "original_id": 3,
+      "x": 25.0,
+      "y": 5.0,
+      "demand": 6,
+      "is_depot": false
+    },
+    {
+      "index": 4,
+      "original_id": 4,
+      "x": 25.0,
+      "y": 5.0,
+      "demand": 5,
+      "is_depot": false
+    },
+    {
+      "index": 5,
+      "original_id": 5,
+      "x": 15.0,
+      "y": 22.0,
+      "demand": 4,
+      "is_depot": false
+    },
+    {
+      "index": 6,
+      "original_id": 6,
+      "x": -8.0,
+      "y": 12.0,
+      "demand": 5,
+      "is_depot": false
+    }
+  ],
+  "capacity": 15,
+  "fleet_policy": {
+    "mode": "unrestricted",
+    "max_vehicles": null
+  },
+  "explicit_matrix": null,
+  "bks": {
+    "cost": 118,
+    "min_vehicles": 2,
+    "proven_optimal": true,
+    "comparable": true,
+    "source": "Exhaustive exact DP ([(0, 3, 4, 5, 0), (0, 1, 2, 6, 0)])"
+  }
+}

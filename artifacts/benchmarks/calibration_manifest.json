@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-06T15:19:14.080152+00:00",
+  "tuning_instances": [
+    "P-n16-k8",
+    "synthetic-clustered-24",
+    "synthetic-radial-20"
+  ],
+  "held_out_evaluation_instances": [
+    "E-n13-k4",
+    "B-n31-k5",
+    "A-n32-k5",
+    "F-n72-k4",
+    "M-n101-k10",
+    "X-n101-k25",
+    "X-n200-k36",
+    "ORTEC-n242-k12"
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "ants": 16,
+  "iterations": 30,
+  "selection_criterion": "Min mean % excess above best tuning cost, tie-broken by lowest median wall-clock ms",
+  "selected_profile_id": "mmas_star_b3.5_r0.15_k4",
+  "selected_config": {
+    "aco_variant": "mmas",
+    "alpha": 1.0,
+    "beta": 3.5,
+    "rho": 0.15,
+    "q0": 0.0,
+    "xi": 0.1,
+    "local_search": "2opt_relocate_swap_star",
+    "ls_top_k": 4
+  },
+  "scoreboard": [
+    {
+      "profile_id": "mmas_star_b3.5_r0.15_k4",
+      "config": {
+        "aco_variant": "mmas",
+        "alpha": 1.0,
+        "beta": 3.5,
+        "rho": 0.15,
+        "q0": 0.0,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 4
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1096.36,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    },
+    {
+      "profile_id": "acs_star_b3.5_r0.15_q0.9_k2",
+      "config": {
+        "aco_variant": "acs",
+        "alpha": 1.0,
+        "beta": 3.5,
+        "rho": 0.15,
+        "q0": 0.9,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 2
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1173.3,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    },
+    {
+      "profile_id": "mmas_star_b2.5_r0.2_k4",
+      "config": {
+        "aco_variant": "mmas",
+        "alpha": 1.0,
+        "beta": 2.5,
+        "rho": 0.2,
+        "q0": 0.0,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 4
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1203.05,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    },
+    {
+      "profile_id": "acs_star_b2.5_r0.1_q0.9_k4",
+      "config": {
+        "aco_variant": "acs",
+        "alpha": 1.0,
+        "beta": 2.5,
+        "rho": 0.1,
+        "q0": 0.9,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 4
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1211.66,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    },
+    {
+      "profile_id": "acs_star_b2.5_r0.1_q0.9_k2",
+      "config": {
+        "aco_variant": "acs",
+        "alpha": 1.0,
+        "beta": 2.5,
+        "rho": 0.1,
+        "q0": 0.9,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 2
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1236.43,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    },
+    {
+      "profile_id": "mmas_star_b2.5_r0.2_k2",
+      "config": {
+        "aco_variant": "mmas",
+        "alpha": 1.0,
+        "beta": 2.5,
+        "rho": 0.2,
+        "q0": 0.0,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 2
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1349.24,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    },
+    {
+      "profile_id": "acs_star_b3.0_r0.2_q0.85_k4",
+      "config": {
+        "aco_variant": "acs",
+        "alpha": 1.0,
+        "beta": 3.0,
+        "rho": 0.2,
+        "q0": 0.85,
+        "xi": 0.1,
+        "local_search": "2opt_relocate_swap_star",
+        "ls_top_k": 4
+      },
+      "runs": 15,
+      "mean_excess_pct": 0.0,
+      "median_elapsed_ms": 1492.71,
+      "per_instance_median": {
+        "P-n16-k8": 450.0,
+        "synthetic-clustered-24": 665.0,
+        "synthetic-radial-20": 433.0
+      }
+    }
+  ],
+  "environment": {
+    "timestamp_utc": "2026-12-06T15:19:14+00:00",
+    "python_version": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 20,
+    "numpy_version": "2.4.6",
+    "scipy_version": "1.18.0",
+    "matplotlib_version": "3.11.0",
+    "git_revision": null,
+    "execution_mode": "sequential_single_core_per_run"
+  },
+  "manifest_sha256": "8adda85d6e0fbfe72507f1ce1ccedc0447d302022aa63d9ccb492e5f03bc560a"
+}
