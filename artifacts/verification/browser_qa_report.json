@@ -1,6 +1,6 @@
 {
-  "api_url": "http://127.0.0.1:57686",
-  "web_url": "http://127.0.0.1:57687",
+  "api_url": "http://127.0.0.1:55451",
+  "web_url": "http://127.0.0.1:55452",
   "viewports": {
     "desktop_1440_home_overflow": false,
     "1920x1080": {

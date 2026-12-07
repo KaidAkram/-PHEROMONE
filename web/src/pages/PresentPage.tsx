@@ -71,6 +71,11 @@ const STUDY_ABLATIONS = (STUDY.ablation_summary ?? []) as Record<string, any>[];
 const STUDY_COUNTS = (STUDY.counts ?? {}) as Record<string, number>;
 const TOTAL_RUNS = Object.values(STUDY_COUNTS).reduce((sum, count) => sum + Number(count), 0);
 const CALIBRATION = STUDY.calibration_manifest as Record<string, any> | undefined;
+const TEAM_MEMBERS = [
+  'Akram KAID',
+  'Nouar Mohamed Elhafnaoui',
+  'Mihi Badis',
+] as const;
 const fixedHybrid = (id: string) => STUDY_ROWS.find(r => r.instance_id === id && r.algorithm === 'hybrid_aco' && r.regime === 'fixed_iterations');
 const ablation = (tag: string) => STUDY_ABLATIONS.find(r => r.instance_id === 'A-n32-k5' && r.regime === 'mechanism_ablation' && r.tag === tag);
 const fmt = (value: unknown, digits = 1) => value == null ? 'unavailable' : Number(value).toFixed(digits);
@@ -112,7 +117,7 @@ const CHAPTERS: PresenterChapter[] = [
     headline: '18 Customers. Capacity Q = 40. How do decentralized agents partition a fleet?',
     keyFact: 'Single-depot homogeneous CVRP · Complete undirected graph G = (V, E)',
     speakerNotes:
-      'Introduce the single-depot homogeneous-fleet CVRP on synthetic-city-18. Clarify that obsidian wireframe buildings frame spatial scale while optimization costs derive strictly from graph distances.',
+      'Team (Akram KAID, Nouar Mohamed Elhafnaoui, Mihi Badis): introduce the single-depot homogeneous-fleet CVRP on synthetic-city-18. Clarify that obsidian wireframe buildings frame spatial scale while optimization costs derive strictly from graph distances.',
     theoryTitle: 'Formal CVRP Integer Set-Partitioning Model',
     formulas: [
       String.raw`\min \sum_{r=1}^{m} \sum_{t=0}^{s_r} c_{v_{r,t},\,v_{r,t+1}}`,
@@ -850,6 +855,14 @@ export function PresentPage({ quality, reducedMotion }: PresentPageProps) {
       <div className="presenter-kicker"><span>PHEROMONE / RESEARCH DEFENSE</span><span>{String(chapter.num).padStart(2,'0')} / 18 · {chapter.act}</span></div>
       <div className="presenter-heading-row"><h1>{chapter.title}</h1><button className="btn" onClick={() => setShowMatrixDrawer(true)} aria-label="Open 18-chapter matrix"><Grid size={16}/> Chapter index</button></div>
       <p className="presenter-thesis">{chapter.headline}</p>
+      <div className="presenter-team-bar" aria-label="Research team">
+        <span className="presenter-team-label">RESEARCH TEAM</span>
+        <ul className="presenter-team-list">
+          {TEAM_MEMBERS.map((member) => (
+            <li key={member}>{member}</li>
+          ))}
+        </ul>
+      </div>
     </header>
 
     <div className={`presenter-workspace ${showTheoryPanel && !hideHud && !isCaptureMode ? 'has-theory' : ''}`}>
@@ -976,6 +989,6 @@ export function PresentPage({ quality, reducedMotion }: PresentPageProps) {
     </footer>}
     {hideHud && <button className="btn presenter-show-hud" onClick={()=>setHideHud(false)} aria-label="Show presenter HUD"><Eye size={16}/> Show HUD (H)</button>}
 
-    {(showHelp || showMatrixDrawer) && <div className="presenter-modal-backdrop" onClick={()=>{setShowHelp(false);setShowMatrixDrawer(false);}}><div ref={dialogRef} role="dialog" aria-modal="true" aria-label={showHelp?'Presenter keyboard controls':'18-Chapter Navigation Matrix'} className={`presenter-dialog ${showMatrixDrawer?'presenter-dialog--matrix':''}`} onClick={e=>e.stopPropagation()}><div className="presenter-dialog-heading"><div><span>PHEROMONE / DEFENSE</span><h2>{showHelp?'Presenter keyboard controls':'18 chapters. One argument.'}</h2></div><button className="btn presenter-icon" aria-label="Close dialog" onClick={()=>{setShowHelp(false);setShowMatrixDrawer(false);}}><X size={20}/></button></div>{showMatrixDrawer?<div className="presenter-matrix">{CHAPTERS.map((c,i)=><button key={c.num} onClick={()=>goChapter(i)} aria-current={i===chapterIdx?'step':undefined}><span>{String(c.num).padStart(2,'0')} / {c.act}</span><strong>{c.title}</strong><small>{c.durationFullSec}s · {c.sandbox.replaceAll('_',' ')}</small></button>)}</div>:<><dl className="presenter-shortcuts"><div><dt>PageDown / Enter / ] / L</dt><dd>Next chapter</dd></div><div><dt>PageUp / [ / J</dt><dd>Previous chapter</dd></div><div><dt>1–9 / 0</dt><dd>Chapters 1–10</dd></div><div><dt>M / T / V</dt><dd>Chapter matrix / theory / 2D–3D</dd></div><div><dt>Space / K · ← / →</dt><dd>Play/pause · scrub 2 seconds</dd></div><div><dt>R / N / H / F</dt><dd>Replay / notes / HUD / fullscreen</dd></div><div><dt>Escape / Tab</dt><dd>Close dialog / cycle controls</dd></div></dl><button className="btn btn-primary" onClick={()=>setShowHelp(false)}>Close</button></>}</div></div>}
+    {(showHelp || showMatrixDrawer) && <div className="presenter-modal-backdrop" onClick={()=>{setShowHelp(false);setShowMatrixDrawer(false);}}><div ref={dialogRef} role="dialog" aria-modal="true" aria-label={showHelp?'Presenter keyboard controls':'18-Chapter Navigation Matrix'} className={`presenter-dialog ${showMatrixDrawer?'presenter-dialog--matrix':''}`} onClick={e=>e.stopPropagation()}><div className="presenter-dialog-heading"><div><span>PHEROMONE / DEFENSE</span><h2>{showHelp?'Presenter keyboard controls':'18 chapters. One argument.'}</h2>{showMatrixDrawer && <p className="presenter-matrix-credits">Research team: {TEAM_MEMBERS.join(' · ')}</p>}</div><button className="btn presenter-icon" aria-label="Close dialog" onClick={()=>{setShowHelp(false);setShowMatrixDrawer(false);}}><X size={20}/></button></div>{showMatrixDrawer?<div className="presenter-matrix">{CHAPTERS.map((c,i)=><button key={c.num} onClick={()=>goChapter(i)} aria-current={i===chapterIdx?'step':undefined}><span>{String(c.num).padStart(2,'0')} / {c.act}</span><strong>{c.title}</strong><small>{c.durationFullSec}s · {c.sandbox.replaceAll('_',' ')}</small></button>)}</div>:<><dl className="presenter-shortcuts"><div><dt>PageDown / Enter / ] / L</dt><dd>Next chapter</dd></div><div><dt>PageUp / [ / J</dt><dd>Previous chapter</dd></div><div><dt>1–9 / 0</dt><dd>Chapters 1–10</dd></div><div><dt>M / T / V</dt><dd>Chapter matrix / theory / 2D–3D</dd></div><div><dt>Space / K · ← / →</dt><dd>Play/pause · scrub 2 seconds</dd></div><div><dt>R / N / H / F</dt><dd>Replay / notes / HUD / fullscreen</dd></div><div><dt>Escape / Tab</dt><dd>Close dialog / cycle controls</dd></div></dl><button className="btn btn-primary" onClick={()=>setShowHelp(false)}>Close</button></>}</div></div>}
   </div>;
 }

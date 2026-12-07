@@ -13,6 +13,8 @@
 ### *Order emerges from chaos.*
 **An original pure-Python Ant Colony Optimization kernel, held-out CVRP benchmark study, 10-page research report, and interactive 3D WebGL observatory.**
 
+<sub><b>Research Team:</b> Akram KAID · Nouar Mohamed Elhafnaoui · Mihi Badis</sub>
+
 <p>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.13-172637?style=for-the-badge&logo=python&logoColor=B6DFC3" alt="Python 3.13" /></a>
   <a href="https://react.dev/"><img src="https://img.shields.io/badge/React_18_%2B_Three.js-R3F_WebGL-172637?style=for-the-badge&logo=threedotjs&logoColor=B6DFC3" alt="React + Three.js" /></a>

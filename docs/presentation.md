@@ -1,5 +1,7 @@
 # PHEROMONE ? Eighteen-chapter defense guide
 
+**Research Team / Presenters:** Akram KAID · Nouar Mohamed Elhafnaoui · Mihi Badis
+
 This guide describes the current interactive presenter. It replaces the earlier eight-shot chapter mapping. The original script and independent audit are preserved under `memory/design/baseline/` and `memory/independent_audit/`.
 
 Planned chapter allocations total **22:40** for the full lecture and **6:16** for the condensed cut. These are suggested speaker budgets, not measured talk durations. The presenter starts paused and chapters advance explicitly.
